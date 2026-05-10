@@ -1,0 +1,4 @@
+# Ley 21814
+## Artículo 4
+
+Artículo segundo.- Las disposiciones contenidas en esta ley sólo regirán respecto de los procedimientos sancionatorios que se inicien con posterioridad a su entrada en vigencia. Aquellos que hayan comenzado con anterioridad, seguirán tramitándose conforme a las normas aplicables a la fecha de su iniciación.".
