@@ -1,0 +1,4 @@
+# Ley 21770
+## Artículo 57
+
+Artículo 57.- El acceso, uso y funcionamiento del Sistema de Información Unificado de Permisos Sectoriales se sujetará a la presente ley y al reglamento que deberá dictar el Ministerio de Economía, Fomento y Turismo, suscrito también por el Ministro o la Ministra de Hacienda, quien además establecerá las normas necesarias para la implementación gradual del presente Título. Del mismo modo, los órganos sectoriales y personas usuarias deberán observar los términos y condiciones de uso que establezca la Oficina de Autorizaciones Sectoriales e Inversión, conforme al artículo 41, numeral 6.
