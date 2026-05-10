@@ -1,0 +1,4 @@
+# Ley 21729
+## Artículo 2
+
+Artículo transitorio.- La norma técnica a la que se refiere el primer inciso del artículo 26 quáter deberá ser dictada por la Subsecretaría de Telecomunicaciones en el plazo de seis meses contado desde la publicación de esta ley en el Diario Oficial.".
