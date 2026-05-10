@@ -1,0 +1,4 @@
+# Ley 21714
+## Artículo 6
+
+Artículo 6.- Reemplázase en el artículo único de la ley N° 20.363, que Instituye el Día del Minero, la expresión "Día del Minero" por "Día del Minero y la Minera".".
