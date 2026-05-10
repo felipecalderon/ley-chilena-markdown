@@ -1,0 +1,4 @@
+# Ley 21715
+## Artículo 3
+
+Artículo 3.- Créase un fondo con el objeto de recibir las erogaciones, donaciones y demás aportes que se señalan en el artículo precedente.
