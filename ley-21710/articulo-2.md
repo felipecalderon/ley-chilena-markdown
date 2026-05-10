@@ -1,0 +1,4 @@
+# Ley 21710
+## Artículo 2
+
+Artículo 2.- En la celebración de este día y con el objeto de resaltar la importancia del derecho a la comunicación, el Ministerio de las Culturas, las Artes y el Patrimonio, en coordinación con el Ministerio Secretaría General de Gobierno, propenderá a realizar actividades de difusión, información y promoción sobre la importancia de la comunicación social y del periodismo independiente y comunitario.".
