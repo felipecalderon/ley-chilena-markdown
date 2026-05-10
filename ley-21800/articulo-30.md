@@ -1,0 +1,4 @@
+# Ley 21800
+## Artículo 30
+
+Artículo segundo.- El reglamento a que hace referencia este cuerpo legal deberá dictarse dentro del plazo de un año, contado desde la publicación de la presente ley, mediante un decreto supremo expedido a través del Ministerio de Obras Públicas.
