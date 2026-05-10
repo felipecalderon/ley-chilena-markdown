@@ -1,0 +1,4 @@
+# Ley 21802
+## Artículo 1
+
+Artículo 1.- Ámbito de aplicación. Esta ley tiene por objeto regular el rol preventivo, coadyuvante, colaborativo y complementario de las municipalidades en materia de prevención del delito y seguridad pública a nivel comunal.
