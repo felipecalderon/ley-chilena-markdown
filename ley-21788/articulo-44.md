@@ -1,0 +1,4 @@
+# Ley 21788
+## Artículo 44
+
+Artículo tercero.- Las resoluciones mencionadas en los artículos 13, 25, 28, 31, 32 y 33 deberán ser dictadas por la Subsecretaría de las Culturas y las Artes en el plazo de seis meses contado desde la publicación de esta ley en el Diario Oficial.

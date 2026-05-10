@@ -1,0 +1,4 @@
+# Ley 21788
+## Artículo 24
+
+Artículo 24.- Cada mesa regional deberá elegir, por mayoría absoluta de sus miembros presentes al momento de la elección, a quien la representará como integrante en el Consejo Nacional de Artesanía.
