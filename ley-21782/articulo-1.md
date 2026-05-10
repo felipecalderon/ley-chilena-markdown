@@ -1,0 +1,4 @@
+# Ley 21782
+## Artículo 1
+
+"Artículo 1°.- Objeto de la ley. La presente ley tiene por objeto la identificación, protección y preservación de las rompientes aptas para la práctica deportiva, las que constituyen el espacio natural apto para la práctica de los deportes que implican cualquier modalidad para surcar olas.
