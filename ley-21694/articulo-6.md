@@ -1,0 +1,4 @@
+# Ley 21694
+## Artículo 6
+
+Artículo sexto.- Derógase el artículo 17 C de la ley N° 17.798, sobre Control de Armas, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto N° 400, promulgado en 1977 y publicado en 1978, del Ministerio de Defensa Nacional.
