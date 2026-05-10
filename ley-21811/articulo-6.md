@@ -1,0 +1,4 @@
+# Ley 21811
+## Artículo 6
+
+Artículo segundo.- El decreto exento señalado en el inciso octavo del artículo tercero transitorio de la ley N° 20.378, incorporado por el numeral 2 del artículo 3 de la presente ley, deberá dictarse dentro de los diez días siguientes a la publicación de ésta en el Diario Oficial.
