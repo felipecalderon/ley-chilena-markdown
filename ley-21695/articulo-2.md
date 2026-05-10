@@ -1,0 +1,4 @@
+# Ley 21695
+## Artículo 2
+
+Artículo primero.- Establécese un plazo de dos años desde la publicación de esta ley para que los dispositivos de telefonía móvil se comercialicen conforme a la presente normativa, y un plazo de cuatro años para los demás dispositivos móviles de información y telecomunicaciones.
