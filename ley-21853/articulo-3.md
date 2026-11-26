@@ -1,0 +1,4 @@
+# Ley 21853
+## Artículo 3
+
+Artículo 3.- Derógase el artículo segundo transitorio de la ley N° 21.649, que modifica disposiciones del Código de Minería; la ley N° 21.420, que reduce o elimina exenciones tributarias que indica; y otras normas.
