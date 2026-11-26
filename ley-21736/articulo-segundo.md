@@ -1,0 +1,4 @@
+# Ley 21736
+## Artículo segundo
+
+Artículo segundo.- Para el primer año calendario de vigencia del Sistema de Acceso Priorizado, el Fondo Nacional de Salud podrá utilizar los contratos y convenios con prestadores de salud que se encuentren vigentes o suscribir convenios de acuerdo con el inciso tercero del artículo 140 bis incorporado por esta ley para el otorgamiento de las intervenciones priorizadas.
