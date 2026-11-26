@@ -1,0 +1,4 @@
+# Ley 21805
+## Artículo 37
+
+Artículo 37.- Créase en la planta de Directivos de exclusiva confianza de la Subsecretaría de Servicios Sociales, establecida en el artículo 2 del decreto con fuerza de ley N° 1, de 2012, del Ministerio de Planificación, un cargo de Jefe o Jefa de División, grado 3°, de la Escala Única de Sueldo.
