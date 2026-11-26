@@ -1,4 +1,0 @@
-# Ley 21853
-## Artículo 4
-
-Artículo 4.- El Servicio Nacional de Geología y Minería publicará anualmente en su sitio web, desagregada por región, la información relativa al número de concesiones y a las hectáreas acogidas a la patente rebajada prevista en los artículos 142, 142 bis y 142 ter del Código de Minería, indicando la causal invocada y el número de beneficios revocados.

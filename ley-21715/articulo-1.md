@@ -1,4 +1,0 @@
-# Ley 21715
-## Artículo 1
-
-"Artículo 1.- Autorízase erigir un memorial en recuerdo de las víctimas de accidentes del trabajo y catástrofes en la empresa Braden Copper Companny y su sucesora Codelco Chile - División El Teniente, entre los años 1905 y 2023.

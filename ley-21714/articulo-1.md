@@ -1,4 +1,0 @@
-# Ley 21714
-## Artículo 1
-
-"Artículo 1.- Autorízase a construir un monumento en homenaje a la primera mujer minera en Chile, señora Alejandra Graciela Arévalo Troncoso, en la comuna de Machalí, Región del Libertador Bernardo O'Higgins.

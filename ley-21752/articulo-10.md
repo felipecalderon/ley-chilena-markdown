@@ -1,4 +1,0 @@
-# Ley 21752
-## Artículo 10
-
-Artículo tercero.- Al momento en que empiece a regir el nuevo fraccionamiento conforme al artículo primero transitorio, la cuota asignada al sector industrial se distribuirá entre los titulares de licencias transables de pesca y mantendrá el coeficiente de participación industrial actual dentro de las unidades de pesquería vigentes con anterioridad a la fecha de publicación de esta ley.

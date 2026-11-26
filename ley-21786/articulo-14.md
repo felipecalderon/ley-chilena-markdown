@@ -1,4 +1,0 @@
-# Ley 21786
-## Artículo 14
-
-Artículo 14.- De la transmisión de la bonificación por causa de muerte. Si un funcionario fallece entre la fecha de postulación para acceder a la bonificación por retiro voluntario y antes de percibirla, la bonificación será transmisible por causa de muerte, siempre que cumpla con los requisitos establecidos en esta ley para acceder a ella.

@@ -1,4 +1,0 @@
-# Ley 21800
-## Artículo 28
-
-Artículo 28.- Deróganse las disposiciones contenidas en leyes, normas u ordenanzas municipales que sean contrarias a lo dispuesto en la presente ley.

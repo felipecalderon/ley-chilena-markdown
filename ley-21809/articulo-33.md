@@ -1,4 +1,0 @@
-# Ley 21809
-## Artículo 33
-
-Artículo décimo sexto.- La División de Bienestar Socioemocional y el Consejo para el Bienestar Socioemocional Escolar iniciarán sus funciones una vez transcurrido el plazo de un año contado desde la publicación de la presente ley.

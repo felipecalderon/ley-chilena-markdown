@@ -1,4 +1,0 @@
-# Ley 21775
-## Artículo 8
-
-Artículo 8.- Reglamento. Un reglamento, expedido por intermedio del Ministerio de Justicia y Derechos Humanos, regulará los aspectos técnicos, de estructura del Registro, de operatividad y de cualquier otra especie necesarios para su adecuada implementación, funcionamiento y otros asuntos que señale esta ley.

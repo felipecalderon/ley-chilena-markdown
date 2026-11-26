@@ -1,4 +1,0 @@
-# Ley 21769
-## Artículo 2
-
-Artículo 2.- El Servicio tendrá por objeto contribuir a agregar valor y fortalecer los procesos de gestión de riesgos, de control interno y de gobernanza de los órganos de la Administración del Estado, a través de actividades de aseguramiento y asesoramiento en materia de auditoría interna, que contemplen el análisis de la gestión respecto de la economía, eficiencia y eficacia; del cumplimiento de las normas y procedimientos; de la protección de los recursos públicos y de la probidad; de la ejecución de las políticas, programas y decisiones de la respectiva autoridad. Para lograr dicho objeto, el SAIG será el órgano encargado de dirigir y coordinar la Red de Auditoría Interna, señalada en el párrafo 4º, sin perjuicio de lo establecido en el artículo 8.

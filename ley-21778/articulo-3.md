@@ -1,4 +1,0 @@
-# Ley 21778
-## Artículo 3
-
-Artículo 3º.- Los establecimientos educacionales promoverán la práctica de actividades físicas, deportes o juegos, incluidas herramientas pedagógicas de activación cognitiva y socioemocional, en tanto herramientas de aprendizaje orientadas al bienestar físico y mental de niños, niñas y adolescentes. Para ello, deberán incluirlas, al menos, en sus respectivos planes de gestión de la convivencia educativa, a través del desarrollo de metodologías activas y participativas.

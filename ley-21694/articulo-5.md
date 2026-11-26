@@ -1,4 +1,0 @@
-# Ley 21694
-## Artículo 5
-
-Artículo quinto.- Suprímese, en el literal d) del artículo 33 de la ley N° 19.913, que crea la Unidad de Análisis Financiero y modifica diversas disposiciones en materia de lavado y blanqueo de activos, la siguiente frase: ", procedencia de la cooperación eficaz como atenuante".

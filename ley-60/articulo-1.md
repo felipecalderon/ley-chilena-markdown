@@ -1,4 +1,0 @@
-# Ley 60
-## Artículo 1
-
-Artículo único: Promúlgase el "Acuerdo entre la República de Chile y la Organización Europea para la Investigación Nuclear (CERN) en relación con el otorgamiento de la condición de Estado Miembro Asociado del CERN", suscrito por las mismas Partes el 16 de mayo de 2025 en Ginebra, Suiza, y el cual entró en vigor el 5 de marzo de 2026; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.

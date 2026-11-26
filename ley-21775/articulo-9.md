@@ -1,4 +1,0 @@
-# Ley 21775
-## Artículo 9
-
-Artículo primero.- La presente ley entrará en vigencia desde la publicación del reglamento a que alude el artículo 8. Dicho reglamento deberá ser dictado en el plazo de seis meses, contado desde la publicación de esta ley.

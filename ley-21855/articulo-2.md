@@ -1,4 +1,0 @@
-# Ley 21855
-## Artículo 2
-
-Artículo primero.- El mayor gasto fiscal que represente la aplicación de esta ley durante su primer año presupuestario de vigencia, se financiará con los recursos que se contemplen en el presupuesto del Ministerio de Economía, Fomento y Turismo y, en lo que faltare, con cargo a la Partida Presupuestaria del Tesoro Público del año presupuestario correspondiente.

@@ -1,4 +1,0 @@
-# Ley 21717
-## Artículo 8
-
-Artículo 8.- La sepultación o cremación deberá realizarse únicamente dentro del cementerio o crematorio legalmente autorizado para ello, de acuerdo con lo dispuesto en el Libro VIII del Código Sanitario.

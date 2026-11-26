@@ -1,4 +1,0 @@
-# Ley 21713
-## Artículo 16
-
-Artículo 16.- Reemplázase en la partida 00.23, de la Sección 0, sobre Tratamientos Arancelarios Especiales, del Arancel Aduanero, contenido en el decreto N° 473, de 2022, del Ministerio de Hacienda, el guarismo "41" por "500".

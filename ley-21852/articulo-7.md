@@ -1,4 +1,0 @@
-# Ley 21852
-## Artículo 7
-
-Artículo 7.- Una vez concluida la obra e inaugurado el monumento, éste tendrá la calidad de monumento público y quedará sometido al régimen jurídico de los monumentos públicos establecido en el artículo 17 de la ley N° 17.288, sobre Monumentos Nacionales, correspondiendo su tuición al Consejo de Monumentos Nacionales y su mantención a la municipalidad respectiva.".

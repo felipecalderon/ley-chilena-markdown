@@ -1,4 +1,0 @@
-# Ley 21802
-## Artículo 84
-
-Artículo decimosexto.- El mayor gasto fiscal que represente la aplicación de la presente ley durante el primer año presupuestario de su entrada en vigencia se financiará con cargo al presupuesto de la Subsecretaría de Prevención del Delito y, en lo que falte, con recursos provenientes de la partida presupuestaria Tesoro Público. En los años siguientes, se estará a lo que considere la Ley de Presupuestos del Sector Público respectiva.".

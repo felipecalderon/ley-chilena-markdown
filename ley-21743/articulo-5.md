@@ -1,4 +1,0 @@
-# Ley 21743
-## Artículo 5
-
-Artículo 5°.- Listado de enfermedades poco frecuentes, raras o huérfanas. El Ministerio de Salud deberá elaborar un listado de enfermedades poco frecuentes, raras o huérfanas, de acuerdo con la prevalencia de dichas enfermedades en el país, el cual será aprobado por resolución. Este listado tendrá una vigencia de dos años. Si no se hubiere modificado al vencimiento del plazo señalado precedentemente, se entenderá prorrogado por otros dos años y así sucesivamente.

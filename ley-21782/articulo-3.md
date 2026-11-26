@@ -1,4 +1,0 @@
-# Ley 21782
-## Artículo 3
-
-Artículo 3°.- Del régimen jurídico de las rompientes de las olas. A las rompientes de las olas que se forman a lo largo del litoral de la República les resultará aplicable lo dispuesto en el artículo 589 del Código Civil.

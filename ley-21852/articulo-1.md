@@ -1,4 +1,0 @@
-# Ley 21852
-## Artículo 1
-
-"Artículo 1.- Autorízase erigir un monumento en la comuna de Lota, en memoria del escritor chileno Baldomero Lillo Figueroa, destinado a relevar su aporte a la literatura nacional y a la representación de la vida y cultura minera del país.

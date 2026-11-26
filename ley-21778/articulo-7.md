@@ -1,4 +1,0 @@
-# Ley 21778
-## Artículo 7
-
-Artículo 7º.- El establecimiento educacional deberá velar por la protección de la salud integral de los niños, niñas y adolescentes durante la realización de actividad física y deporte.

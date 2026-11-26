@@ -1,4 +1,0 @@
-# Ley 21788
-## Artículo 43
-
-Artículo segundo.- Los reglamentos a que hace referencia el artículo anterior deberán ser dictados por el Ministerio de las Culturas, las Artes y el Patrimonio dentro del plazo de seis meses contado desde el vencimiento del plazo establecido en el artículo siguiente.

@@ -1,4 +1,0 @@
-# Ley 21802
-## Artículo 10
-
-Artículo 10.- Supresión del cargo de director o directora de seguridad pública comunal. El alcalde sólo podrá suprimir el cargo de director o directora de seguridad pública comunal con acuerdo de la mayoría absoluta del concejo municipal.

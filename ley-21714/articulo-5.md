@@ -1,4 +1,0 @@
-# Ley 21714
-## Artículo 5
-
-Artículo 5.- Si al concluir la construcción del monumento quedan excedentes de las donaciones y aportes monetarios recibidos, serán destinados a los fines culturales y artísticos que la comisión especial determine.

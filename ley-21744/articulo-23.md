@@ -1,4 +1,0 @@
-# Ley 21744
-## Artículo 23
-
-Artículo 23.- Le corresponderá al Servicio la planificación y ejecución de las acciones relativas a la protección contra incendios forestales. Lo anterior deberá ser realizado en coordinación con los miembros del Sistema Nacional de Prevención y Respuesta ante Desastres.

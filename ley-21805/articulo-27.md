@@ -1,4 +1,0 @@
-# Ley 21805
-## Artículo 27
-
-Artículo 27.- Ministerio de la Mujer y la Equidad de Género. El Ministerio de la Mujer y la Equidad de Género velará por la promoción, coordinación, consistencia y coherencia de las políticas, planes, servicios y prestaciones en materia de género relacionadas con apoyos y cuidados.

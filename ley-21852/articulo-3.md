@@ -1,4 +1,0 @@
-# Ley 21852
-## Artículo 3
-
-Artículo 3.- Créase un fondo especial destinado a recibir las erogaciones, donaciones y demás aportes señalados en el artículo 2, con el objeto de financiar la iniciativa contemplada en esta ley.

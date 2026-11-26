@@ -1,4 +1,0 @@
-# Ley 21788
-## Artículo 18
-
-Artículo 18.- El Comité Interinstitucional deberá emitir observaciones fundadas respecto de las medidas de implementación que contendrá el Plan Nacional de Artesanía, elaborado por la Subsecretaría de las Culturas y las Artes.

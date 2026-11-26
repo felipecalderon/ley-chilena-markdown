@@ -1,4 +1,0 @@
-# Ley 21800
-## Artículo 25
-
-Artículo 25.- Sustitúyese, en el numeral 6 del artículo 278 del Código de Aguas, la expresión "literal l) del artículo 14" por "artículo 17 bis".

@@ -1,4 +1,0 @@
-# Ley 21714
-## Artículo 2
-
-Artículo 2.- Créase un fondo para dar cumplimiento a lo señalado en el artículo precedente constituido por donaciones y aportes privados que se destinarán a la concreción e instalación del referido monumento.

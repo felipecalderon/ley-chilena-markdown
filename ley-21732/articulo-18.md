@@ -1,4 +1,0 @@
-# Ley 21732
-## Artículo 18
-
-Artículo 18.- Para la investigación de los delitos sancionados en la presente ley, el fiscal dispondrá un plazo especial de investigación de tres años contado desde la fecha en que la investigación hubiere sido formalizada.

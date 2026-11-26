@@ -1,4 +1,0 @@
-# Ley 21846
-## Artículo 2
-
-Artículo 2.- Establécese el domingo inmediatamente siguiente y consecutivo al día señalado en el artículo precedente como el "Día Nacional del Encuentro Familiar".

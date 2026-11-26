@@ -1,4 +1,0 @@
-# Ley 21713
-## Artículo 25
-
-Artículo noveno.- Las modificaciones incorporadas por el artículo 9 de esta ley en el decreto con fuerza de ley Nº 329, de 1979, que aprueba la ley orgánica del Servicio Nacional de Aduanas, entrarán en vigencia según lo dispuesto en el artículo transitorio final.

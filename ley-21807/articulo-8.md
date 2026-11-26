@@ -1,4 +1,0 @@
-# Ley 21807
-## Artículo 8
-
-Artículo primero.- El artículo 27 ter incorporado en la Ley General de Urbanismo y Construcciones, solo será aplicable a los procesos de planificación territorial iniciados con posterioridad a la entrada en vigencia de esta ley.

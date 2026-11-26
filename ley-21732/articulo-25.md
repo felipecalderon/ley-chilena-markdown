@@ -1,4 +1,0 @@
-# Ley 21732
-## Artículo 25
-
-Artículo 25.- Incorpórase en el artículo 1º de la ley Nº 18.216, que establece penas que indica como sustitutivas a las penas privativas o restrictivas de libertad, el siguiente inciso cuarto, nuevo, pasando el actual inciso cuarto a ser inciso quinto, y así sucesivamente: "Tratándose de los autores de los delitos consumados que la ley califica como terroristas, no podrán aplicarse las penas señaladas en el inciso primero ni la del artículo 33.".

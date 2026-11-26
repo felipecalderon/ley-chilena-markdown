@@ -1,4 +1,0 @@
-# Ley 21713
-## Artículo 11
-
-Artículo 11.- Reemplázase en el inciso primero del artículo 4 de la ley Nº 20.853, que fortalece el Servicio de Impuestos Internos para implementar la reforma tributaria, la expresión "diarios de circulación nacional" por "diarios de circulación nacional o diarios electrónicos".

@@ -1,4 +1,0 @@
-# Ley 21710
-## Artículo 1
-
-"Artículo 1.- Declárase el 12 de mayo de cada año como el día de la libertad de información, del derecho a la comunicación y del periodismo independiente y comunitario.

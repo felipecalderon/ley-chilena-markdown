@@ -1,4 +1,0 @@
-# Ley 21770
-## Artículo 28
-
-Artículo 28.- Los órganos sectoriales mantendrán publicada en su sitio web institucional la información sobre los procedimientos de su competencia, y señalarán los trámites que los componen, los plazos aplicables y los formularios y antecedentes requeridos para la presentación de una solicitud, así como los efectos que produzca el silencio administrativo que haga valer la persona solicitante. Cada órgano sectorial será responsable del envío de dicha información a la Oficina de Autorizaciones Sectoriales e Inversión, en la oportunidad y forma que éste determine, para su publicación en el Sistema de Información Unificado de Permisos Sectoriales a que se refiere el Título VI. Lo establecido en los incisos anteriores constituye una obligación de transparencia activa de los órganos sectoriales de conformidad con el Título III de la ley N° 20.285.

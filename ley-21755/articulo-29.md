@@ -1,4 +1,0 @@
-# Ley 21755
-## Artículo 29
-
-Artículo 29.- Reemplázase en el artículo 1° transitorio de la ley N° 20.241, que establece un incentivo tributario a la inversión en investigación y desarrollo, el guarismo "2025" por "2035", las dos veces que aparece.
