@@ -1,0 +1,4 @@
+# Ley 21769
+## Artículo 9
+
+Artículo 9.- La dirección superior, la organización y la administración del Servicio de Auditoría Interna de Gobierno corresponderá al Auditor General de Gobierno, quien será el jefe superior del Servicio. El Auditor General de Gobierno deberá contar con un título profesional o grado académico de licenciado de una carrera de, a lo menos, ocho semestres de duración, otorgado por una Universidad o Instituto Profesional del Estado, o reconocido por éste, o aquellos títulos validados en Chile de acuerdo con la legislación vigente, y acreditar una experiencia laboral en materias de auditoría interna no inferior a 10 años.
