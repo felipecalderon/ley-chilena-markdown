@@ -1,0 +1,4 @@
+# Ley 21789
+## Artículo transitorio
+
+Artículo transitorio.- La presente ley entrará en vigencia el primer día del sexto mes siguiente al de su publicación en el Diario Oficial, periodo dentro del que deberá dictarse el reglamento al que hacen referencia el artículo 145 bis B y la resolución establecida en el artículo 145 bis G por la Dirección del Trabajo.".

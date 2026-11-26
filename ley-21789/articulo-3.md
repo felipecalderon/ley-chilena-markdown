@@ -1,0 +1,4 @@
+# Ley 21789
+## Artículo 3
+
+Artículo 3.- Declárase el 18 de diciembre de cada año como el Día Nacional de las y los Buzos de Chile.
