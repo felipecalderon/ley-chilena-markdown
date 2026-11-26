@@ -1,0 +1,4 @@
+# Ley 21651
+## Artículo quinto
+
+Artículo quinto.- Todo acuerdo de aquellos que señala el inciso quinto del artículo 50 de la Ley General de Pesca y Acuicultura, celebrado con anterioridad a la publicación en el Diario Oficial de la presente ley, mantendrá su vigencia en los términos que haya sido pactado.".
