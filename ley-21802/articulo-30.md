@@ -1,0 +1,4 @@
+# Ley 21802
+## Artículo 30
+
+Artículo 30.- Prestación de auxilio. En el ejercicio de sus funciones las inspectoras y los inspectores de seguridad municipal estarán facultados para prestar auxilio inmediato a quienes hayan sufrido alguna afectación a su integridad física y a las víctimas en caso de delito flagrante.
