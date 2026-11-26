@@ -1,0 +1,4 @@
+# Ley 21815
+## Artículo 5
+
+Artículo 5.- Procedimiento para el establecimiento de ferias libres. Corresponderá a cada municipalidad determinar el establecimiento de una feria libre. Este procedimiento deberá contemplar las siguientes etapas: a) Iniciativa para el establecimiento de una feria libre. b) Informe de sostenibilidad y factibilidad. c) Pronunciamiento del Consejo Participativo Comunal de Ferias Libres. d) Acuerdo del concejo municipal. e) Emisión de decreto alcaldicio de establecimiento de la feria libre.
