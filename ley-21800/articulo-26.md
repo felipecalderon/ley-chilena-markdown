@@ -1,0 +1,4 @@
+# Ley 21800
+## Artículo 26
+
+Artículo 26.- Incorpórase, en el artículo 2 de la ley N° 21.595, sobre delitos económicos, un numeral 34, nuevo, del siguiente tenor: "34. Los artículos 15 y 17 de la ley que regula la extracción de áridos.".
