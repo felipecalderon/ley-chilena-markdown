@@ -1,0 +1,4 @@
+# Ley 21830
+## Artículo 3
+
+Artículo 3.- A contar del 1 de mayo de 2026, elévase a $356.815 el ingreso mínimo mensual para efectos no remuneracionales.
