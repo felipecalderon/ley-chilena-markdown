@@ -1,0 +1,4 @@
+# Ley 21837
+## Artículo 3
+
+Artículo 3.- Solo se podrán otorgar los permisos de circulación provisional regulados en esta ley a los vehículos que participen en competencias deportivas autorizadas de conformidad con el artículo 164 de la Ley N° 18.290, de Tránsito.
