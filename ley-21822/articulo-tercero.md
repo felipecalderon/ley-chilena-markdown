@@ -1,0 +1,4 @@
+# Ley 21822
+## Artículo tercero
+
+Artículo tercero.- El Comité Interministerial de Desarrollo Social y Familia deberá sesionar para conocer de las materias establecidas en el artículo 1°, relacionadas con personas mayores, dentro de los treinta días desde la entrada en vigencia de esta ley, de acuerdo al artículo primero transitorio.

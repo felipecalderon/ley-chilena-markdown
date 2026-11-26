@@ -1,0 +1,4 @@
+# Ley 21822
+## Artículo 26
+
+Artículo 26.- Deber de publicidad. Las personas naturales o jurídicas a las que resulte aplicable esta ley deberán publicitar el número de entradas disponibles exclusivamente para personas mayores en sus canales de venta al público, dentro del plazo reservado para tales efectos.
