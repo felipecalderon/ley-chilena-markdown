@@ -1,0 +1,4 @@
+# Ley 21832
+## Artículo segundo
+
+Artículo segundo.- Las disposiciones de la presente ley se aplicarán exclusivamente a los accidentes sufridos o enfermedades contraídas por los miembros de los Cuerpos de Bomberos en actos de servicio o actividades bomberiles que tengan lugar con posterioridad a su entrada en vigencia.".
