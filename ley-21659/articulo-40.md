@@ -1,0 +1,4 @@
+# Ley 21659
+## Artículo 40
+
+Artículo 40.- El reglamento de la presente ley regulará el equipamiento, implementos, procedimientos, dotaciones, solemnidades y cuantías sujetas a las disposiciones de este párrafo.

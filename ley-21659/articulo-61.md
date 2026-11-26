@@ -1,0 +1,4 @@
+# Ley 21659
+## Artículo 61
+
+Artículo 61.- Las capacitaciones del personal de seguridad privada deberán distinguir entre los distintos niveles de riesgo y propenderán a la especialización según el tipo de actividad de seguridad privada que desempeñen, de acuerdo con lo señalado en el artículo 2.

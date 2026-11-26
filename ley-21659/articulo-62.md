@@ -1,0 +1,4 @@
+# Ley 21659
+## Artículo 62
+
+Artículo 62.- El reglamento de la presente ley establecerá la forma, contenidos, modalidades, duración y especializaciones de los distintos programas de capacitación.

@@ -1,0 +1,4 @@
+# Ley 21659
+## Artículo 33
+
+Artículo 33.- Se entenderá por empresas de seguridad privada aquellas que tengan por objeto suministrar bienes o prestar servicios destinados a la protección de personas, bienes y procesos productivos de las actividades descritas en el artículo 2 y dispongan de medios materiales, técnicos y humanos para ello.

@@ -1,0 +1,4 @@
+# Ley 21659
+## Artículo 76
+
+Artículo 76.- Las normas de este Título se aplicarán no obstante las medidas y las fiscalizaciones que adopten y efectúen Carabineros de Chile, la autoridad sanitaria, la Superintendencia de Electricidad y Combustibles, u otro organismo con competencia en la materia y dentro de sus facultades legales.

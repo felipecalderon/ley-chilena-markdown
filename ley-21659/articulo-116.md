@@ -1,0 +1,4 @@
+# Ley 21659
+## Artículo 116
+
+Artículo 116.- Créase en la Planta de Directivos, cargos de exclusiva confianza de la Subsecretaría de Prevención del Delito, un cargo de Jefe de División grado 3° E.U.S. Increméntase en doce cupos la dotación máxima vigente de personal de la Subsecretaría de Prevención del Delito.
