@@ -1,0 +1,4 @@
+# Ley 21813
+## Artículo 17
+
+Artículo 17.- Regla supletoria. Con todo, en lo no regulado precedentemente, serán aplicables las disposiciones sobre servidumbres contempladas en el Título VII del Libro Primero del Código de Aguas.

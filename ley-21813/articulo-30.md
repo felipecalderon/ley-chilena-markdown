@@ -1,0 +1,4 @@
+# Ley 21813
+## Artículo 30
+
+Artículo 30.- Infracciones. Las infracciones a las obligaciones contenidas en esta ley y su reglamento se califican, atendida su entidad, en gravísimas, graves y leves.

@@ -1,0 +1,4 @@
+# Ley 21813
+## Artículo 25
+
+Artículo 25.- De las condiciones de ejercicio de la concesión o destinación de desalinización de agua de mar. El concesionario ejecutará la concesión o destinación regulada en la presente ley, de acuerdo con las condiciones establecidas por el acto administrativo de otorgamiento.
