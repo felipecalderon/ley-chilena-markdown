@@ -1,0 +1,4 @@
+# Ley 21846
+## Artículo 3
+
+Artículo 3.- Si el día 1 de noviembre correspondiere a un día jueves, viernes o sábado, las conmemoraciones establecidas en los artículos precedentes se efectuarán el fin de semana inmediatamente siguiente.
