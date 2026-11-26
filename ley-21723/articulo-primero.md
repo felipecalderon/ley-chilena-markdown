@@ -1,0 +1,4 @@
+# Ley 21723
+## Artículo primero
+
+Artículo primero.- La presente ley entrará en vigencia, para cada una de las ramas de las Fuerzas Armadas, en la fecha de inicio de su respectivo proceso de acuartelamiento del contingente del servicio militar obligatorio siguiente a la fecha de la publicación de esta ley en el Diario Oficial.
