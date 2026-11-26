@@ -1,0 +1,4 @@
+# Ley 21784
+## Artículo 2°
+
+Artículo 2°.- Las referencias que hagan las leyes, reglamentos y demás normas jurídicas, contratos o actos administrativos al Servicio de Salud Viña del Mar-Quillota deben entenderse efectuadas al Servicio de Salud Viña del Mar-Quillota-Petorca.
