@@ -1,0 +1,4 @@
+# Ley 21660
+## Artículo 7º
+
+Artículo 7º.- Elimínase, en el literal i) del artículo 10 de la ley Nº 19.300, que aprueba Ley sobre Bases Generales del Medio Ambiente, la expresión ", turba".
