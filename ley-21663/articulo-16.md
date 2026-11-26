@@ -1,0 +1,4 @@
+# Ley 21663
+## Artículo 16
+
+Artículo 16. Nombramiento de autoridades. La Agencia estará afecta al Sistema de Alta Dirección Pública establecido en la ley Nº 19.882 hasta el segundo nivel jerárquico.

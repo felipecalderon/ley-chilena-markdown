@@ -1,0 +1,4 @@
+# Ley 21663
+## Artículo 54
+
+Artículo 54. Incorpórase, en el artículo 25 de la ley N° 20.424, estatuto orgánico del Ministerio de Defensa Nacional, la siguiente letra k), nueva: "k) Conducir al Equipo de Respuesta a Incidentes de Seguridad Informática de la Defensa Nacional en coordinación con la Subsecretaría de Defensa.".
