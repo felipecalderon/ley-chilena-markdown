@@ -1,0 +1,4 @@
+# Ley 21755
+## Artículo 5
+
+Artículo 5.- La modificación establecida en el artículo 4 precedente se aplicará con la gradualidad establecida en el numeral 2 del artículo primero transitorio de la ley N° 21.561.
