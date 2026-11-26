@@ -1,0 +1,4 @@
+# Ley 21840
+## Artículo 10
+
+Artículo 10.- Gasto Fiscal. El mayor gasto fiscal que represente la aplicación de esta ley se financiará con cargo al presupuesto del Ministerio del Trabajo y Previsión Social. No obstante, el Ministerio de Hacienda, con cargo a la Partida del Tesoro Público, suplementará el presupuesto de dicho Ministerio para el financiamiento del gasto que implique este beneficio y su implementación.
