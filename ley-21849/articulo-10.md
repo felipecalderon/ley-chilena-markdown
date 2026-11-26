@@ -1,0 +1,4 @@
+# Ley 21849
+## Artículo 10
+
+Artículo 10.- Informes. Las Fuerzas de Orden y Seguridad Pública enviarán informes semestrales al Ministerio de Seguridad Pública, por medio de la subsecretaría respectiva, que contengan información estadística relativa al uso de la fuerza y episodios violentos en el mantenimiento del orden público o la seguridad pública interior.

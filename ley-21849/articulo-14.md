@@ -1,0 +1,4 @@
+# Ley 21849
+## Artículo 14
+
+Artículo 14.- Los informes señalados en el artículo 10 también deberán ser enviados al Ministerio de Defensa Nacional en los casos regulados en el presente Título.
