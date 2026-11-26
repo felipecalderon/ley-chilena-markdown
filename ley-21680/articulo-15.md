@@ -1,0 +1,4 @@
+# Ley 21680
+## Artículo 15
+
+Artículo 15.- Venta o cesión de cartera de créditos de reportantes. Los reportantes que vendan, cedan o traspasen obligaciones reportables, deberán informar ese hecho a la Comisión, e individualizar al adquirente o cesionario, en los plazos y forma que aquella determine, mediante norma de carácter general.

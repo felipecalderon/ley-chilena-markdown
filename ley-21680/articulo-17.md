@@ -1,0 +1,4 @@
+# Ley 21680
+## Artículo 17
+
+Artículo 17.- Regulación supletoria. En lo no regulado por esta ley se aplicará supletoriamente lo dispuesto en la ley Nº 19.628, sobre protección de la vida privada, con la salvedad de su Título III, de conformidad con lo estipulado por el artículo 11 de esta ley.
