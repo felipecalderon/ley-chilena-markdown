@@ -1,0 +1,4 @@
+# Ley 21846
+## Artículo 4
+
+Artículo 4.- Corresponderá al Ministerio de Desarrollo Social y Familia, dentro del marco de sus atribuciones y disponibilidad presupuestaria, promover la difusión y el conocimiento público de las conmemoraciones establecidas en los artículos precedentes.".
