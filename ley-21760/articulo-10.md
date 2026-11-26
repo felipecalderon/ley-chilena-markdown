@@ -1,0 +1,4 @@
+# Ley 21760
+## Artículo 10
+
+Artículo 10.- Principios, derechos y garantías que informan la adopción. El sistema de adopción se rige por los principios, derechos y garantías contenidos en el Título II de la Ley de Garantías.
