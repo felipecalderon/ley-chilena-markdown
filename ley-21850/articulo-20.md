@@ -1,0 +1,4 @@
+# Ley 21850
+## Artículo 20
+
+Artículo 20.- Suspéndese, para los años 2028 y 2029, el ingreso de nuevas instituciones de educación superior al sistema de financiamiento institucional para la gratuidad regulado en el Título V de la ley N° 21.091.

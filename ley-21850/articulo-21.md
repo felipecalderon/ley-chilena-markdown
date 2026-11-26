@@ -1,0 +1,4 @@
+# Ley 21850
+## Artículo 21
+
+Artículo 21.- Reemplázase en el inciso primero del artículo 5 de la ley N° 20.948 el guarismo "2.200" por "6.000".
