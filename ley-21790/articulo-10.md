@@ -1,0 +1,4 @@
+# Ley 21790
+## Artículo 10
+
+Artículo 10.- Lo dispuesto en los artículos 6, 7 y 8 será aplicable a los postulantes que realicen su práctica profesional conforme al numeral 5) del artículo 523 del Código Orgánico de Tribunales.
