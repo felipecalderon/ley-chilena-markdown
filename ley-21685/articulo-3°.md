@@ -1,0 +1,4 @@
+# Ley 21685
+## Artículo 3°
+
+Artículo 3°.- Sustitúyese, en el inciso segundo del artículo 1° de la ley N° 18.020, que establece subsidio familiar para personas de escasos recursos y modifica normas que indica, el guarismo "20.328" por "21.243".
