@@ -1,0 +1,4 @@
+# Ley 21674
+## Artículo noveno
+
+Artículo noveno.- La Superintendencia de Salud informará al Fondo Nacional de Salud acerca de aquellas personas que se encuentran en las situaciones descritas en los artículos sexto, séptimo y octavo, transitorios, de la presente ley.
