@@ -1,0 +1,4 @@
+# Ley 21718
+## Artículo 6
+
+Artículo 6.- Introdúcense las siguientes modificaciones en el inciso duodécimo del artículo 17 D de la ley Nº 19.496, que Establece Normas sobre Protección de los Derechos de los Consumidores: 1. Sustitúyese la expresión "cuarenta y cinco días" por "diez días". 2. Eliminado.
