@@ -1,0 +1,4 @@
+# Ley 21719
+## Artículo quinto
+
+Artículo quinto.- Los órganos públicos que establezcan un encargado de prevención o delegado de protección de datos personales deberán designar para ello a un funcionario de la dotación vigente del respectivo organismo.
