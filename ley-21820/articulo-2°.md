@@ -1,0 +1,4 @@
+# Ley 21820
+## Artículo 2°
+
+Artículo 2°.- El monumento se erigirá en la ciudad de Santiago, y su lugar de emplazamiento será la Plaza de la Ciudadanía.
