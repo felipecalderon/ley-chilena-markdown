@@ -1,0 +1,4 @@
+# Ley 21788
+## Artículo 41
+
+Artículo 41.- Intercálase en el numeral 1 del artículo 3 de la ley N°21.045, que Crea el Ministerio de las Culturas, las Artes y el Patrimonio, entre la palabra "audiovisual" y la conjunción "y", la expresión ", artesanía".
