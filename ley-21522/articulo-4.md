@@ -1,0 +1,4 @@
+# Ley 21522
+## Artículo 4
+
+Artículo 4.- Sustitúyese en el artículo 4 de la ley N° 20.084, que establece un sistema de responsabilidad de los adolescentes por infracciones a la ley penal, la expresión "366 quinquies" por "367 quáter inciso segundo,".

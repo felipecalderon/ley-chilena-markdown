@@ -1,0 +1,4 @@
+# Ley 21522
+## Artículo 9
+
+Artículo 9.- Introdúcense en el literal a) del artículo 27 de la ley N° 19.913, que crea la Unidad de Análisis Financiero y modifica diversas disposiciones en materia de lavado y blanqueo de activos, las siguientes modificaciones: 1. Elimínase la expresión ", 366 quinquies". 2. Reemplázase la expresión "374 bis" por "367 quáter, 367 septies".
