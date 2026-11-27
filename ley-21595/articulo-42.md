@@ -1,0 +1,4 @@
+# Ley 21595
+## Artículo 42
+
+Artículo 42.- Medidas cautelares solicitadas por el Ministerio Público. El Ministerio Público podrá solicitar al juez competente las medidas que sean necesarias para asegurar activos patrimoniales con el fin de hacer el comiso de ganancias conforme a este Título.

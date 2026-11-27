@@ -1,0 +1,4 @@
+# Ley 21595
+## Artículo 64
+
+Artículo 64.- Derogado.
