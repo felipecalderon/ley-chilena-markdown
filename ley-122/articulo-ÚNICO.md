@@ -1,4 +1,4 @@
 # Ley 122
-## Artículo único
+## Artículo ÚNICO
 
-Artículo único: Promúlgase el Protocolo de Enmienda al Acuerdo de Asociación Económica Integral entre el Gobierno de la República de Chile y el Gobierno de la República de Indonesia para la incorporación de disposiciones sobre Comercio de Servicios, suscrito en Yakarta, Indonesia, con fecha 21 de noviembre de 2022 y que entrará en vigor el 23 de septiembre de 2025; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
+Artículo único: Promúlgase el Convenio 190 sobre la violencia y el acoso, adoptado por la Conferencia General de la Organización Internacional del Trabajo, el 21 de junio de 2019; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
