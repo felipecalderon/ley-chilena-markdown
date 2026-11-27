@@ -1,0 +1,4 @@
+# Ley 21604
+## Artículo 3
+
+Artículo 3.- Los vehículos a los cuales se conceda la autorización prevista en el artículo 1 sólo podrán ser vehículos nuevos, no inscritos previamente en el Registro de Vehículos Motorizados que dispone el Título XVIII de la Ley de Tránsito.
