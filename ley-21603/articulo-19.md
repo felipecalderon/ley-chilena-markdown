@@ -1,0 +1,4 @@
+# Ley 21603
+## Artículo 19
+
+Artículo 19.- Patrimonio. El patrimonio de la Comisión estará conformado por: 1. El aporte que se contemple anualmente en la Ley de Presupuestos. 2. Los recursos que se otorguen por leyes especiales.
