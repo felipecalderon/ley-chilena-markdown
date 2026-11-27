@@ -1,0 +1,4 @@
+# Ley 40 EXENTA
+## Artículo séptimo
+
+Séptimo: Delégase en la abogada de la Unidad de Coordinación Regulatoria de la División Jurídica de la Subsecretaría de Energía, doña Valentina Martínez Marchant, facultades para comparecer y dirigir la Audiencia Pública indicada en el numeral anterior.
