@@ -1,0 +1,4 @@
+# Ley 21531
+## Artículo 4
+
+Artículo 4.- Del acceso a la salud. El Estado velará que toda persona con fibromialgia y/o dolores crónicos no oncológicos tenga acceso libre e igualitario al sistema previsional de salud y a su adecuada protección independiente del tratamiento médico elegido para paliar el dolor.

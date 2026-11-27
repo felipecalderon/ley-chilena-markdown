@@ -1,0 +1,4 @@
+# Ley 21531
+## Artículo 5
+
+Artículo 5.- Licencias médicas. Las licencias médicas que se otorguen por fibromialgia o por dolores crónicos no oncológicos no podrán rechazarse por su solo diagnóstico, ni sujetarse a un procedimiento especial, particular o discriminatorio que afecte el normal proceso de tramitación.

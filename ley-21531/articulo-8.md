@@ -1,0 +1,4 @@
+# Ley 21531
+## Artículo 8
+
+Artículo 8.- Acciones de promoción y capacitación. En el ámbito de sus competencias, el Ministerio de Salud promoverá la implementación de acciones de promoción y capacitación, sobre el diagnóstico, pronóstico y alternativas terapéuticas de la fibromialgia y de los dolores crónicos no oncológicos.
