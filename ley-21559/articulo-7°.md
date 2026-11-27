@@ -1,0 +1,4 @@
+# Ley 21559
+## Artículo 7°
+
+Artículo 7°.- Del día de las enfermedades inflamatorias intestinales. Para su difusión y concientización, establécese el 19 de mayo de cada año como el Día Nacional de las Enfermedades Inflamatorias Intestinales.".
