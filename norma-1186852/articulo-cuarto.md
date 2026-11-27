@@ -1,0 +1,4 @@
+# Ley 898 EXENTA
+## Artículo cuarto
+
+Artículo cuarto: De conformidad a lo dispuesto en el artículo 143º del Reglamento y el artículo 2º de la resolución exenta Nº 703, los cargos establecidos en el artículo primero precedente entrarán en vigor a contar del 1º de enero de 2023.
