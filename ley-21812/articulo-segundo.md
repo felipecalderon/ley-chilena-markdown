@@ -1,0 +1,4 @@
+# Ley 21812
+## Artículo segundo
+
+Artículo segundo.- Las disposiciones contenidas en el número 14 del artículo 1° y en el artículo 3° de esta ley entrarán en vigencia a contar del primero de enero del año siguiente a la publicación de la presente ley.
