@@ -1,0 +1,4 @@
+# Ley 21578
+## Artículo 3
+
+Artículo 3.- A contar del 1 de mayo de 2023, elévase a $283.619 el ingreso mínimo mensual para efectos no remuneracionales.
