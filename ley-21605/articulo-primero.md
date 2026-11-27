@@ -1,0 +1,4 @@
+# Ley 21605
+## Artículo primero
+
+Artículo primero.- El Ministerio del Deporte deberá adecuar los planes y programas de la política nacional del deporte, de conformidad con lo dispuesto en el número 1 del artículo 1, dentro de los noventa días hábiles siguientes a la publicación de esta ley.

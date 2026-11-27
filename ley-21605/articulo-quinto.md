@@ -1,0 +1,4 @@
+# Ley 21605
+## Artículo quinto
+
+Artículo quinto.- Los procedimientos disciplinarios que se encuentren en curso antes de la entrada en vigencia de la ley se continuarán rigiendo y sustanciando, hasta su completa tramitación, por la normativa vigente al momento de su instrucción.
