@@ -1,0 +1,4 @@
+# Ley 21563
+## Artículo octavo
+
+Artículo octavo.- El mayor gasto que represente la aplicación de esta ley durante el primer año presupuestario se financiará con cargo al presupuesto del Ministerio de Economía, Fomento y Turismo. En los años siguientes se estará a lo que considere la Ley de Presupuestos respectiva.
