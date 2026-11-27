@@ -1,0 +1,4 @@
+# Ley 21618
+## Artículo segundo
+
+Artículo segundo.- La actual Comisión Nacional de Control de Dopaje continuará en el ejercicio de sus funciones hasta que la Corporación se encuentre plenamente habilitada para el inicio de sus actividades.
