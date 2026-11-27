@@ -1,0 +1,8 @@
+# Ley 21591
+## Artículo 3
+
+Artículo 3.- Los explotadores mineros cuyas ventas anuales provengan en más de un 50% de cobre y superen el valor equivalente a 50.000 toneladas métricas de cobre fino quedarán sujetos al componente del Royalty Minero denominado "componente sobre el margen minero", aplicado sobre la renta imponible operacional minera ajustada del explotador minero. La tasa estará determinada según el margen operacional minero del respectivo ejercicio, de acuerdo con las siguientes reglas: 1. Si el margen operacional minero es igual o inferior a 20, la tasa aplicable ascenderá a 8%. 2. Cuando el margen operacional minero sea superior a 20 e igual o menor a 45, la tasa será el resultado de aplicar:
+![169100^21591.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795816520/ley-21591/db9018b61615f4961cf604c78650bfbbeef6d680a335d92aeffafba37abfa671.jpg)
+. En este caso la tasa efectiva máxima no superará un 12% 3. Cuando el margen operacional minero sea superior a 45 e igual o menor a 60, la tasa será el resultado de aplicar:
+![169101^21591-1.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795816520/ley-21591/cbd9e8d4bc17dc66c00fca13fa58361a36dd10b412a947e383df4182882da001.jpg)
+. En este caso la tasa efectiva máxima no superará un 26%. 4. Cuando el margen operacional minero sea superior a 60, se deberá aplicar una tasa del 26%. El componente sobre el margen minero no será aplicable cuando la renta imponible operacional minera ajustada determinada en un ejercicio sea negativa.
