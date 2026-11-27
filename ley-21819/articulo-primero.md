@@ -1,0 +1,4 @@
+# Ley 21819
+## Artículo primero
+
+Artículo primero.- Entrada en vigencia de la ley. La presente ley entrará en vigencia en la fecha de su publicación, sin perjuicio de las excepciones establecidas en las siguientes disposiciones transitorias.
