@@ -1,0 +1,4 @@
+# Ley 21646
+## Artículo primero
+
+Artículo primero.- Para efectos de lo dispuesto en el inciso sexto del artículo 108 del Código Sanitario, se entenderá por evidencia científica nueva aquella que ha sido obtenida con posterioridad a la entrada en vigencia de esta ley.
