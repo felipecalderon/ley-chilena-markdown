@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 126
+
+Artículo 126. Lenguaje claro. 1. Todo texto que provenga del proceso de generación de normas del proceso constitucional deberá estar redactado con miras a su comprensión, accesibilidad e inteligibilidad. 2. Los órganos que lo integran velarán por la calidad, claridad y sencillez del texto. Deberán utilizar lenguaje no discriminatorio, propendiendo a que toda persona quede comprendida en él. Emplearán un lenguaje que evite la utilización de duplicaciones, salvo que sean indispensables para el sentido de la frase. También evitarán el uso de signos impronunciables en el lenguaje oral. 3. La Secretaría tendrá la facultad para corregir en los textos aprobados los errores de referencia, ortografía, puntuación y redacción. 4. Con el propósito de facultar la labor de referencia a las normas constitucionales, éstas se redactarán numerando cada uno de sus incisos. Si un inciso contempla un listado, éste se hará mediante el uso de literales.

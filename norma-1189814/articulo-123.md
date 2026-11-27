@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 123
+
+Artículo 123. Determinación de montos de asignaciones y su auditoría. 1. Corresponderá al Consejo Resolutivo de Asignaciones Parlamentarias a que se refiere el artículo 66 de la ley Nº 18.918, la determinación de los montos de las asignaciones y reembolso de gastos que corresponderán a los integrantes de los órganos responsables del proceso constitucional. 2. Todas las asignaciones y reembolsos estarán sujetas a rendición ante el órgano interno que determine el Secretaría General y serán auditados por el Comité de Auditoría Parlamentaria a que alude el artículo 66 A de la ley Nº 18.918.

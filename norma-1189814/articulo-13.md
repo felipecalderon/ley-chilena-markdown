@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 13
+
+Artículo 13. Clausura del debate. 1. Durante la discusión, un integrante de la Comisión Experta o el delegado o delegada de una bancada del Consejo Constitucional, respectivamente, o un integrante de una comisión o subcomisión, podrá pedir por escrito la clausura del debate acerca de un artículo, un capítulo u otro asunto que se deba resolver, después de haberse ocupado en él la totalidad de una sesión. Esta proposición se votará en seguida, sin discusión. 2. Si se aprueba la clausura por la mayoría absoluta de los integrantes en ejercicio, se votará inmediatamente el asunto sometido a discusión. Si se rechaza, podrá renovarse la petición después de haberse destinado al debate una hora adicional.

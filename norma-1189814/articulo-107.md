@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 107
+
+Artículo 107. Financiamiento y apoyo logístico. 1. En conformidad con lo establecido en el artículo 157, inciso primero, de la Constitución Política de la República, se deberá dotar oportunamente a las universidades coordinadoras, de los recursos financieros necesarios a los efectos de llevar a cabo el proceso de participación ciudadana, lo que se podrá materializar mediante convenios específicos o mecanismos ya establecidos en la legislación. 2. Los órganos del Estado competentes prestarán toda la colaboración necesaria a la Secretaría Ejecutiva de Participación Ciudadana para el cumplimiento del mandato constitucional, en virtud de los convenios que celebren.

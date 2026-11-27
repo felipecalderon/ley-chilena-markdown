@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 47
+
+Artículo 47. Conformación de las bancadas. 1. Cada bancada estará conformada por un mínimo de cinco consejeros. Para tal efecto, los consejeros de un mismo partido político, lista o pacto electoral se deben juntar y conformar una bancada. 2. Los partidos políticos, listas o pactos electorales y los consejeros de pueblos originarios que no alcancen a conformar una bancada, deben juntarse y formar una, siempre que unidos alcancen a lo menos el número de cinco. Si no alcanzan esa cantidad, deben ingresar a otra bancada con la autorización de ésta. 3. Una vez conformada una bancada, sus integrantes no podrán cambiarse a otra por motivo alguno.

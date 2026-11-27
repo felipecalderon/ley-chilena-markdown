@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 55
+
+Artículo 55. Iniciativas. 1. Los integrantes de la Comisión Experta presentarán iniciativas de normas constitucionales por capítulos dentro del plazo de 15 días desde la aprobación de la estructura constitucional. 2. Las iniciativas deben presentarse ante la Secretaría de la Comisión, por escrito, con la firma de no menos de cinco ni más de diez comisionados o comisionadas. 3. Cada iniciativa debe referirse a un solo capítulo constitucional, de aquellos considerados como tales en la propuesta de estructura constitucional; regularlo y contener una exposición de motivos y el articulado permanente y transitorio. Las normas transitorias se discutirán simultáneamente con las normas permanentes que complementan. 4. Si la iniciativa no reúne alguno de los requisitos indicados en los incisos precedentes, no se tramitará. 5. La Secretaría debe registrar y publicar las iniciativas admitidas a tramitación.

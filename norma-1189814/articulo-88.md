@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 88
+
+Artículo 88. Propuestas de solución y quorum. 1. Las propuestas de solución solo pueden ser presentadas por integrantes de la Comisión Mixta, por escrito y con forma de articulado, con la firma de tres de sus integrantes, ante la Secretaría de la Comisión. 2. Las propuestas de solución deben ser presentadas a más tardar el día subsiguiente al de su instalación. 3. Las propuestas de solución pueden ser objeto de enmiendas, las que se presentarán por escrito por los integrantes de la Comisión Mixta, durante las sesiones en que se discutan y voten. 4. Las propuestas de solución deben aprobarse con el voto favorable de los tres quintos de los integrantes de la comisión mixta. 5. La comisión mixta debe adoptar sus propuestas de solución en el plazo de cinco días contado desde su instalación.

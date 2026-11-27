@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 53
+
+Artículo 53. Reemplazo. 1. Los integrantes de las comisiones pueden ser reemplazados, de manera temporal o permanente, a propuesta del respectivo delegado de la bancada a la que pertenecen. El documento en el que conste el reemplazo debe indicar las fechas o sesiones en que regirá. 2. De los reemplazos se dejará constancia en el acta de la sesión de la comisión. El reemplazo deberá estar suscrito por el delegado de la bancada de que se trate. En el caso de un reemplazo de un miembro de otra bancada, además de las firmas de ambos delegados, requerirá sea suscrito por el Secretario General. 3. Quien reemplace tiene los mismos deberes y derechos de quien fuere reemplazada o reemplazado.

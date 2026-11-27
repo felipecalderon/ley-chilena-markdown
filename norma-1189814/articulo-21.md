@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 21
+
+Artículo 21. Mesa. 1. La Mesa es el órgano directivo de la Comisión Experta. Estará integrada por un Presidente o Presidenta y un Vicepresidente o Vicepresidenta. 2. Ambos cargos serán elegidos simultáneamente en una sola votación. Será elegido como Presidente o Presidenta quien obtenga la mayoría de los votos. Será elegido como Vicepresidente o Vicepresidenta quien obtenga la segunda mayoría. 3. La votación será pública, mediante una cédula nominativa o electrónica en la forma que disponga la Secretaría. Cada integrante contará con un voto. 4. Si resulta empate, se repetirá la votación entre las más altas mayorías que hubieren empatado.

@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 22
+
+Artículo 22. Censura. 1. La Mesa de la Comisión Experta podrá ser censurada por causa grave debidamente justificada. 2. La moción de censura deberá ser planteada por la tercera parte de sus integrantes en ejercicio y deberá indicar los nombres de quienes se propone para reemplazarla. Esta moción será aprobada si la Comisión elige, por mayoría absoluta de sus integrantes en ejercicio, a la nueva Mesa propuesta en la moción. 3. La votación de la moción de censura deberá realizarse dentro de las cuarenta y ocho horas siguientes a su presentación, en sesión convocada especialmente para ello. 4. La censura se debatirá durante veinte minutos, que usarán, por mitad, uno o más proponentes de la censura y uno o más partidarios de que se deseche. 5. La misma norma se aplicará a las presidencias de las subcomisiones.
