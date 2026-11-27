@@ -1,0 +1,16 @@
+# Norma 1186714
+## Artículo parte-10389093
+
+A. EMISORES NACIONALES: 1. Aprobar las cuotas del siguiente fondo de inversión: –Ameris Financiamiento para Acceso a la Vivienda Fondo de Inversión 2. En virtud de lo establecido en el Artículo 105 del D.L. Nº 3.500 de 1980, solicitar al siguiente emisor una tercera clasificación de riesgo de sus instrumentos de deuda inscritos en el Registro de Valores de la Comisión para el Mercado Financiero: –Global Soluciones Financieras S.A. 3. Rechazar las clasificaciones de riesgo de los instrumentos de deuda que se señalan, según lo dispuesto en el artículo 105 del D.L. Nº 3.500, de 1980, en atención a que la Comisión consideró que el Patrimonio Separado no presenta una cobertura adecuada:
+![157808^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795820601/norma-1186714/aa47ab2f164a058344539d7ae70f44941674e75e810438cab5b0e91f2b54b04a.jpg)
+B. EMISORES EXTRANJEROS: 1. Aprobar las cuotas del siguiente fondo mutuo extranjero:
+![157809^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795820602/norma-1186714/015e80ef8c3e543421f8d53ab8dd353fd921bd6aae946d6c4cb4f36524394db5.jpg)
+2. Desaprobar las cuotas del siguiente fondo mutuo extranjero, en atención a la solicitud de su administrador:
+![157810^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795820602/norma-1186714/7b1d4f0e86fb6bfd00f96e26fd17f8139524dabfed6faa464a5b48de327d0c08.jpg)
+3. Desaprobar las cuotas del siguiente fondo mutuo extranjero, en consideración a que su propiedad se encuentra concentrada:
+![157811^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795820603/norma-1186714/af96d50db1b34624a3940a6d712ba5ee7a6cd85d32bcb3e8001dd2799d770be6.jpg)
+4. Desaprobar las cuotas de los siguientes fondos mutuos extranjeros, debido a que no cuentan con activos por un monto igual o superior a los US$ 100 millones:
+![157812^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795820604/norma-1186714/fd48216c2a52f28c956bb7e5010f0f0588e6a1e0973795b7b96a21494a019df8.jpg)
+5. Aprobar los vehículos de inversión y las operaciones de coinversión, en el activo alternativo específico indicado, administrados por el siguiente gestor:
+![157813^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795820604/norma-1186714/f683408a931438cfa6a90217aa0c6536584a43037fa4f94442b881038256d39e.jpg)
+6. Asimismo, la Comisión tomó nota de los cambios de nombre experimentados por distintos emisores extranjeros con instrumentos aprobados, los cuales se individualizan en su sitio web: www.ccr.cl. C. MANTENER ACUERDO VIGENTE SOBRE INSTRUMENTOS DE OFERTA PÚBLICA En lo no modificado por las letras A y B anteriores, la Comisión mantuvo el Acuerdo vigente relativo a instrumentos financieros de oferta pública adoptado en su 484ª reunión ordinaria, celebrada el 24 de noviembre de 2022, y publicado en el Diario Oficial el 29 de noviembre de 2022. El presente acuerdo deberá ser considerado para el efecto de determinar la diversificación de las inversiones que se realicen con los recursos de los Fondos de Pensiones, según el D.L. Nº 3.500 de 1980.
