@@ -1,0 +1,4 @@
+# Ley 21545
+## Artículo 13
+
+Artículo 13.- Proceso de diagnóstico de las personas con trastorno del espectro autista. El Estado deberá desarrollar y promover el acceso a un proceso de diagnóstico del trastorno del espectro autista que sea temprano, oportuno, interdisciplinario, sin discriminación por edad y desde una perspectiva interseccional.

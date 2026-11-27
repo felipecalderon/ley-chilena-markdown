@@ -1,0 +1,4 @@
+# Ley 21545
+## Artículo 23
+
+Artículo 23.- Derechos de las personas con trastorno del espectro autista en los procedimientos judiciales. En los procedimientos judiciales se velará por que las personas con trastorno del espectro autista sean debidamente tratadas. Ellas tendrán que ser escuchadas, se les entregará la información mediante un lenguaje claro y de fácil entendimiento, y podrán utilizar señaléticas, apoyos visuales o pictogramas, en caso de ser necesario.

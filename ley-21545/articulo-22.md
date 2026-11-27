@@ -1,0 +1,4 @@
+# Ley 21545
+## Artículo 22
+
+Artículo 22.- Deber de información. En el mes de marzo de cada año se dará cuenta del estado de avance de la implementación de la presente ley a las Comisiones técnicas de la Cámara de Diputados y del Senado, en sesión conjunta. Las Secretarías Generales de ambas Cámaras determinarán cuáles serán dichas Comisiones.
