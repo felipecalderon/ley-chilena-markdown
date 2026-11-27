@@ -1,0 +1,4 @@
+# Ley 21647
+## Artículo 7
+
+Artículo 7.- En los casos a que se refieren los artículos 3, 5 y 6, el pago del aguinaldo se efectuará por el respectivo empleador, el que recibirá los fondos pertinentes del ministerio que corresponda.

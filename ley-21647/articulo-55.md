@@ -1,0 +1,4 @@
+# Ley 21647
+## Artículo 55
+
+Artículo 55.- Suprímese la letra b) del numeral 7 del artículo 2 de la ley N° 20.976.

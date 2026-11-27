@@ -1,0 +1,4 @@
+# Ley 21647
+## Artículo 108
+
+Artículo 108.- La distribución de los recursos fiscales a que se refiere el inciso segundo del artículo 34 de esta ley, será realizada mediante resolución de la Subsecretaría de Educación Superior, con visación de la Dirección de Presupuestos.

@@ -1,0 +1,4 @@
+# Ley 21647
+## Artículo 104
+
+Artículo 104.- Para el año 2024, fíjase en 11.771 la cantidad máxima de profesionales que tendrán derecho a la bonificación extraordinaria trimestral que establece el artículo 23 de la ley N° 21.526.
