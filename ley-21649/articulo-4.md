@@ -1,0 +1,4 @@
+# Ley 21649
+## Artículo 4
+
+Artículo 4.- Elimínase el numeral 16 del artículo 2° del decreto ley N° 3.525, de 1980, que crea el Servicio Nacional de Geología y Minería.
