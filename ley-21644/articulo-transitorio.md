@@ -1,0 +1,4 @@
+# Ley 21644
+## Artículo transitorio
+
+Artículo transitorio.- Las disposiciones de la presente reforma constitucional entrarán en vigencia conjuntamente con la entrada en vigencia de las modificaciones que en virtud de la presente reforma constitucional deban efectuarse a la ley orgánica constitucional contemplada en el artículo 84 de la Carta Fundamental.".
