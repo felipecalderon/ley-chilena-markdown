@@ -1,0 +1,4 @@
+# Ley 21564
+## Artículo 4
+
+Artículo 4.- Derógase la ley N° 8.834, de 1947, que declara exentas de los impuestos sobre la renta de tercera categoría, global complementario y demás impuestos que menciona a las instituciones deportivas con personalidad jurídica.".
