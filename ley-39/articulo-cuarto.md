@@ -1,0 +1,4 @@
+# Ley 39
+## Artículo cuarto
+
+Artículo cuarto: En el territorio del presente Plan Seccional podrán aplicarse para la adquisición de viviendas nuevas, los subsidios definidos en los programas habitacionales del Ministerio de Vivienda y Urbanismo, conforme a las normas que rigen a los reglamentos de cada Programa. A su vez, las mencionadas viviendas que se edifiquen en la Zona de Remodelación, tendrán preferencia en el goce de los beneficios que otorguen los organismos del Estado para la construcción y urbanización.
