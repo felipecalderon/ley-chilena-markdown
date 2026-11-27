@@ -1,0 +1,4 @@
+# Ley 21780
+## Artículo 50
+
+Artículo 50.- Derógase la ley N° 17.995, que concede personalidad jurídica a los servicios de asistencia jurídica que se indican en las regiones que se señalan.

@@ -1,0 +1,4 @@
+# Ley 21780
+## Artículo 54
+
+Artículo 54.- Derógase el decreto con fuerza de ley N° 994, de 1981, del Ministerio de Justicia, que aprueba estatutos por los cuales se regirá la Corporación de Asistencia Judicial de la Región del Biobío.

@@ -1,0 +1,4 @@
+# Ley 21780
+## Artículo 5
+
+Artículo 5.- Requisitos para el nombramiento del Director o Directora Nacional. Para postular y ser nombrado Director o Directora Nacional, se requiere: 1. Ser ciudadano o ciudadana con derecho a sufragio. 2. No encontrarse sujeto a alguna de las inhabilidades o incompatibilidades para ingresar a la Administración del Estado. 3. Tener a lo menos por diez años el título de abogado, y una experiencia profesional comprobada sobre las materias del Servicio por el mismo período.
