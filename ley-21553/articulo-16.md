@@ -1,0 +1,4 @@
+# Ley 21553
+## Artículo 16
+
+Artículo 16.- Los actos y contratos que celebren los pasajeros mediante las plataformas de las empresas de aplicación de transportes se regirán por lo dispuesto en la ley N° 19.496, que establece normas sobre protección de los derechos de los consumidores.

@@ -1,0 +1,4 @@
+# Ley 21553
+## Artículo 15
+
+Artículo 15.- Constituirá una presunción de la realización de las infracciones contempladas en esta ley, el hecho de existir registros o antecedentes audiovisuales de su comisión.
