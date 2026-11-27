@@ -1,0 +1,4 @@
+# Ley 21521
+## Artículo 45
+
+Artículo 45.- Derógase el artículo 3 de la ley N° 21.314 que establece nuevas exigencias de transparencia y refuerza las responsabilidades de los agentes de los mercados, regula la asesoría previsional, y otras materias que indica.
