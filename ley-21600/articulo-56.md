@@ -1,0 +1,4 @@
+# Ley 21600
+## Artículo 56
+
+Artículo 56.- Categorías de áreas protegidas. El Sistema Nacional de Áreas Protegidas comprenderá las siguientes categorías de protección: a) Reserva de Región Virgen; b) Parque Nacional; c) Monumento Natural; d) Reserva Nacional; e) Área de Conservación de Múltiples Usos; f) Área de Conservación de Pueblos Indígenas.

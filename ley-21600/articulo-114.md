@@ -1,0 +1,4 @@
+# Ley 21600
+## Artículo 114
+
+Artículo 114.- Potestad sancionadora. Las infracciones a la presente ley serán sancionadas administrativamente por el Servicio.

@@ -1,0 +1,4 @@
+# Ley 21600
+## Artículo 143
+
+Artículo 143.- Ley N° 18.362. Derógase la ley Nº 18.362, que crea un Sistema Nacional de Áreas Silvestres Protegidas del Estado.

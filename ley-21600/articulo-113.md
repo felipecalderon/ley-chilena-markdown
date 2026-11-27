@@ -1,0 +1,4 @@
+# Ley 21600
+## Artículo 113
+
+Artículo 113.- Responsabilidad solidaria. Si ante la ocurrencia de una o más infracciones, fuese posible constatar la participación de más de una persona y no fuese posible determinar el grado de participación específico, la responsabilidad será solidaria.

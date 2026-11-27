@@ -1,0 +1,4 @@
+# Ley 21600
+## Artículo 138
+
+Artículo 138.- Procedimiento. El procedimiento de reclamación se regirá por lo dispuesto en el Párrafo 2° del Título III de la ley N° 20.600.

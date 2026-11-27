@@ -1,0 +1,4 @@
+# Ley 21600
+## Artículo 47
+
+Artículo 47.- Beneficiarios. Podrán beneficiarse del Fondo las personas naturales y las personas jurídicas sin fines de lucro.

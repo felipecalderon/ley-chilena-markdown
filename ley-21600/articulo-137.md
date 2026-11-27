@@ -1,0 +1,4 @@
+# Ley 21600
+## Artículo 137
+
+Artículo 137.- Plazo. El plazo para interponer la reclamación será de treinta días hábiles, contado desde la fecha de la notificación de la respectiva resolución o publicación del decreto.
