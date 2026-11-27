@@ -1,0 +1,6 @@
+# Ley 1665 EXENTA
+## Artículo parte-10388417
+
+1. Desígnase como Fiscalizadora del Sistema de Calificación Energética de Viviendas, conforme lo establece el punto 1.2.1 del Manual de Procedimientos para la Calificación Energética de Viviendas en Chile, a la profesional del Servicio de Vivienda y Urbanización Región de Los Lagos, que se individualiza en la siguiente tabla:
+![157641^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795822157/norma-1186592/0f9a303a05fbe2ec34c052dcb877858734fed398383a1051b864f2ec8e35c86c.jpg)
+2. Las funciones de la Fiscalizadora detallada en el numeral anterior serán aquellas establecidas en la resolución exenta N° 1.234 (V. y U.) 2019, que aprueba el Manual de Procedimientos para la Calificación Energética de Viviendas en Chile, y en la resolución exenta N° 10.681 (V. y U.) 2018, que aprueba el Protocolo de Fiscalización para los Calificadores Energéticos de Viviendas; todo sin perjuicio del normal desempeño de sus labores habituales, en los proyectos que su respectivo Servicio determine.
