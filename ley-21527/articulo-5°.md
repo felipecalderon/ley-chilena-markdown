@@ -1,0 +1,4 @@
+# Ley 21527
+## Artículo 5°
+
+Artículo 5°.- Principio de especialización. El Servicio deberá garantizar que en la ejecución de las sanciones y medidas dispuestas en la ley N° 20.084 se cumpla con la especialización que las diferencia del régimen previsto en la ley penal común.

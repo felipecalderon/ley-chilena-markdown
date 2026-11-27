@@ -1,0 +1,4 @@
+# Ley 21527
+## Artículo 37
+
+Artículo 37.- Normativa aplicable. La contratación de servicios con organismos acreditados y personas naturales acreditadas, se regirá por lo dispuesto en la ley N° 19.886, su reglamento, y las normas establecidas en la presente ley.
