@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 44
+
+Artículo 44. Censura de la Mesa Directiva. 1. La Mesa Directiva del Consejo Constitucional podrá ser censurada por causa grave debidamente justificada. 2. La moción de censura deberá ser planteada por la tercera parte de sus integrantes y deberá indicar los nombres de quienes se propone para reemplazarla. Esta moción será aprobada si el Consejo elige, por mayoría de sus integrantes en ejercicio, a la nueva Mesa Directiva propuesta en la moción. 3. Entre la presentación y la votación de la moción de censura deberán transcurrir cuarenta y cinco horas. Transcurrido ese plazo, la Presidencia deberá citar a sesión para resolverla. 4. La censura se debatirá durante veinte minutos, que usarán, por mitad, uno o más proponentes de la censura y uno o más partidarios de que se deseche. 5. La misma norma se aplicará a las comisiones.

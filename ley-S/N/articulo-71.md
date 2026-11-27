@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 71
+
+Artículo 71. Enmiendas, modificaciones o propuestas. 1. Los consejeros tendrán el plazo de cuarenta días, contado desde la recepción del anteproyecto de propuesta de nueva Constitución, para formular enmiendas para aprobar, aprobar con modificaciones o incorporar nuevas normas al anteproyecto de nueva Constitución o solicitar votación separada de sus normas, la que solo procederá respecto de incisos, literales u oraciones. 2. Las enmiendas al anteproyecto de propuesta de nueva Constitución deben ser suscritas por un mínimo de cinco y por un máximo de diez consejeros, sean o no integrantes de la comisión. 3. Las enmiendas deben presentarse por escrito y expresar de manera precisa la modificación que se propone, haciendo expresa referencia al artículo sobre el cual recae, individualizando con exactitud la parte que se quiere modificar, y precisando la acción que se plantea, ya sea suprimir, agregar, sustituir o modificar.

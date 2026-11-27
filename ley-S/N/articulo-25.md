@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 25
+
+Artículo 25. Instalación y presidencia de las subcomisiones. 1. La sesión de instalación será citada por la Presidencia con al menos cuatro horas de antelación y será presidida por el integrante de mayor edad. 2. Cada subcomisión será dirigida por una presidencia, que será elegida en la sesión de instalación por la mayoría de sus integrantes. En caso de empate, se resolverá por sorteo. 3. Quien presida una subcomisión tendrá, dentro del ámbito de ella, las funciones y atribuciones señaladas en el artículo 23 respecto del Presidente o la Presidenta de la Comisión Experta.

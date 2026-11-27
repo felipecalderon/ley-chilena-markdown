@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 38
+
+Artículo 38. Deberes e impedimentos de los consejeros. Cada consejero debe: a) Asistir a las sesiones del pleno y de las comisiones a que pertenezca, a menos que invoque un motivo justificado. b) Pronunciarse en las votaciones a que llamen el pleno o las comisiones que integran. c) Ejercer su función con apego a las normas sobre probidad, transparencia y ética contenidas en el Título VII. d) Informar a la Mesa Directiva la identificación de sus asesores o asesoras. El registro de asesoras y asesores deberá publicarse en el sitio electrónico del Consejo Constitucional. e) Advertir oportunamente los conflictos de interés que pudieren afectar el desempeño de su función, conforme a lo dispuesto en el artículo 152, inciso noveno, de la Constitución Política de la República.

@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 118
+
+Artículo 118. Sanciones. 1. El incumplimiento de los deberes a los que se refieren los artículos 109 a 115 será sancionado con alguna de las siguientes medidas disciplinarias: llamado al orden, amonestación o censura. 2. Estas medidas llevarán consigo la sanción de multa, la que podrá ascender hasta el cinco por ciento de la dieta o retribución mensual tratándose de la medida de llamado al orden; hasta el quince por ciento tratándose de la medida de amonestación, y hasta el treinta por ciento si se aplica la medida de censura. 3. En la determinación de la sanción deberán considerarse las circunstancias atenuantes y agravantes que resulten aplicables. Se considerarán como atenuantes la buena fe, el reconocimiento de la falta y la reparación del mal causado. Se considerarán como agravantes la reiteración en la falta y la ausencia de cooperación con el Comité de Conducta.

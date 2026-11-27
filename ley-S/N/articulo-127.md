@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 127
+
+Artículo 127. Justificación laboral. La citación o convocatoria a toda gestión, reunión, deliberación, sesión de pleno, de comisión o subcomisión de todo órgano contemplado en este reglamento para participar en el proceso de elaboración de una nueva Constitución Política de la República se considerará justificación válida y suficiente para ausentarse del lugar de trabajo o funciones laborales propias y eximirá al trabajador de incurrir en las causales de término de contrato laboral contempladas en los números 3 y 4 del artículo 160 del Código del Trabajo, y en las normas equivalentes según el régimen laboral a que esté sujeto el trabajador o funcionario.

@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 31
+
+Artículo 31. Reemplazo en subcomisiones. 1. Los integrantes de las subcomisiones pueden ser reemplazados de manera permanente o transitoria. 2. Si se trata de un cambio permanente, la comisionada o comisionado reemplazado lo comunicará a la Mesa, y ésta a la subcomisión. 3. Si se trata de un cambio transitorio, el reemplazo debe estar firmado por reemplazante y reemplazado, y ser comunicado al secretario de la subcomisión antes del inicio de la sesión, debiendo indicar las fechas o sesiones en que rige el reemplazo. 4. De los reemplazos se dejará constancia en el acta de la sesión de la subcomisión. 5. Quien reemplace tiene los mismos deberes y derechos de quien fuere reemplazada o reemplazado.

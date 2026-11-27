@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 75
+
+Artículo 75. Contenido del informe. 1. El informe que cada comisión emita al pleno deberá consignar expresamente: a) Un resumen del o los capítulos constitucionales examinados por la comisión contenidos en el anteproyecto aprobado por la Comisión Experta. b) Los antecedentes generales. c) La individualización de los informes requeridos, de las personas y de las instituciones que expusieron ante la comisión. d) La mención de las enmiendas que la comisión aprobó. e) Los artículos y las enmiendas rechazadas por la comisión. f) El texto de la propuesta en forma de articulado que se somete a votación del pleno. 2. Adicionalmente, deberá acompañar un anexo con la síntesis de las opiniones manifestadas en el debate o un enlace al registro en el que ellas se encuentren.

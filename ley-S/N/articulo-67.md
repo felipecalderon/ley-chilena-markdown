@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 67
+
+Artículo 67. Informe final. 1. Una vez despachado el anteproyecto, la Comisión Experta debe elaborar un informe final que contendrá una división temática de su articulado, ajustado a las competencias de las comisiones del Consejo Constitucional. Dicho informe deberá contener la forma en que se dio cumplimiento a lo dispuesto en las bases establecidas en el artículo 154 de la Constitución Política de la República. 2. El anteproyecto se ordenará de acuerdo a los capítulos aprobados, y contendrá, además, un capítulo final de disposiciones transitorias. 3. La Comisión Experta entregará al Consejo Constitucional, una vez que este se constituya, el anteproyecto conjuntamente con el informe final.

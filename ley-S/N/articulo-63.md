@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 63
+
+Artículo 63. Informe de la subcomisión al pleno. 1. Una vez votada la totalidad de las enmiendas se entenderá despachado por la subcomisión el capítulo constitucional, y deberá remitirlo al pleno de la Comisión Experta mediante un informe. 2. Cada informe que emita la subcomisión deberá contener: a) Los antecedentes generales. b) La individualización de los informes requeridos, de las personas e instituciones que expusieron ante la subcomisión. c) Los resultados de todas las votaciones. d) Los artículos y las enmiendas rechazadas. e) El texto de la propuesta en forma de articulado que se somete a votación del pleno. 3. Adicionalmente, deberá acompañar un anexo con la síntesis de las opiniones manifestadas en el debate o un enlace al registro en el que ellas se encuentren.

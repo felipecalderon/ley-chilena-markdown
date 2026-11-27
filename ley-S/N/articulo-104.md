@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 104
+
+Artículo 104. Etapa preparatoria. A partir del 6 de abril de 2023, se autoriza a la Secretaría Ejecutiva de Participación Ciudadana para organizar actividades preparatorias para la participación ciudadana previas a la instalación del Consejo Constitucional que contemplen la difusión, educación cívica y explicación sobre el proceso constituyente y las instancias de participación ciudadana disponibles. Estas actividades deberá realizarlas en coordinación con las universidades acreditadas y los órganos del Estado competentes con los cuales suscriba convenios de colaboración.

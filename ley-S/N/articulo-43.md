@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 43
+
+Artículo 43. Interpretación del reglamento. 1. A la Mesa Directiva corresponde interpretar el reglamento, en caso de duda, de oficio o a petición de uno o más consejeros en ejercicio. Si la Mesa Directiva estima clara la cuestión reglamentaria sometida a su conocimiento, lo resolverá inmediatamente. En caso contrario lo consultará a la reunión de Delegados. 2. La interpretación que la Mesa Directiva haga del reglamento será vinculante para todos los órganos, integrantes y funcionarios del Consejo Constitucional, y deberá favorecer la eficiencia del proceso y la coherencia para la elaboración de una propuesta de nueva Constitución.

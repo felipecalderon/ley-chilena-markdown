@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 32
+
+Artículo 32. Interpretación del reglamento. 1. A la Mesa Directiva corresponde interpretar este título del reglamento, en caso de duda, de oficio o a petición de uno o más comisionados en ejercicio. Si la Mesa Directiva estima clara la cuestión reglamentaria sometida a su conocimiento, lo resolverá inmediatamente. En caso contrario lo consultará a los comisionados, quienes se deberán pronunciar por la mayoría absoluta de sus miembros. 2. La interpretación que la Mesa Directiva haga del reglamento será vinculante para todos los órganos, integrantes y funcionarios de la Comisión Experta y deberá favorecer la eficiencia del proceso y la coherencia para la elaboración de una propuesta de nueva Constitución.

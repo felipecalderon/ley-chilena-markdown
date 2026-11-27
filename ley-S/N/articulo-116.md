@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 116
+
+Artículo 116. Integración del Comité de Conducta. 1. Existirá un Comité de Conducta encargado de velar por el respeto de las normas de probidad, transparencia y ética, y de conocer y sancionar las faltas de los integrantes de los órganos que conforman el proceso constituyente. El Comité actuará a petición de al menos tres integrantes de alguno de esos órganos. 2. El Comité de Conducta estará conformado por tres integrantes del Comité Técnico de Admisibilidad y dos comisionados. A estos se sumarán dos consejeros una vez que el Consejo Constitucional entre en funciones.
