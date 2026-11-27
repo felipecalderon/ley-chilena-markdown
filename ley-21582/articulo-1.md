@@ -1,0 +1,4 @@
+# Ley 21582
+## Artículo 1
+
+"Artículo 1.- Los organismos del Estado no podrán exigir la presentación de autorizaciones notariales de firmas en documentos otorgados en soporte de papel o electrónico, para la ejecución de trámites que deban realizarse ante éstos, salvo que dicha autorización sea expresamente requerida por mandato legal o reglamentario.
