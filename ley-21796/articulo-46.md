@@ -1,0 +1,4 @@
+# Ley 21796
+## Artículo 46
+
+Artículo 46.- Autorízase al Fisco a efectuar durante el año 2026 un aporte fiscal de hasta 100.000.000 de dólares de los Estados Unidos de América, o su equivalente en moneda nacional, a la persona jurídica de derecho público denominada "Fondo de Garantías Especiales", creada por la ley N° 21.543.

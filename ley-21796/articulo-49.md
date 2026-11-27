@@ -1,0 +1,4 @@
+# Ley 21796
+## Artículo 49
+
+Artículo 49.- Los ministerios y servicios públicos no podrán realizar celebraciones generales ni de aniversarios que impliquen desembolsar gasto fiscal, con excepción de las embajadas y consulados en el extranjero para la conmemoración del día de la independencia nacional.
