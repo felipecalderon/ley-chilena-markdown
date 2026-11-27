@@ -1,0 +1,4 @@
+# Ley 21592
+## Artículo 17
+
+Artículo 17.- El trabajador regido por el Código del Trabajo que haya sufrido represalias con motivo de una denuncia en los términos planteados en el Título II de esta ley podrá reclamar la afectación de sus derechos conforme a las disposiciones de dicho Código.

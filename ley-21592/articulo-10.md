@@ -1,0 +1,4 @@
+# Ley 21592
+## Artículo 10
+
+Artículo 10.- Concesión de las medidas preventivas de protección. La Contraloría concederá las medidas preventivas solicitadas, y las mantendrá mientras subsista el riesgo de que puedan aplicarse represalias con motivo de la denuncia, incluso con posterioridad a la culminación de los procedimientos a que dieron origen los hechos denunciados.

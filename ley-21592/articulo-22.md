@@ -1,0 +1,4 @@
+# Ley 21592
+## Artículo 22
+
+Artículo 22.- Intercálase en el inciso tercero del artículo 485 del Código del Trabajo, entre las frases "represalias ejercidas en contra de trabajadores" y "por el ejercicio", la siguiente expresión: "por la interposición de denuncias o".
