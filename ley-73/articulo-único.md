@@ -1,4 +1,4 @@
 # Ley 73
 ## Artículo único
 
-Artículo único: Promúlgase el "Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Costa Rica sobre Coproducción Audiovisual", suscrito el 12 y 13 de octubre, en Santiago y San José, respectivamente, el que entró en vigor el 13 de abril de 2026; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República del Perú sobre Infracciones y Sanciones relativo al Convenio de Transporte de Pasajeros por Carretera entre Tacna y Arica, suscrito en Paracas, Perú, el 10 de octubre de 2019, que entrará en vigor el 3 de junio de 2025; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
