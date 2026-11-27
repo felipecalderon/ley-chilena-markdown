@@ -1,0 +1,4 @@
+# Ley 21633
+## Artículo 3°
+
+Artículo 3°.- Intercálase, en el artículo 138° del decreto con fuerza de ley N° 458, del Ministerio de Vivienda y Urbanismo, promulgado el año 1975 y publicado el año 1976, que aprueba la nueva Ley General de Urbanismo y Construcciones, entre las palabras "el" y "propietario", la expresión "ocupante, poseedor,".
