@@ -1,0 +1,4 @@
+# Ley 21806
+## Artículo 114
+
+Artículo 114.- Agrégase, en el inciso tercero del artículo 9 de la ley N° 21.603, la siguiente oración final: "Dicho cargo será a contrata grado 7 de la Escala Única de Sueldos, correspondiente a la Subsecretaría de Hacienda, considerando la asignación del artículo 12 de la ley Nº 19.041.".

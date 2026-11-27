@@ -1,0 +1,4 @@
+# Ley 21806
+## Artículo 10
+
+Artículo 10.- Modifícase a contar del 1 de enero de 2026 el artículo 59 de la ley N° 20.883 en el siguiente sentido: 1. Reemplázase en el inciso primero la cantidad "$537.712" por "$564.598". 2. Reemplázase en el inciso segundo la cantidad "$36.495" por "$38.320".

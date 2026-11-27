@@ -1,0 +1,4 @@
+# Ley 21806
+## Artículo 31
+
+Artículo 31.- El mayor gasto fiscal que irrogue la aplicación del artículo precedente se financiará con cargo al Subtítulo 21 "Gastos en Personal" del presupuesto vigente de los respectivos Servicios de Salud o Establecimientos de Salud de Carácter Experimental, según corresponda.

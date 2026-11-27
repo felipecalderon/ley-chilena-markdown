@@ -1,0 +1,4 @@
+# Ley 21806
+## Artículo 116
+
+Artículo 116.- Incorpórase en el artículo decimoquinto transitorio de la ley N° 21.109 el siguiente literal a), nuevo, pasando los actuales a) y b) a ser b) y c), respectivamente: "a) La renuncia voluntaria del trabajador.".

@@ -1,0 +1,7 @@
+# Ley 21806
+## Artículo 60
+
+Artículo 60.- Modifícase, a partir del 1 de enero de 2026, el artículo 12 de la ley N° 19.646, del siguiente modo: 1. Reemplázase, en la letra a), la oración "y de Técnicos", por ", de Técnicos, de Administrativos y de Auxiliares". 2. Modifícase la tabla de la letra d) del siguiente modo: a) Reemplázase, en la columna "Porcentaje", los guarismos correspondientes a cargos Presidente del Consejo grado 1B, Abogados Consejeros grado 1C, Directivos grado 2º y Directivos grados 3º al 6º, los guarismos "25", "22", "20" y "15" por los siguientes: "21", "18", "18" y "14". b) Reemplázase en la columna "Grados", en la fila correspondiente a los cargos Profesionales, la expresión "11º y 12º" por "11º a 13º". c) Intercálase, a continuación de la fila Técnicos, grados 8º al 12º, la siguiente fila, nueva:
+![207153^Ley_21.806pag23a.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795810463/ley-21806/32e6c20f2b2fa538049ae73558c007526a93adfabda27c95ee7e427d11d79ab6.jpg)
+d) Reemplázase en la columna "Porcentaje", correspondiente a los cargos Técnicos, grados 15º a 19º, el guarismo "5" por "7". e) Intercálense, a continuación de la fila Técnicos, grados 15º al 19º, las siguientes filas, nuevas:
+![207154^Ley_21.806pag23b.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795810463/ley-21806/7805152b4d0fada62d0af7ef71ceef797c48cd8e1f47a98abf40fe9586476661.jpg)

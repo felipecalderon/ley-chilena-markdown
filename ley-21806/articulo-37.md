@@ -1,0 +1,4 @@
+# Ley 21806
+## Artículo 37
+
+Artículo 37.- Quienes tengan 75 o más años de edad podrán ejercer los cargos señalados en los numerales 7 y 10 del artículo 32 de la Constitución Política de la República, así como cargos de elección popular.
