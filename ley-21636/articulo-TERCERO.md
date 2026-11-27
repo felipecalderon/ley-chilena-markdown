@@ -1,0 +1,4 @@
+# Ley 21636
+## Artículo TERCERO
+
+Artículo tercero.- El mayor gasto fiscal que signifique la aplicación del artículo 4 en su primer año presupuestario de vigencia se financiará con cargo al presupuesto vigente de Gendarmería de Chile. No obstante lo anterior, el Ministerio de Hacienda, con cargo a la partida presupuestaria Tesoro Público, podrá suplementar dicho presupuesto en la parte del gasto que no se pudiere financiar con tales recursos. Para los años posteriores, el gasto se financiará con cargo a los recursos que se contemplen en las respectivas leyes de presupuestos del sector público.".
