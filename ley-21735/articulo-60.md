@@ -1,0 +1,4 @@
+# Ley 21735
+## Artículo 60
+
+Artículo 60.- El valor del Fondo Autónomo de Protección Previsional será determinado por su administrador sobre la base del valor económico o de mercado de las inversiones, con la periodicidad y en la forma que determine la Superintendencia de Pensiones mediante norma de carácter general.

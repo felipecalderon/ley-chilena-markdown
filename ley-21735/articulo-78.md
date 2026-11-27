@@ -1,0 +1,4 @@
+# Ley 21735
+## Artículo 78
+
+Artículo 78.- Elimínanse los incisos séptimo, octavo y noveno del artículo 4° del decreto con fuerza de ley N° 251, de 1931, del Ministerio de Hacienda, sobre compañías de seguros, sociedades anónimas y bolsas de comercio.

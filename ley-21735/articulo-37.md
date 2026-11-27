@@ -1,0 +1,4 @@
+# Ley 21735
+## Artículo 37
+
+Artículo 37.- Los consejeros durarán seis años en sus cargos, y podrán ser reelegidos para un nuevo periodo consecutivo por una sola vez. Los consejeros se renovarán por parcialidades, según el procedimiento establecido en el artículo 35.

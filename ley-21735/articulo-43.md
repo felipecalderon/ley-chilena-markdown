@@ -1,0 +1,4 @@
+# Ley 21735
+## Artículo 43
+
+Artículo 43.- Los consejeros percibirán una dieta equivalente a dieciocho unidades de fomento por cada sesión a que asistan, con un máximo de 14 sesiones por mes calendario. La o el Presidente del Consejo Directivo, o quien le subrogue, percibirá igual dieta, aumentada en dos unidades de fomento.
