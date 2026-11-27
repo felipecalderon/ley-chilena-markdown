@@ -1,4 +1,4 @@
 # Ley 157
 ## Artículo único
 
-Artículo único: Promúlgase el Acuerdo en el Marco de la Convención de las Naciones Unidas sobre el Derecho del Mar relativo a la Conservación y el Uso Sostenible de la Diversidad Biológica Marina de las Zonas situadas fuera de la Jurisdicción Nacional, adoptado el 19 de junio de 2023, en Nueva York, Estados Unidos de América, el que entrará en vigor para la República de Chile el 17 de enero de 2026; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
+Artículo único: Promúlganse las Enmiendas al Artículo 8 del Estatuto de Roma de la Corte Penal Internacional, adoptadas por la Asamblea de Estados Partes del Estatuto de Roma de la Corte Penal Internacional, el 14 de diciembre de 2017; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
