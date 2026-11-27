@@ -1,0 +1,8 @@
+# Ley 63 EXENTO
+## Artículo parte-10388317
+
+Por decreto exento N° 63, de 13 de diciembre de 2022, de este Ministerio, fíjase para el año 2023 una cuota anual de captura de 178.677 toneladas de Anchoveta, la cual se distribuirá de la siguiente manera:
+![157633^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795822244/norma-1186585/d1cb2b69babf330f4fe6ef46674f7efb3fd3438531d75769953d23fa97f17ffa.jpg)
+Fíjase para el año 2023 las siguientes cuotas anuales de captura en las unidades de pesquería de recursos pequeños pelágicos que se indica, expresadas en toneladas, declaradas en régimen de plena explotación y sometidas a licencias transables de pesca:
+![157634^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795822245/norma-1186585/c83474237560166d8dfa1de259675cd467573051174b9cc14bff5d58ae43c029.jpg)
+La reserva de 20 toneladas autorizadas a ser extraídas en calidad de fauna acompañante fuera de la unidad de pesquería de Anchoveta podrá ser capturada en el área marítima de la Región de Aysén del General Carlos Ibañez del Campo en la captura dirigida a Sardina austral, en los porcentajes que establezca el decreto que se dicte de conformidad con la facultad y el procedimiento establecido en el artículo 3° letra f) de la Ley General de Pesca y Acuicultura. El texto íntegro del presente decreto se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
