@@ -1,0 +1,4 @@
+# Ley 21549
+## Artículo 19
+
+Artículo 19.- Para los efectos de la presente ley, se entenderá que es competente el juzgado de policía local de la comuna en que se hubiese cometido la infracción.
