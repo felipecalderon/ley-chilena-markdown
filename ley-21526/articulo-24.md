@@ -1,0 +1,4 @@
+# Ley 21526
+## Artículo 24
+
+Artículo 24.- Suprímese el artículo 9 de la ley Nº19.464.

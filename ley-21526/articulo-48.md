@@ -1,0 +1,4 @@
+# Ley 21526
+## Artículo 48
+
+Artículo 48.- Reemplázase en el artículo 47 de la ley Nº21.306, la frase "a los años 2018, 2019 y 2020" por la siguiente: "a los años 2018, 2019, 2020 y 2021".

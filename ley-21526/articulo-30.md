@@ -1,0 +1,6 @@
+# Ley 21526
+## Artículo 30
+
+Artículo 30.- Establécese, para todo el año 2023, una asignación especial para el personal que desempeñe cargos de planta o empleos a contrata asimilados al estamento de profesionales en el Servicio Médico Legal y que además se encuentre regido por la ley Nº15.076. La asignación especial ascenderá a los montos mensuales que se señalan, según la antigüedad y jornada de trabajo que se indican:
+![158243^ley21526.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795818616/ley-21526/6935ea92ed8c30ef15a7112d585f80e56b81ee93550a5d030ec4ec69bb4aa863.jpg)
+La asignación se pagará mensualmente, tendrá el carácter de imponible y tributable y no servirá de base de cálculo de ninguna otra remuneración. El Director del Servicio Médico Legal, mediante resolución, individualizará a los funcionarios que cumplan los requisitos para acceder a la asignación y determinará los montos mensuales a que tienen derecho. El mayor gasto fiscal que represente la aplicación de este artículo durante el año presupuestario de su vigencia será financiado con cargo al presupuesto del Servicio Médico Legal, y en lo que faltare con cargo a la Partida Presupuestaria del Tesoro Público.

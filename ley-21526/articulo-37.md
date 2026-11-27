@@ -1,0 +1,4 @@
+# Ley 21526
+## Artículo 37
+
+Artículo 37.- Las universidades estatales, en el marco de la autonomía económica, podrán aplicar la remuneración bruta mensual mínima establecida por el artículo 21 de la ley Nº19.429.

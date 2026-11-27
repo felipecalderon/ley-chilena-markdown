@@ -1,0 +1,4 @@
+# Ley 21526
+## Artículo 73
+
+Artículo 73.- Intercálase en el artículo 49 de la ley Nº21.306, a continuación de la frase: "de circulación nacional", lo siguiente: "o en diarios electrónicos,".

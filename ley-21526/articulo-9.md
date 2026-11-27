@@ -1,0 +1,4 @@
+# Ley 21526
+## Artículo 9
+
+Artículo 9.- Los aguinaldos establecidos en los artículos precedentes no corresponderán a los trabajadores cuyas remuneraciones sean pagadas en moneda extranjera.

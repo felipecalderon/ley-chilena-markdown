@@ -1,0 +1,4 @@
+# Ley 21526
+## Artículo 18
+
+Artículo 18.- Sustitúyense, a partir del 1 de enero del año 2023, los montos de "$428.542", "$476.926" y "$507.338", a que se refiere el artículo 21 de la ley Nº19.429, por "$479.967", "$534.157" y "$568.219", respectivamente.

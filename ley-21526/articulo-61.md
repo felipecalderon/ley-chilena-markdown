@@ -1,0 +1,4 @@
+# Ley 21526
+## Artículo 61
+
+Artículo 61.- Reemplázase en el artículo único de la Ley Nº20.994, después del primer punto y seguido la expresión "una semana" por "dos semanas".
