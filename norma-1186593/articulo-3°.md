@@ -1,0 +1,4 @@
+# Ley 973 EXENTA
+## Artículo 3°
+
+3° Por razones de buen servicio, lo dispuesto en la presente resolución exenta producirá todos sus efectos, previo a su fecha de publicación en el Diario Oficial.
