@@ -1,0 +1,4 @@
+# Ley 21543
+## Artículo 3°
+
+Artículo 3°.- Podrán optar a la garantía del Fondo todas las personas naturales o jurídicas, con o sin fines de lucro, que determine cada Programa.

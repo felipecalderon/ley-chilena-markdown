@@ -1,0 +1,4 @@
+# Ley 21543
+## Artículo 9°
+
+Artículo 9°.- Corresponderá a la Comisión para el Mercado Financiero la fiscalización del Fondo. Éste no quedará sujeto a las normas de Administración Financiera del Estado ni a las demás disposiciones aplicables al sector público.
