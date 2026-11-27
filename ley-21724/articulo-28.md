@@ -1,0 +1,6 @@
+# Ley 21724
+## Artículo 28
+
+Artículo 28.- Establécese para todo el año 2025 una asignación especial para el personal que desempeñe cargos de planta o empleos a contrata asimilados al estamento de profesionales en el Servicio Médico Legal y que además se encuentre regido por la ley N° 15.076. La asignación especial ascenderá a los montos mensuales que se señalan, según la antigüedad y jornada de trabajo que se indican:
+![190569^art28.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795812739/ley-21724/247c74b6511eeb79bf8ec4c24ceb3be1af32f4066c8c03db4c0f5ae50b811809.jpg)
+La asignación se pagará mensualmente, tendrá el carácter de imponible y tributable y no servirá de base de cálculo de ninguna otra remuneración. Quien ejerza la dirección del Servicio Médico Legal, mediante resolución, individualizará a las funcionarias y a los funcionarios que cumplan los requisitos para acceder a la asignación y determinará los montos mensuales a que tienen derecho. El mayor gasto fiscal que represente la aplicación de este artículo durante el año presupuestario de su vigencia será financiado con cargo al presupuesto del Servicio Médico Legal, y en lo que falte con cargo a la Partida Presupuestaria del Tesoro Público.

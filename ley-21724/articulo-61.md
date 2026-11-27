@@ -1,0 +1,4 @@
+# Ley 21724
+## Artículo 61
+
+Artículo 61.- En tanto no se constituya el Servicio de Bienestar del Tribunal de Contratación Pública, todos sus funcionarios podrán afiliarse o continuar afiliados al Servicio de Bienestar de la Dirección de Compras y Contratación Pública.

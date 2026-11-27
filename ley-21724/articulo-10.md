@@ -1,0 +1,4 @@
+# Ley 21724
+## Artículo 10
+
+Artículo 10.- Los aguinaldos a que se refiere esta ley no serán imponibles ni tributables y, en consecuencia, no estarán afectos a descuento alguno.

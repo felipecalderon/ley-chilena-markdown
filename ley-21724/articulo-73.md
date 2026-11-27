@@ -1,0 +1,4 @@
+# Ley 21724
+## Artículo 73
+
+Artículo 73.- Reemplázase en el artículo decimoquinto transitorio de la ley N° 20.529, que crea el Sistema Nacional de Aseguramiento de la Calidad de la Educación Parvularia, Básica y Media, la expresión "2024" por "2025".

@@ -1,0 +1,4 @@
+# Ley 21724
+## Artículo 16
+
+Artículo 16.- Durante el año 2026 el aporte máximo a que se refiere el artículo 23 del decreto ley N° 249, de 1974, tendrá un monto de $170.441. El aporte extraordinario a que se refiere el artículo 13 de la ley N° 19.553 se calculará sobre dicho monto.

@@ -1,0 +1,4 @@
+# Ley 21724
+## Artículo 9
+
+Artículo 9.- Los aguinaldos establecidos en los artículos precedentes no corresponderán a las trabajadoras y a los trabajadores cuyas remuneraciones sean pagadas en moneda extranjera.

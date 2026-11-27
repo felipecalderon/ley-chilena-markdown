@@ -1,0 +1,4 @@
+# Ley 21724
+## Artículo 55
+
+Artículo 55.- El personal del Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala, Indespa, podrá afiliarse al Servicio de Bienestar del Ministerio de Economía, Fomento y Turismo.

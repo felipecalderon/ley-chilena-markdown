@@ -1,0 +1,4 @@
+# Ley 21724
+## Artículo 12
+
+Artículo 12.- Quienes perciban maliciosamente los aguinaldos que otorga esta ley deberán restituir quintuplicada la cantidad recibida en exceso, sin perjuicio de las sanciones administrativas y penales que puedan corresponderles.
