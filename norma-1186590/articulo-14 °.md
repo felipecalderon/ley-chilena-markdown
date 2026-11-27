@@ -1,0 +1,4 @@
+# Ley 7203 EXENTA
+## Artículo 14 °
+
+Artículo 14°. Entrada en Vigencia. El presente instructivo comenzará a regir a contar de su notificación por correo electrónico a los liquidadores, sin perjuicio de su publicación en el Diario Oficial.

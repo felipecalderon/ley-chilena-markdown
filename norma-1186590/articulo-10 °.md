@@ -1,0 +1,4 @@
+# Ley 7203 EXENTA
+## Artículo 10 °
+
+Artículo 10°. Esta Superintendencia gestionará ante el Servicio de Registro Civil e Identificación, el enrolamiento de los liquidadores como personas con interés legítimo en la consulta del Registro Nacional de Deudores de Pensiones de Alimentos, informando las credenciales de acceso al sistema a través del correo electrónico registrado ante este organismo.
