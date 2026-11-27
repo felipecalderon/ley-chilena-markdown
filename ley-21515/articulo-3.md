@@ -1,0 +1,4 @@
+# Ley 21515
+## Artículo 3
+
+Artículo 3.- Derógase el artículo 38 de la ley Nº 16.618, Ley de Menores, cuyo texto refundido, coordinado y sistematizado se encuentra contenido en el artículo 6 del decreto con fuerza de ley Nº 1, de 2000, del Ministerio de Justicia.
