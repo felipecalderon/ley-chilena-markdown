@@ -1,0 +1,4 @@
+# Ley 21537
+## Artículo tercero
+
+Artículo tercero.- Las modificaciones establecidas por el artículo 2 de esta ley se aplicarán respecto del impuesto específico que se encuentre recargado en las facturas emitidas durante el período tributario de enero de 2023 al período tributario de diciembre de 2023, ambos inclusive.
