@@ -1,0 +1,4 @@
+# Ley 44
+## Artículo único
+
+Artículo único: Promúlgase el Convenio sobre Seguridad Social entre la República de Chile y Rumanía, suscrito en Santiago, República de Chile, el 26 de febrero de 2021; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
