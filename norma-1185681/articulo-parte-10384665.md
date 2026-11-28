@@ -1,0 +1,8 @@
+# Ley 815 EXENTO
+## Artículo parte-10384665
+
+Modifícase la concesión de Servicio Público de Transmisión de Datos, cuyo titular es la empresa Will S.A., RUT Nº 96.833.480-8, con domicilio en Av. Costanera Sur Río Mapocho Nº 2760, Torre C, Parque Titanium, piso 2, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar una (1) estación base que a continuación se indica:
+![157129^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833625/norma-1185681/21a2c243185002b8ad492a01fa46cc33a25793db971dd925427d11ed3efece3e.jpg)
+Las estaciones base se conectarán a la red existente a través de medios propios o de terceros debidamente autorizados. 2. Los plazos máximos se indican a continuación:
+![157130^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833626/norma-1185681/1acba81c704d50c0127919849be2485455a88947be835d5b581e127e25792d4d.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
