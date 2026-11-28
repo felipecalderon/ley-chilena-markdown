@@ -1,0 +1,4 @@
+# Ley 73
+## Artículo 3
+
+Artículo 3.- El presupuesto del costo de las obras asciende a la suma de $5.460.382.768.- (cinco mil cuatrocientos sesenta millones trescientos ochenta y dos mil setecientos sesenta y ocho pesos).

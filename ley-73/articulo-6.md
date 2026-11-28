@@ -1,0 +1,4 @@
+# Ley 73
+## Artículo 6
+
+Artículo 6.- Apruébense el plano especial de servidumbre que se indica en el artículo 7º del presente decreto.
