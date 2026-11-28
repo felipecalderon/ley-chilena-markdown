@@ -1,0 +1,7 @@
+# Ley 603 EXENTO
+## Artículo parte-10375522
+
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, cuyo titular es la empresa Conect S.A., RUT Nº 96.965.220-K, con domicilio en General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicios de doce (12) radioenlaces, autorizados por decreto exento N° 423, de 2019, cuyas características técnicas se indican a continuación:
+![155701^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795859044/norma-1183573/71d1050b878fbeddbfb54b06c017a62c6091ecdf234e0c70bb3f69b406af2595.jpg)
+![155702^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795859044/norma-1183573/39fe3737bb51addab90b550fea810b9a321cc628f35a227da24bff4045f4ea45.jpg)
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables respecto al decreto exento N° 423, de 2019, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
