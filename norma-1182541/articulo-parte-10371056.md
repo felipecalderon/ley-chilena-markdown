@@ -1,0 +1,6 @@
+# Norma 1182541
+## Artículo parte-10371056
+
+I. INFORMA PRECIO DE LAS GES En cumplimiento a lo dispuesto en el artículo 206 del DFL Nº 1, de 2005, de Salud, por este acto se informan los precios que mensualmente las Instituciones de Salud Previsional cobrarán a sus afiliados y afiliadas por cada persona beneficiaria del contrato, por las Garantías Explícitas en Salud aprobadas por el decreto supremo Nº 72, de 2022, de los Ministerios de Salud y de Hacienda, publicado en el Diario Oficial el día 1 de octubre de 2022.
+![154503^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795872601/norma-1182541/f67bd9a3fa6df9c9336b688968c3e6cecef0425523523f3fff35538c83c59a31.jpg)
+II. VIGENCIA La presente Circular entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial, momento a partir del cual se presumirá de derecho que los afiliados a las referidas Instituciones de Salud Previsional, han sido notificados del precio que ellas cobrarán por las Garantías Explícitas en Salud a partir del 1º de octubre de 2022. Adicionalmente, el texto de la presente Circular estará disponible en la página web de la Superintendencia de Salud.
