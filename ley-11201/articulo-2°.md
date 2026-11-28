@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 2°
+
+Artículo 2°- A partir del 19 de Marzo de 1968, las actuales Escuelas Técnicas Femeninas pasarán a denominarse Esencias de Servicios y Técnicas Especializadas. Ambas denominaciones son equivalentes para todos los aspectos legales y administrativos vigentes.

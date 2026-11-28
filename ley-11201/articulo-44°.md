@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 44°
+
+Artículo 44°- El Jefe de cada establecimiento, asesorado por un Comité de Profesores, preparará con antelación a la apertura del año escolar el calendario de distribución de las horas de clases y de las actividades docentes que se realizarán durante el año. Su aprobación definitiva la hará el Jefe del establecimiento, oído el Consejo de Profesores.

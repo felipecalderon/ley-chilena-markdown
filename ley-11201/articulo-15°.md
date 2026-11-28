@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 15°
+
+Artículo 15°.- La Enseñanza Agrícola ofrecerá especialidades en las áreas de ganadería, silvicultura, arboricultura frutal, cultivos, horticultura y crianzas menores e industrias agropecuarias.

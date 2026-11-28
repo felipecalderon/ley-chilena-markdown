@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 40°
+
+Artículo 40°- En los cursos de 1°s. años de la Educación Media no podrá ponerse en funciones a ningún nuevo personal docente, administrativo o de servicio sin la autorización respectiva de asunción de funciones expedida por el Jefe del Servicio correspondiente, en cumplimiento de lo dispuesto en el artículo 37° de la ley N° 16.735.

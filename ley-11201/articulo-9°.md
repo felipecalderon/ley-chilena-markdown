@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 9°
+
+Artículo 9°- Los Planes Diferenciados de Estudio se aplicarán desde el primer año en la modalidad Técnico-Profesional y desde el tercer año en lo Humanístico-Científico.

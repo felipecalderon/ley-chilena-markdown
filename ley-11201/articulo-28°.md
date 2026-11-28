@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 28°
+
+Artículo 28°- La Enseñanza de Servicios y Técnicas Especializadas a que se refiere el artículo 2.o del presente decreto, ofrecerán especialidades progresivamente terminales en las áreas de Vestuario Industrial, Tejido Industrial, Alimentación, Salud y Bienestar.

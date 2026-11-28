@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 6°
+
+Artículo 6°- Iníciase, a partir de 1968 y en el Primer Año de la Enseñanza Media la programación por niveles en las disciplinas de Matemáticas e Idiomas Extranjeros. Esta modalidad programática se aplicará en aquellas escuelas que ofrezcan las condiciones adecuadas para ello.

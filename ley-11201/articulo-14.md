@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 14
+
+Artículo 14°- Previa autorización de los Directores y profesores de Educación correspondientes, y en los establecimientos de Enseñanza Media cuyas condiciones pedagógicas la hagan aconsejable, los alumnos podrán organizar sus estudios eligiendo entre las disciplinas de los Planes Diferenciados que ofrezcan las respectivas escuelas, siempre que no exceda el horario semanal de clases fijado en este decreto.

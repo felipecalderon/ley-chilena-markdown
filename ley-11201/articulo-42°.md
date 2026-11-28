@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 42°
+
+Artículo 42°- Mantiénese el ramo de Religión para el 1er. año de la nueva estructura de la Enseñanza Media de la modalidad Humanístico-Científica, con el mismo carácter y en las mismas condiciones legales y administrativas vigentes para el actual 3er. año de Humanidades.

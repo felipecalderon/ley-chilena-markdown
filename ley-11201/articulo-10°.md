@@ -1,0 +1,4 @@
+# Ley 11201
+## Artículo 10°
+
+Artículo 10°- Los alumnos de la Enseñanza Humanístico-Científica y los de la Enseñanza Técnico-Profesional que emplean satisfactoriamente los estudios regulares de este nivel recibirán la licencia de Enseñanza Media con idéntica validez legal para todos los efectos del caso.
