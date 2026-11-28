@@ -1,0 +1,7 @@
+# Ley 1147 EXENTA
+## Artículo parte-10385154
+
+Mediante la resolución exenta Nº 1.147, de fecha 14 de noviembre de 2022, esta Secretaría Ministerial de Vivienda y Urbanismo, ha dispuesto el incremento de los subsidios de construcción del Programa de Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011 y sus modificaciones, asignados a 27 proyectos de construcción de viviendas, conforme a lo dispuesto en la resolución exenta Nº 687 (V. y U.), de 2022, que aprueba medidas excepcionales de gestión para el otorgamiento de subsidios adicionales en el marco del Programa Fondo Solidario de Elección de Vivienda, que se detallan en el siguiente cuadro:
+![157301^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795832289/norma-1185792/66467e8483c403b5c39818171337ee5daf4181fe5bdbd3c88787ea55a81e297c.jpg)
+![157302^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795832290/norma-1185792/7d0dcd6a9deb5055e2bc6ece203e709bebfa7033d8fd10146181dde377c1697c.jpg)
+El texto íntegro de la resolución extractada, se encuentra disponible en portal de transparencia activa de esta institución: https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=AP025.
