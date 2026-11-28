@@ -1,0 +1,4 @@
+# Ley 21488
+## Artículo 2
+
+Artículo 2.- Intercálase en el inciso primero del artículo 226 bis del Código Procesal Penal, a continuación de la expresión "448 bis", la siguiente: ", 448 septies".
