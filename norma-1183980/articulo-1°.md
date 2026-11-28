@@ -1,0 +1,4 @@
+# Ley 39 EXENTO
+## Artículo 1°
+
+Artículo 1°: Desígnase a contar del 31 de octubre de 2022, por el período de tres años, a don Carlos Gastón Fernández Montero, cédula nacional de identidad N° 2.800.554-7, como representante de la Sociedad Chilena de Historia y Geografía, ante el Consejo de Monumentos Nacionales.
