@@ -1,0 +1,4 @@
+# Ley 186
+## Artículo cuarto
+
+Artículo cuarto: Impútese el gasto que irrogue el presente acto administrativo a la partida presupuestaria 09.01.01.24.01.185 de la ley N° 21.395, de Presupuestos del Sector Público correspondiente al año 2022.
