@@ -1,0 +1,4 @@
+# Ley 202202616 EXENTA
+## Artículo cuarto
+
+Artículo cuarto: En lo no expresamente modificado por el presente acto administrativo manténgase vigente lo dispuesto en la resolución administrativa exenta Nº RAEX202200895, de 2022, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
