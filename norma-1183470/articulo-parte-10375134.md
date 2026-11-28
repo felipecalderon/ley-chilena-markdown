@@ -1,0 +1,8 @@
+# Ley 334 EXENTO
+## Artículo parte-10375134
+
+1.- Determínanse los siguientes componentes variables de los impuestos específicos establecidos en la ley N° 18.502, que establece impuestos a los combustibles que señala, en virtud de lo señalado en el artículo 3 de la ley N° 20.765:
+![155652^334.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795859880/norma-1183470/9799b84a80a35b21277828f2d46630f39553081a271775f6f4ce97f24c81e671.jpg)
+2.- Aplícanse, a contar del día 27 de octubre de 2022, los componentes variables expuestos en la tabla precedente, del numeral anterior. 3.- Determínanse, como consecuencia de lo anterior, las tasas de los Impuestos Específicos de los Combustibles establecidos en la ley N° 18.502, los cuales serán iguales a su componente base, considerando además el componente variable, que puede ser sumado o restado según lo previsto en el artículo 3 de la ley N° 20.765 y lo dispuesto en el artículo 8 de su Reglamento. Que, para la semana que comienza el día jueves 27 de octubre de 2022, determínanse las referidas tasas de conformidad a los siguientes valores:
+![155651^334-.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795859881/norma-1183470/4d407ddced0892cec1c9f1d03e3a9d1ad68a9da9cf06d908af63164c8b847090.jpg)
+4.- Publíquese en la web institucional del Ministerio de Hacienda, a través de un informe técnico lo decretado a través de este acto administrativo, de conformidad a lo dispuesto en el artículo 5 de la ley N° 20.765.
