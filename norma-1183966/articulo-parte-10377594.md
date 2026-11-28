@@ -1,0 +1,14 @@
+# Ley 368 EXENTA
+## Artículo parte-10377594
+
+1. Fíjese nuevo avalúo por el gramo de metales nobles, utilizado por las Unidades de Crédito en el cálculo de los préstamos con garantía prendaria del rubro alhajas conforme a la siguiente tabla y las siguientes condiciones: (a) A contar del 1 de noviembre y hasta el 30 de noviembre de 2022:
+![155983^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795853752/norma-1183966/88e9eb9b5c18642ecfc0b1aa732c607288f0c8d1faae8518460c8099da456589.jpg)
+(b) A contar del 1 de noviembre y hasta el 30 de noviembre de 2022:
+![155984^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795853753/norma-1183966/7248f86238098a52267acd3a1c78779ec50aa4aef296844b073be5d83723ae23.jpg)
+(c) A contar del 1 de diciembre de 2022 y hasta que el Director General de Dicrep lo disponga, rige el monto establecido en la resolución exenta Nº 66, de 2021, que se indica a continuación:
+![155985^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795853753/norma-1183966/b94d2eb30a313dd8c43d65184aa59ed8793baeb4563508a493cfd26e21b5c18b.jpg)
+(d) A contar del 1 de diciembre de 2022 y hasta que el Director General de Dicrep lo disponga, rigen los montos establecidos en la resolución exenta Nº 66, de 2021, que se indican a continuación:
+![155986^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795853754/norma-1183966/27f46ce815b5b77daf63c59996e4b62ab8ca91ebcfca48159efba50899f7309a.jpg)
+(e) Que, en relación al metal noble Plata Sterling (925), se mantienen los montos establecidos en la resolución exenta Nº 66, de 2021, hasta que el Director General de Dicrep lo disponga:
+![155987^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795853755/norma-1183966/74cef0a05e93776e0f1acee02815c502d35c0d9c47d360bd211b17eed086c39b.jpg)
+2. Establécese, que será responsabilidad de los Administradores de las Unidades de Crédito la difusión de lo resuelto en los numerales precedentes entre el personal a su cargo, como así también será responsabilidad del Subdepartamento de Informática y del Departamento de Crédito realizar, en la fecha indicada en el numeral precedente, los ajustes que correspondan al Sistema OCP para la adecuada aplicación de las instrucciones impartidas en el presente documento. 3. Impútese el monto máximo que represente el cumplimiento de la presente resolución, al presupuesto vigente al Subtítulo 32, Ítem 03, asignación 001 Préstamos sobre Alhajas. 4. Publíquese en el Diario Oficial de conformidad a lo dispuesto en el artículo 48 letra a) de la Ley 19.880 sobre procedimientos administrativos, siendo responsabilidad del Departamento Administrativo el dar cumplimiento a esta obligación. 5. Déjase sin efecto toda disposición contraria a la presente resolución.
