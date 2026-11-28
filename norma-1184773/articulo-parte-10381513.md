@@ -1,0 +1,6 @@
+# Ley 708 EXENTO
+## Artículo parte-10381513
+
+Modifícase las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, cuyo actual titular es la empresa Wom S.A., RUT Nº78.921.690-8, con domicilio en General Mackenna N°1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de inicio de servicio y término de obras de una (1) estación base, según se indica a continuación:
+![156580^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795844785/norma-1184773/d487f62721c1282b5a6fa4a7a41c3af8f6b0c3999e40b4d78f05ed79b34f74af.jpg)
+Las ubicaciones y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento señalado precedente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
