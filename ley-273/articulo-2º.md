@@ -1,0 +1,4 @@
+# Ley 273
+## Artículo 2º
+
+Artículo 2º. Plazo para la notificación. La comunicación anterior deberá realizarse tan pronto se constate su ocurrencia, no pudiendo ser este plazo superior a 3 horas desde que se tome conocimiento.
