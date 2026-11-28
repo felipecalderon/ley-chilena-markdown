@@ -1,0 +1,6 @@
+# Ley 1037 EXENTA
+## Artículo parte-10377786
+
+Mediante resolución exenta Nº 1.037, de fecha 24.10.2022, la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo aprobó la selección de la localidad denominada San Gabriel, de la comuna de San José de Maipo, para la intervención del Programa para Pequeñas Localidades, regulado por el DS Nº 39 (V. y U.), de 2016 y en la resolución exenta Nº 1.024 (V. y U.), de fecha 12.08.2022, que llama a la formulación de propuestas para la ejecución del Programa para Pequeñas Localidades en las regiones de Arica y Parinacota, Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso, Metropolitana, Ñuble, Biobío, La Araucanía, Los Lagos, Los Ríos, Aysén y Magallanes y la Antártica Chilena, y su modificación contenida en la Resol. Ex. Nº 1.232, de fecha 21.09.2022, en virtud de la evaluación realizada por la Mesa Regional, con fecha 19.10.2022, conforme al siguiente cuadro resumen:
+![155988^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795853572/norma-1183975/f3c4fd4e7831e82e279402b34e830b9cb8787f7187c8c4d733873db9280d7557.jpg)
+El texto íntegro de la resolución exenta Nº 1.037, de fecha 24.10.2022, se encuentra disponible en portal de transparencia activa de esta institución https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=AP025.
