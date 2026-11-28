@@ -1,0 +1,12 @@
+# Ley 684 EXENTO
+## Artículo parte-10372488
+
+Modifícase la concesión de Servicio Público de Transmisión de Datos, a la empresa Anmax Telecom SpA, RUT Nº 76.910.763-0, con domicilio en Nueva General Carvajal Nº 1105, comuna de El Bosque, Región Metropolitana de Santiago, correo electrónico: biondi@anmax.cl, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para: 1.1 Eliminar un (1) nodo óptico y tres (3) puntos de zonas FTTH, autorizados mediante decreto supremo Nº 265 de 2019, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![154817^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868655/norma-1182865/972e8bc1a5d4be8c8bf7a4e4c07a6671d0add083ee171f6daad68f080d321807.jpg)
+1.2 Instalar, operar y explotar un (1) centro emisor y tendidos de fibra óptica a puntos zonas FTTH, según se indica a continuación:
+![154818^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868656/norma-1182865/a8d90beac562c1d5dac203abcf608d58d7e192936e039d6925d482e5784f99b1.jpg)
+2. Ubicación del Centro emisor y puntos Zonas FTTH: Para la Región Metropolitana de Santiago:
+![154819^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868656/norma-1182865/20d97063eb6b9db5fac73c1e1ec9f5e893459c5655e864cc144f16d420b2e876.jpg)
+Los medios de transmisión y/o conmutación, serán propios o arrendados a terceros debidamente autorizados. 3. Los plazos serán los que se indican a continuación:
+![154820^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868657/norma-1182865/9a30ef3b8ca1818a95cb431a208cb561181239dc8eb2e557883d160ddae83b84.jpg)
+Las demás características no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo Nº 265 de 2019, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión. 4. Apruébase el proyecto técnico presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
