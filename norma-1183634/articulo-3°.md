@@ -1,0 +1,4 @@
+# Ley 3345 EXENTA
+## Artículo 3°
+
+Artículo 3°: Las concesionarias deberán cumplir los plazos máximos estipulados en sus correspondientes decretos de concesión. Además, no podrán operar la concesión mientras no se realice la respectiva recepción de obras.

@@ -1,0 +1,4 @@
+# Ley 3345 EXENTA
+## Artículo 2°
+
+Artículo 2°: En el evento que las concesionarias dejen de prestar el servicio por el cual les fue asignado cada código IDO/IDD, la Subsecretaría podrá recuperarlos o reasignarlos.
