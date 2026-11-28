@@ -1,0 +1,4 @@
+# Ley 997 EXENTA
+## Artículo parte-10373161
+
+1.- Notifíquese, mediante publicación en el Diario Oficial, las Resoluci�nes de Multa descritas en el considerando N° 1 de la presente resolución. Practicada la notificación, las resoluciones de multa adquirirán mérito ejecutivo una vez agotados los plazos para ejercer las acciones judiciales y administrativas en su contra (Arts. 503, 506 ter y 512 del Código del Trabajo). 2.- Establécese que, transcurrido el plazo de 60 días desde la fecha de publicación en el Diario Oficial, las Resoluci�nes de Multa ejecutoriadas serán traspasadas a la Tesorería General de la República para su posterior cobro.
