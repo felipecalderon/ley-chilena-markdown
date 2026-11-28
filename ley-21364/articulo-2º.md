@@ -1,0 +1,5 @@
+# Ley 21364
+## Artículo 2º
+
+Artículo 2º.- Traspásase, sin solución de continuidad, desde la Oficina Nacional de Emergencia al Servicio Nacional de Prevención y Respuesta ante Desastres, a contar de la fecha de entrada en funcionamiento de este último establecida en el artículo 1º de este decreto con fuerza de ley, a todos los funcionarios de planta y a contrata que tengan dichas calidades a la citada fecha. Déjase establecido que entre los funcionarios de planta traspasados, que señala el inciso primero, la siguiente cantidad se desempeña en calidad a contrata, de conformidad con el artículo 87, letra d), del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, siendo asimilados a las plantas o estamentos que a continuación se indican:
+![156143^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795851981/ley-21364/18996f6d6340b85f98d1555bd40e0e9ead8fe98285d4f37da06ccb40267d56b9.jpg)
