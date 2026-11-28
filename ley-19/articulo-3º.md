@@ -1,0 +1,4 @@
+# Ley 19
+## Artículo 3º
+
+Artículo 3º.- En todo lo no modificado por el presente acto, permanecerá plenamente vigente lo dispuesto en el decreto supremo Nº 12, de 25 de junio de 2018, del Ministerio Secretaría General de la Presidencia.
