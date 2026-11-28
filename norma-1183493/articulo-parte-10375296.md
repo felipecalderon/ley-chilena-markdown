@@ -1,0 +1,7 @@
+# Ley 261 EXENTO
+## Artículo parte-10375296
+
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, cuyo titular es la empresa Conect S.A., RUT Nº 96.965.220-K, con domicilio en General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicio de los dieciocho (18) Radioenlaces, autorizados por el decreto exento Nº 274, de 2020, según se indica a continuación:
+![155630^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795859544/norma-1183493/f1182d3f5fbd3d08267e5d3434e7a3723b7da9da7b698179ae04e7bcfc46110b.jpg)
+![155631^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795859544/norma-1183493/aed87cb8e0af0765167fbc32e2688a361b24a26b2ea269f232a45178c3c0c44a.jpg)
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto exento Nº 274, de 2020, del Ministerio de Transportes y Telecomunicaciones, que autorizó la modificación de la concesión. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
