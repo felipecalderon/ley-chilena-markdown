@@ -1,0 +1,4 @@
+# Ley 4
+## Artículo 5
+
+Artículo 5: Los contribuyentes que por cualquier causa cesen en el ejercicio de la actividad lucrativa que desarrollan, después de pagado el correspondiente derecho, no se le podrá reembolsar el valor por el tiempo que le faltare por enterar el período pagado.

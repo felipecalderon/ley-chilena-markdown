@@ -1,0 +1,4 @@
+# Ley 4
+## Artículo 29
+
+Artículo 29: Los valores que se cobren en los establecimientos de salud administrados por el municipio, serán los que fije el Departamento de Salud Municipal a través de una ordenanza especial al efecto o el que autorice el Ministerio de Salud.

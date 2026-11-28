@@ -1,0 +1,4 @@
+# Ley 4
+## Artículo 6
+
+Artículo 6: Los servicios, concesiones, permisos relativos a la urbanización y construcción que se señalan más adelante, pagarán los derechos municipales que, para cada caso, se indican de conformidad a lo dispuesto por el artículo 130 de la Ley General de Urbanismo y Construcciones. Sin perjuicio de lo anterior, el Alcalde podrá rebajar los derechos establecidos, previa solicitud, cuando se trate de proyectos de viviendas sociales, según la siguiente tabla: - Viviendas construidas por subsidio habitacional: 0,001% del valor del permiso. - Equipamiento comunitario: 0,01% del valor del permiso. - Equipamiento comunitario de índole productivo: 0,01% del valor del permiso.
