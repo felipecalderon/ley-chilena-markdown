@@ -1,0 +1,4 @@
+# Ley 2662 EXENTO
+## Artículo 1º
+
+Artículo 1º. Apruébase como oficial el texto de la cuadragésima séptima edición del Código Penal, actualizado a esta fecha por la Editorial Jurídica de Chile.

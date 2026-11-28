@@ -1,0 +1,4 @@
+# Ley 2662 EXENTO
+## Artículo 3º
+
+Artículo 3º. La Editorial Jurídica de Chile procederá a dar cumplimiento a la obligación que le impone el artículo 4º del decreto supremo Nº 4.862, de 1959, del Ministerio de Justicia, que aprueba Reglamento para la edición de códigos por la Editorial Jurídica de Chile, con respecto a todas las ediciones del Código Penal que en virtud de dicho reglamento y del presente decreto tengan carácter de oficial.
