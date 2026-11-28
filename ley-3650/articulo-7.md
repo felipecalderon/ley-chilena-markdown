@@ -1,0 +1,4 @@
+# Ley 3650
+## Artículo 7
+
+Art. 7.o- Las obras relativas al idioma español, así como a temas de historia, se publicarán previa consulta a la Academia Chilena y a la Academia de la Historia, respectivamente. Asimismo, los mapas relativos a Chile serán consultados con el Instituto Geográfico Militar y contar con la autorización del Ministerio de Relaciones Exteriores, conforme a lo dispuesto en la letra d) del artículo 1.o de la ley N.o 15.266.

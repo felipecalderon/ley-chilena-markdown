@@ -1,0 +1,4 @@
+# Ley 3650
+## Artículo 10
+
+Art. 10.o- los textos de estudios y libros complementarios que aprueba la Comisión, serán declarados textos oficiales del Ministerio de Educación. Esta aprobación será válida durante 5 años, y podrá ser renovada.

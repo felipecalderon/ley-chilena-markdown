@@ -1,0 +1,4 @@
+# Ley 3650
+## Artículo 8
+
+Art. 8.o- La impresión o reproducción de textos y otro material didáctico podrá encomendarse sea a la Escuela Industrial de Artes Gráficas o a los Servicios del Departamento de Cultura y Publicaciones, ambos dependientes del Ministerio de Educación, sea a empresas privadas, mediante contrato, previa propuesta pública, por intermedio de la Dirección de Aprovisionamiento del Estado.

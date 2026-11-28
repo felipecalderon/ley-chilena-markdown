@@ -1,0 +1,4 @@
+# Ley 3650
+## Artículo 11
+
+Art. 11.o- La venta de los libros aprobados por el Ministerio de Educación se hará a los establecimientos educacionales fiscales y privados por la Dirección de Aprovisionamiento del Estado. Esta venta será al precio de costo.
