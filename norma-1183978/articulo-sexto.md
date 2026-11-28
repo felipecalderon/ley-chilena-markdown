@@ -1,0 +1,4 @@
+# Ley 2334 EXENTA
+## Artículo sexto
+
+Artículo sexto: Notifíquese, dentro del plazo de 5 días hábiles administrativos a contar de la fecha de total tramitación del presente acto administrativo, por la Sección Secretaría Documental, lo resuelto en esta resolución, a el "Sindicato Nacional Interempresa de Profesionales y Técnicos del Audiovisual - Sinteci" y a la persona individualizada en el artículo primero de la presente resolución.
