@@ -1,0 +1,20 @@
+# Ley 735 EXENTO
+## Artículo parte-10384266
+
+Modifícase la concesión de Servicio Público de Trasmisión de Datos, señalada en la letra n) de los vistos, otorgada a la empresa VTR Comunicaciones SpA, RUT Nº 76.114.143-0, con domicilio en Av. Apoquindo Nº 4800, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Reemplazar la Tecnología de acceso de tres (3) EES (RBD) autorizada mediante decreto supremo Nº 152, de 2021, según se indica a continuación:
+![156947^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834430/norma-1185608/3489102ddafe2d1548b6866af157a3780ff9e4da15757a4df44c0335f82b2510.jpg)
+2. Eliminar ocho (8) Establecimientos Educacionales Subvencionados (EES), adjudicados en el marco del Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, autorizados por decreto supremo del literal n) de los Vistos, según se indica a continuación:
+![156948^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834430/norma-1185608/88c48c87bfc078aa6eee06b773ded7066ef2cf72df676464a7fa9e167dc73c55.jpg)
+3. Modificar el siguiente Radioenlace Punto a Punto, correspondiente a la red de transporte, autorizado en el punto 1.1 del decreto supremo Nº 152, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![156949^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834431/norma-1185608/f9066aed3cf02b8f3cb65123ef0ff780a71a7393e7ebc71c4c51d51c72c8e4b6.jpg)
+4. Eliminar los siguientes tramos de fibra óptica, correspondientes a la red de transporte, autorizados mediante el decreto supremo Nº 152, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![156950^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834432/norma-1185608/15d8f652e49feefadce09b77d6a166d21d79054133d3b6a23332db87bc510c4c.jpg)
+5. Instalar, operar y explotar los siguientes tramos de fibra óptica, correspondientes a la red de trasporte, según se indica a continuación:
+![156951^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834432/norma-1185608/41f122decee8f2cdbe3275f375067fde301490e6544aa7ea2f8606c03e941d92.jpg)
+6. Eliminar los siguientes Nodos de fibra óptica, correspondientes a la red de acceso, autorizados mediante decreto supremo Nº 152, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![156952^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834433/norma-1185608/5e55c92408daeea832e798543a85fddffb660c5dccf902a44c79acaacd7dbd1b.jpg)
+7. Instalar, operar y explotar los siguientes Nodos de fibra óptica, correspondientes a la red de acceso, según se indica a continuación:
+![156953^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834433/norma-1185608/0371b77fdc6f41260c7c31a40734305810eec00637a444fe134a0f230cda7657.jpg)
+8. Modificar la ubicación del NOC según se indica a continuación:
+![156954^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834434/norma-1185608/41d201de73e4f0e88af0dad0c7c84f189f9be731171fd595219288ee76b3093d.jpg)
+9. Las interconexiones a las redes públicas existentes serán a través de medios propios o de terceros debidamente autorizados. 10. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnicas y legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 11. La resolución exenta Nº 1.386, de 2022, que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones en virtud de lo expuesto por la interesada en su solicitud indicada en la letra b) de los considerandos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial. 12. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
