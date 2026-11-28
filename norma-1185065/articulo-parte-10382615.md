@@ -1,0 +1,8 @@
+# Ley 897 EXENTA
+## Artículo parte-10382615
+
+1. Aprueba nómina de postulantes seleccionados correspondientes al llamado 2022, para el desarrollo de proyectos de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011; Alternativa individual, modalidad adquisición de Vivienda Construida, Nueva o Usada, adscripción a nómina de oferta de proyectos habitacionales o la modalidad de Construcción en Sitio Propio o Densificación Predial, según corresponda, a personas pertenecientes al Catastro de Campamentos del programa de Asentamientos Precarios del Ministerio de Vivienda y Urbanismo. Se destinarán al financiamiento de los subsidios y al pago de los servicios de asistencia técnica, según la distribución que se señala a continuación:
+![156832^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841072/norma-1185065/aeb2293e0db28c2d1f569e3e2f9d29f578dc6912479d15d0d80760b1e4ad7bdc.jpg)
+![156833^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841073/norma-1185065/9fbf537c9bdd3b4c6f0ecd28d3e6a7f5075a2c2520dc5cbc9fc12461ac053822.jpg)
+![156834^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841074/norma-1185065/ff02f99b0d5ff70e71445178019f13356e30d4c18f90ad872c3376fe64e810aa.jpg)
+2. Impútese un total de 73.475 UF, del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, para la atención de 80 beneficiarios, al Programa Habitacional del año 2022 para la región de Coquimbo. Los textos íntegros de esta resolución están publicados de la página web (www.minvu.cl) del Ministerio de Vivienda y Urbanismo.
