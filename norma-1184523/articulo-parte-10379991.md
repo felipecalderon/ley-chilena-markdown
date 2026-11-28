@@ -1,0 +1,4 @@
+# Ley 669 EXENTA
+## Artículo parte-10379991
+
+Delégase, en la/el Subsecretaria/o de Hacienda, la facultad para aplicar la sanción de destitución como resultado de una investigación sumaria o un sumario administrativo, según corresponda, respecto del personal de la Secretaría y Administración General del Ministerio de Hacienda, que el Ministro de Hacienda se encuentra facultado para designar. El ejercicio de la citada facultad se expresará en la dictación de una resolución suscrita bajo la fórmula "Por orden del Ministro".
