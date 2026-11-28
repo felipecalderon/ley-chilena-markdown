@@ -1,0 +1,4 @@
+# Ley 60
+## Artículo 4º
+
+Artículo 4º.- Copia de los antecedentes relativos a la concesión que por el presente decreto se otorga, quedarán archivadas en la Superintendencia de Electricidad y Combustibles.

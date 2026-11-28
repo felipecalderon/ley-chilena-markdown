@@ -1,0 +1,4 @@
+# Ley 60
+## Artículo 3º
+
+Artículo 3º.- El presupuesto del costo de las obras asciende a $287.523.051 (doscientos ochenta y siete millones quinientos veintitrés mil cincuenta y un pesos).
