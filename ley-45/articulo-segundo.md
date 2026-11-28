@@ -1,4 +1,4 @@
 # Ley 45
 ## Artículo segundo
 
-Artículo segundo: Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01, Asignación 001 (Personal de Planta), del Presupuesto para el año 2022, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Artículo segundo: Archívese oficialmente el plano de límites oficiales Nº 9-2022, con el fin de dejar constancia indubitada de su contenido y ajustarse al principio de transparencia y publicidad que debe imperar en los procedimientos administrativos de los órganos de la Administración del Estado.
