@@ -1,0 +1,4 @@
+# Ley 206
+## Artículo parte-10367317
+
+Desde que me ausente del territorio nacional y hasta mi regreso, en las fechas ya señaladas en el considerando precedente, me subrogará en el mando supremo de la Nación, con el título de Vicepresidenta de la República, la Ministra del Interior y Seguridad Pública, doña Izkia Siches Pastén.
