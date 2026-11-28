@@ -1,0 +1,4 @@
+# Ley 49
+## Artículo parte-10374171
+
+Extracto de circular del Servicio de Impuestos Internos Nº 49, de fecha 18 de octubre de 2022, que imparte instrucciones en materias tributarias sobre el nuevo régimen de donaciones en apoyo a las entidades sin fines de lucro establecido en el Título VIII bis del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales; las donaciones efectuadas en conformidad con el artículo 69 de la ley Nº 18.681; y las donaciones efectuadas en conformidad con lo dispuesto en el artículo 68 de la ley Nº 19.300. El texto íntegro de esta circular está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl).-
