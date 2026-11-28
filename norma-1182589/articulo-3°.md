@@ -1,0 +1,4 @@
+# Ley 4834 EXENTA
+## Artículo 3°
+
+Artículo 3°: La Universidad Adventista de Chile deberá informar a esta Subsecretaría sobre la finalización y cumplimiento del contenido y acciones del Plan de Cierre, dentro del plazo de 10 días hábiles desde la referida finalización, acompañando los antecedentes que correspondan para acreditar dicho cumplimiento.

@@ -1,0 +1,4 @@
+# Ley 4834 EXENTA
+## Artículo 5°
+
+Artículo 5°: Contra la presente resolución exenta procede la interposición de un recurso de reposición ante la Subsecretaría de Educación Superior, dentro del plazo de cinco días contados desde la notificación de este acto, en los términos dispuestos en la ley N° 19.880, sin perjuicio de cualquier otro recurso que estime pertinente.
