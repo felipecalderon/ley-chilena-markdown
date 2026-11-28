@@ -1,0 +1,6 @@
+# Ley 624 EXENTO
+## Artículo parte-10375570
+
+Modifícase las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, cuya titular es la empresa Wom S.A., RUT Nº78.921.690-8, con domicilio en General Mackenna Nº1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para rectificar la dirección de una (1) estación base, autorizada por decreto exento Nº389 de 2019, del Ministerio de Transportes y Telecomunicaciones según se indica a continuación: Para la Región de la Araucanía:
+![155716^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858899/norma-1183584/8958a65e3ee036f211c2346e53fd7062d8244a2d2be14498b9dc361282b98bb9.jpg)
+Las coordenadas geográficas y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento señalado precedente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
