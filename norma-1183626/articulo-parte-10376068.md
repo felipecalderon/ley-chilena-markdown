@@ -1,0 +1,6 @@
+# Ley 612 EXENTA
+## Artículo parte-10376068
+
+1.- Prohíbase la circulación de vehículos de carga de 2 ejes y más de 2 ejes, excluidos vehículos de emergencias, en el sector comprendido entre el Km. 56,5 (Límite Regional) y el Km. 121 (Sector Pelequén), en ambos sentidos, en el siguiente día y horario:
+![155763^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858354/norma-1183626/3e2ab3462c61b9c5c101f76320c0e272bad90e175878d4d62b2e963d1c73b100.jpg)
+2.- Las prohibiciones antes indicadas no se aplicarán a los vehículos de emergencia, los destinados a la recolección, extracción y transporte de residuos domiciliarios y los camiones destinados al transporte de combustibles. 3.- Carabineros de Chile podrá disponer la ampliación o disminución de los horarios y tramos de las vías objeto de la presente restricción, en caso que la situación de tránsito del momento así lo amerite. 4.- Lo dispuesto en la presente resolución, entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
