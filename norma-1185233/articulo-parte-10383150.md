@@ -1,0 +1,8 @@
+# Ley 811 EXENTA
+## Artículo parte-10383150
+
+1) Apruébese la nómina de postulantes individuales seleccionados para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda; en las alternativas de adquisición de vivienda construida nueva o usada, adscripción a nómina de oferta de proyectos habitacionales o la modalidad de construcción en sitio propio o densificación predial, y los recursos respectivos para la Región de Los Lagos según se indica en la siguiente tabla:
+![156879^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795838880/norma-1185233/2908e33f265e86c72d8a26bc7c7e79669a60c498eb87a80ef485d7b636724caf.jpg)
+![156880^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795838881/norma-1185233/b8a3f2847c6370a931ea468b98a5b4fec946a774298775dec8c47bf5faec2451.jpg)
+![156881^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795838882/norma-1185233/1b3c65e231a109fb0b8469d35c6f83bc77093fa21e0f85b09339f9b7762829b2.jpg)
+2) Impútese un total de 115.920 UF, destinadas al pago de subsidios para la Adquisición de Vivienda Construida, del Programa Habitacional Fondo Solidario de Elección de Vivienda regulado por el DS N° 49 (V. y U.), de 2011, al programa habitacional del año 2022, considerando que para efectos de imputación, los montos individuales expresados en la tabla precedente corresponden a un promedio referencial de subsidio individual, los que incluyen lo correspondiente al servicio de asistencia técnica, según corresponda.
