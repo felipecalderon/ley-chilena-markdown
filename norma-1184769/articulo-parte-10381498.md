@@ -1,0 +1,8 @@
+# Ley 692 EXENTO
+## Artículo parte-10381498
+
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital Avanzado, cuyo actual titular es la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna N° 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar las coordenadas de una (1) estación base, según se indica a continuación: Donde dice:
+![156574^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795844832/norma-1184769/3b7ddeb5578910c1a5c878ba1f58a3baa90ea9e8b6c39ca50a95112ac37faaaa.jpg)
+Debe decir:
+![156575^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795844833/norma-1184769/7432558615f06c81b3e8f7b7fbc50053639c9bc342fa32f34add548a89bd82dc.jpg)
+La ubicación y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento señalado precedente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
