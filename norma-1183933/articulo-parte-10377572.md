@@ -1,0 +1,7 @@
+# Ley 75 EXENTA
+## Artículo parte-10377572
+
+1° Los exportadores de cobre y sus subproductos que se encuentren registrados en el Sistema de Exportaciones Mineras de esta Comisión (SEM) deberán informar, de acuerdo al procedimiento vigente, sus contratos de exportación y sus modificaciones, considerando los siguientes productos cuyos Códigos Arancelarios han sido actualizados por el Servicio Nacional de Aduanas:
+![155954^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795854040/norma-1183933/d794a22b27969f46df45367e7ad0875cc0bf6dd688ee6955c1ddaf8f6faa986d.jpg)
+![155955^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795854041/norma-1183933/2e6967fb45646149e9b09b0d7eab29ea92dee37ada2c1a0eb172badfbc8d9aea.jpg)
+2° Publíquese la presente resolución en el Diario Oficial, para efectos de lo señalado en los artículos 48 y 49 de la ley N° 19.880, al igual que en el sitio web institucional, sin perjuicio de notificarse por correo electrónico a los exportadores registrados en el Sistema de Exportaciones Mineras de la institución. 3° En lo sucesivo, cualquier modificación arancelaria que sea informada por el Servicio Nacional de Aduanas se comunicará a través del Sistema de Exportaciones Mineras de la página web de Cochilco.
