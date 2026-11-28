@@ -1,4 +1,4 @@
 # Ley 6
 ## Artículo 3
 
-Artículo 3.- Acciones o prestaciones de salud remota o a distancia apoyadas en TIC. Los prestadores institucionales e individuales de salud podrán realizar a través de TIC, todo tipo de acciones necesarias para la promoción, protección, prevención, diagnóstico, tratamiento, recuperación, seguimiento y monitoreo de la condición de la persona, rehabilitación, cuidados al final de la vida y, en general, todo tipo de acción de salud que, por su naturaleza, sea posible de ser realizada a distancia.
+Artículo 3.- De los principios aplicables a las estrategias y lineamientos. Los equipos técnicos ejecutarán las estrategias y lineamientos del presente reglamento de conformidad con los principios rectores establecidos en el artículo 4º de la ley N° 21.302, y los principios contemplados en el Párrafo 1º del Título II de la ley N° 21.430, sobre garantías y protección integral de los derechos de la niñez y adolescencia.
