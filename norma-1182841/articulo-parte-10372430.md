@@ -1,0 +1,6 @@
+# Ley 476 EXENTO
+## Artículo parte-10372430
+
+Modifícase las concesiones de Servicio Público de Telefonía Móvil Avanzado, otorgadas a la empresa Wom S.A., RUT Nº78.921.690-8, con domicilio en General Mackenna Nº1369, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicios de una (1) estación base, autorizada por decreto exento Nº177 de 2020, cuyas características técnicas se indican a continuación:
+![154791^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868964/norma-1182841/1ae5e472adc07f7de2cbecb6b5c232c438c813d227253ac2d554c6fb08bc10dd.jpg)
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables respecto al documento autorizatorio. 2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
