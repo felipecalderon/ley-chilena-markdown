@@ -1,0 +1,7 @@
+# Ley 3068
+## Artículo parte-10367778
+
+I. Autorícese postergación de permisos de subdivisión, loteo o urbanización predial y edificación en un sector de Punta de Tralca, comuna de El Quisco, correspondiente a un polígono compuesto por una superficie de 55,52 hectáreas, por un plazo de 3 meses, a contar de la fecha de la presente resolución, plazo que, en caso necesario, podrá ser prorrogado hasta completar un máximo de 12 meses. El polígono declarado comprende los siguientes límites: - Eje Acceso peatonal a playa Punta de Tralca, entre Borde Costero y Av. Punta de Tralca Eje Av. Punta de Tralca, entre Acceso peatonal y calle Del Músico. - Eje calle Del Músico, entre Av. Punta de Tralca y Av. Costanera. - Av. Costanera, entre calle Del Músico y Piedra del Trueno. - Av. Piedra del Trueno, entre Av. Costanera y Av. Del Escritor. - Calle Del Pintor, entre Av. Del Escritor y Pasaje Hija del Mar. - Proyección en línea recta, de Pasaje Hija del Mar hasta Borde Costero.
+![153735^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795881158/ley-3068/f7e19ec95402b1b15db9efab5bc77ef730944c448643964f5d1b58adab451702.jpg)
+![153736^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795881159/ley-3068/1fceee038ff5e7abb57f549413df3831003b5701a8f854544f8ef5f97b338710.jpg)
+II. Adopte la Secretaría Comunal de Planificación y la Dirección de Obras Municipales, las medidas necesarias para el cumplimiento de la presente resolución; III. Publíquese en la página web municipal, www.elquisco.cl;
