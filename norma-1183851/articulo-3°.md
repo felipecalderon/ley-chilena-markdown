@@ -1,0 +1,4 @@
+# Ley 5214 EXENTA
+## Artículo 3°
+
+Artículo 3°.- Infórmese a los sostenedores de los establecimientos educacionales, la nómina de alumnos preferentes que se encuentren matriculados en su establecimiento, mediante el Sistema de Información General de Estudiantes (SIGE).
