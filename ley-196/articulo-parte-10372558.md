@@ -1,0 +1,12 @@
+# Ley 196
+## Artículo parte-10372558
+
+Otórgase concesión de Servicio Público de Transmisión de Datos, a la sociedad TNA Solutions SpA, RUT Nº 76.466.204-0, con domicilio en Badajoz Nº 45, oficina 1701 B, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Instalar, operar y explotar dos (2) Nodos, según se indica a continuación.
+![154884^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868340/ley-196/4aa53759a3792dac611f4dee011aaef2e2a8d494156122b3f796331ca8af4644.jpg)
+2. Instalar, operar y explotar el siguiente tramo Fibra Óptica, según se indica a continuación:
+![154885^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868340/ley-196/b0d0bd03f1ee01bbe1c86d6b6f131ffe659fd326d8af5d18b81e1a9ee732f6d6.jpg)
+Los medios de transmisión y/o conmutación serán propios o de terceros debidamente autorizados. 3. Ubicación Nodos ópticos:
+![154886^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868341/ley-196/21e59aefba80338bb5ccdf6f8e678472c6659f7603479d44f01536545381317f.jpg)
+4. El período de vigencia de la concesión será de 30 años, contados desde la publicación en el Diario Oficial del decreto que la autorice. 5. La Zona de servicio comprenderá todo el Territorio Nacional. 6. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 7. Los plazos para el inicio y término de obras e inicio de servicio son los que se indican a continuación.
+![154887^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868342/ley-196/67fd45ac18675b6b898809e33822f4d084163580624790728b8ef8283fe42f06.jpg)
+8. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables. Tómese razón, notifíquese a la interesada y publíquese en el Diario Oficial.- Anótese por orden del Presidente de la República, Gloria Hutt Hesse, Ministra de Transportes y Telecomunicaciones.
