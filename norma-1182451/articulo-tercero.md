@@ -1,0 +1,4 @@
+# Norma 1182451
+## Artículo tercero
+
+Tercero: Téngase presente que las demás estrategias sanitarias implementadas con ocasión de la Pandemia por COVID-19 (residencias sanitarias, testeo, aduanas sanitarias, cuadrillas sanitarias, vacunación, trazabilidad y otros COVID-19), serán objeto de revisión y reestructuración periódica en atención al escenario epidemiológico de la Región, y en función de las facultades de la Autoridad Sanitaria Regional.
