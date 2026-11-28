@@ -1,0 +1,15 @@
+# Norma 1185060
+## Artículo parte-10382666
+
+A. EMISORES NACIONALES: 1. Aprobar las cuotas del siguiente fondo de inversión: – Fondo de Inversión Security Deuda Habitacional con Subsidio 2. Levantar el rechazo de las clasificaciones de riesgo de los instrumentos de deuda de Sociedad de Inversiones Pampa Calichera S.A., inscritos en el Registro de Valores de la Comisión para el Mercado Financiero. B. EMISORES EXTRANJEROS: 1. Aprobar las cuotas de los siguientes fondos mutuos extranjeros:
+![156823^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841136/norma-1185060/20969189f5cb2f3a1ee3001a5f8d6a586438226c9e5da8191c524cc88f72ff5b.jpg)
+2. Desaprobar las cuotas del siguiente fondo mutuo, en consideración a que fue absorbido:
+![156824^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841136/norma-1185060/97ed566f6e368e9fa90a1572306a7e282c88551c042d59bf2215a111014b5288.jpg)
+3. Desaprobar las cuotas de los siguientes fondos mutuos, en atención a la solicitud de su administrador:
+![156825^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841137/norma-1185060/7a13a61ed4e270c69e789b52ef47ba6aec35d1ba33c981d9b9f3cb107c90d22c.jpg)
+![156826^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841137/norma-1185060/156df87d02dae277fc4dad85b7ca1933583689d9457761569c385225065c5152.jpg)
+4. Desaprobar las cuotas del siguiente fondo mutuo extranjero, en consideración a que su propiedad se encuentra concentrada:
+![156827^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841138/norma-1185060/90ffd3907e722b41b25502f51831521020d9e1c8df2baf88b373b870e01481a3.jpg)
+5. Aprobar los vehículos de inversión y las operaciones de coinversión, en el activo alternativo específico indicado, administrados por el siguiente gestor:
+![156828^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795841138/norma-1185060/a1aafe06420c93c287ce616496b5602fea89be295ff97680e5d6a4b930584aeb.jpg)
+6. Desaprobar los vehículos de inversión y las operaciones de coinversión en Inversiones Inmobiliarias administrados por Apollo Global Management, en consideración a que no fue renovada la respectiva solicitud de aprobación. 7. Desaprobar los vehículos de inversión y las operaciones de coinversión en Deuda Privada administrados por Permira, en atención a la solicitud de su administrador. 8. Asimismo, la Comisión tomó nota de los cambios de nombre experimentados por distintos emisores extranjeros con instrumentos aprobados, los cuales se individualizan en su sitio web: www.ccr.cl. C. MANTENER ACUERDO VIGENTE SOBRE INSTRUMENTOS DE OFERTA PÚBLICA En lo no modificado por las letras A y B anteriores, la Comisión mantuvo el Acuerdo vigente relativo a instrumentos financieros de oferta pública adoptado en su 483ª reunión ordinaria, celebrada el 27 de octubre de 2022, y publicado en el Diario Oficial el 29 de octubre de 2022. El presente acuerdo deberá ser considerado para el efecto de determinar la diversificación de las inversiones que se realicen con los recursos de los Fondos de Pensiones, según el DL Nº 3.500 de 1980.
