@@ -1,0 +1,4 @@
+# Ley 98
+## Artículo 2°
+
+Artículo 2° El presente decreto entrará en vigencia a contar de su publicación en el Diario Oficial.
