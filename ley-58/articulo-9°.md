@@ -1,0 +1,4 @@
+# Ley 58
+## Artículo 9°
+
+Artículo 9°. El Comité Interministerial podrá solicitar a los órganos de la Administración del Estado, dentro del ámbito de sus funciones y atribuciones, la colaboración que resulte pertinente para el logro de los objetivos planteados por el presente acto administrativo.
