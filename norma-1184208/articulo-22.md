@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 22
+
+Art. 22. En caso de liquidacion ante juez árbitro, éste fijará en la sentencia definitiva la suma que cada asignatario debe pagar por impuesto hereditario.

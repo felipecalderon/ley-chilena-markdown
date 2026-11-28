@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 4
+
+Art. 4.° Los gravámenes de cualquier clase que la asignacion o donacion impusiere al agraciado, se deducirán del acervo sujeto al pago del impuesto, siempre que fueren avaluables en dinero.

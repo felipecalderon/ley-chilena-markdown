@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 20
+
+Art. 20. Siempre que la herencia se liquide en escritura pública, se insertará en ella el certificado de haberse pagado el impuesto hereditario.

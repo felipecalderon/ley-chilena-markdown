@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 19
+
+Art. 19. Para el pago del impuesto la herencia se liquidará necesariamente en escritura pública o ante juez árbitro, nombrado con arreglo a la lei.

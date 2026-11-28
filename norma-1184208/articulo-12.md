@@ -1,0 +1,4 @@
+# Ley S/N
+## Artículo 12
+
+Art. 12. El impuesto que establece esta lei será considerado como deuda hereditaria i podrá hacerse efectivo sobre todos i sobre cada uno de los bienes hereditarios.
