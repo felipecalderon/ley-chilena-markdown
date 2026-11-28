@@ -1,0 +1,4 @@
+# Ley 137
+## Artículo segundo
+
+Artículo segundo: El Rector señalado en el artículo anterior, asumirá sus funciones a contar de la fecha de su nombramiento, por razones de buen servicio, sin esperar la total tramitación del presente decreto.
