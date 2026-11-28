@@ -1,0 +1,7 @@
+# Ley 474 EXENTO
+## Artículo parte-10372427
+
+Modificase la concesión de Servicio Público de Telecomunicaciones, de la empresa Wom S.A., RUT Nº78.921.690-8, con domicilio en General Mackenna N°1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes. 1. Autorízase a la concesionaria para rectificar la dirección de cincuenta (50) estaciones base, autorizadas por el decreto supremo N° 32 de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación: A lo largo del territorio nacional:
+![154789^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868977/norma-1182840/095b31fb8081d1f95c788bd5acca94fd68b14a3548529275c6d3974d83372e2d.jpg)
+![154790^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868978/norma-1182840/f7360fe31024de7e480d184c8fa8994e315bfef72656fba899f5a946d229118b.jpg)
+Las coordenadas y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo señalado precedentemente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
