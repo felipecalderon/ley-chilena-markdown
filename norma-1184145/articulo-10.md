@@ -1,0 +1,4 @@
+# Norma 1184145
+## Artículo 10
+
+Artículo 10. La implementación de las medidas de que trata esta ordenanza no autoriza a intervenir los árboles y el mobiliario urbano que se encuentren en la calle o pasaje, por lo que queda prohibido intervenir en ellos ya sea extrayéndolos o modificándolos. Esto se entiende sin perjuicio de las autorizaciones que al respecto pueda otorgar la municipalidad.
