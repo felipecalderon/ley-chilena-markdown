@@ -1,0 +1,7 @@
+# Ley 2515 EXENTA
+## Artículo parte-10374230
+
+1. Déjase sin efecto la resolución DV (exenta) N° 6.055 de 1991, la resolución DV (exenta) N° 5.276 de 2017. 2. Déjase sin efecto, en lo concerniente a las Provincias de Chacabuco y Cordillera, la resolución DV (exenta) N° 6.926 de 2011, la resolución DV (exenta) N° 08 de 2015 y la resolución DV (exenta) N° 4.676 de 2016. 3. Asígnanse Roles a los caminos de uso público de las Provincias de Chacabuco y Cordillera de la Región Metropolitana de Santiago, de acuerdo con el listado que se detalla a continuación:
+![155343^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795863732/norma-1183267/ac60dd5b4f63de161895abd4bfb797cc70baf62c178953d450ebd34a44771803.jpg)
+![155344^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795863733/norma-1183267/1b096c46c07e782945c22a0bd95f9ced69c6b621ac823d2c0e0cd3fdd16d7751.jpg)
+4. Exclúyase de este complemento todo camino o tramo de camino incluido en el resuelvo N° 3 de esta resolución, que se encuentre dentro de los límites urbanos vigentes declarados por los instrumentos de planificación territorial que corresponda y que no hayan sido declarados camino público en zona urbana, de acuerdo con lo estipulado en el Art. N° 24 del DFL MOP N° 850 de 1997. 5. Téngase presente que los caminos individualizados en el resuelvo N° 3 de esta resolución, tienen un respaldo en archivo formato kmz, disponible para consulta y descarga en la página web de la Dirección de Vialidad del Ministerio de Obras Públicas.
