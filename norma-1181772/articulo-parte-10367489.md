@@ -1,0 +1,8 @@
+# Ley 416 EXENTO
+## Artículo parte-10367489
+
+Modifícanse las concesiones de Servicio Público de Telecomunicaciones, otorgadas a la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna N° 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para a rectificar la dirección de cincuenta y ocho (58) Estaciones Bases, quedando según se indica a continuación:
+![153692^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795881713/norma-1181772/76a94d0c0c828c6f695c98dcbd1c41611a9e4c0a5c059651c831bd0152bc7113.jpg)
+![153693^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795881714/norma-1181772/f8296089be716655adbe1ea98a00bfa0b7bff44db54a32126df3385a5145597f.jpg)
+![153694^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795881715/norma-1181772/5cdc4fea4ecb09a2a659985cf6c502b45eb92c2e0322491454356feffe56904b.jpg)
+Las coordenadas geográficas y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto señalado precedente, del Ministerio de Transportes y Telecomunicaciones. Dado que las mismas ya se encuentran instaladas no existen plazos involucrados. 2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
