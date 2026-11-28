@@ -1,0 +1,7 @@
+# Ley 634 EXENTO
+## Artículo parte-10375651
+
+Modifícase la concesión de Servicio Público de Telecomunicaciones a la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna N° 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para rectificar la dirección de cincuenta y seis (56) estaciones base, ubicadas a lo largo del Territorio Nacional, autorizadas por el decreto supremo N° 78 de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![155721^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858844/norma-1183589/d06e4e60b3fb6cf7abf9a63d4af6a397bfd81f947c6f70bed894abfff70aead8.jpg)
+![155722^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858844/norma-1183589/0718ea180ef26452fc6bf0ce202da206c8622366501fbc1d229f444e10323a32.jpg)
+Las demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo señalado precedentemente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
