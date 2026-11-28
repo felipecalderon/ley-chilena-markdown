@@ -1,0 +1,6 @@
+# Ley 499 EXENTO
+## Artículo parte-10372373
+
+Modifícase las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, cuyo actual titular es la empresa Wom S.A., RUT Nº78.921.690-8, con domicilio en General Mackenna Nº1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de inicio de servicio y término de obras de una (1) estación base, según se indica a continuación:
+![154794^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868920/norma-1182844/e3f293dd7b653a9554b2768e73f7e3a027d5f501142a677d7c2f7e64ac615ef6.jpg)
+Las ubicaciones y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento señalado precedentemente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
