@@ -1,0 +1,6 @@
+# Ley 613 EXENTO
+## Artículo parte-10375642
+
+Modifícase la concesión de Servicio Público de Telecomunicaciones, cuyo actual titular es Wom S.A., RUT Nº78.921.690-8, con domicilio en General Mackenna N°1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria a rectificar la dirección de las siguientes Estaciones Base, autorizadas mediante decreto supremo N°78 de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![155712^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858948/norma-1183580/741843bae2b74c51a109f9145167e7a0e8c3b5d11751822901b83bf831dd650d.jpg)
+Las demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo N°78 de 2021, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
