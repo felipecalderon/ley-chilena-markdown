@@ -1,0 +1,4 @@
+# Ley 47
+## Artículo parte-10370349
+
+Acéptase, la renuncia voluntaria presentada por don Sergio Alonso Mierzejewski Lafferte, RUN Nº 10.590.650-1, al cargo de Director Nacional del Servicio de Registro Civil e Identificación, grado 1ºC de la E.U.S de ese Servicio, a contar de la total tramitación del presente acto administrativo, conforme lo dispuesto en el artículo 147, del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo.
