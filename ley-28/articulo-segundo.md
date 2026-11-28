@@ -1,0 +1,4 @@
+# Ley 28
+## Artículo segundo
+
+Artículo segundo: Déjase constancia que se mantienen inalterables las modificaciones introducidas por el decreto supremo N° 297, de 2014, al decreto supremo N° 335, de 2010, ambos del Ministerio de Educación.
