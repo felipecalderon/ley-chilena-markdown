@@ -1,0 +1,7 @@
+# Ley 774 EXENTO
+## Artículo parte-10384053
+
+Modifícase la concesión de Servicio Público de Telecomunicaciones, cuya actual titular es Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria a rectificar la dirección de las siguientes estaciones base, según se indica a continuación:
+![156920^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795837763/norma-1185332/dc67abab5a10ad79ec76e4d7256740193e674e5b7f799072793b9fea4296aa55.jpg)
+![156921^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795837763/norma-1185332/219037364b6b748b1212e6d9bbfb73a30817d9e25775872b9d8c1ea6de35e799.jpg)
+Las coordenadas geográficas y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo Nº 32, de 2021, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
