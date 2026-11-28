@@ -1,0 +1,4 @@
+# Ley 129 EXENTA
+## Artículo parte-10369574
+
+1. Autorícese el término anticipado de la acreditación del Centro de Evaluación y Certificación de Competencias Laborales Consejo Regional Minero de Coquimbo Asociación Gremial, o Corminco A.G., RUT Nº 65.051.253-7, a partir del 1 de abril de 2022. 2. Elimínese la inscripción del Centro de Evaluación y Certificación de Competencias Laborales Consejo Regional Minero de Coquimbo Asociación Gremial, o Corminco A.G., RUT Nº 65.051.253-7, del Registro Público de Centros de Evaluación y Certificación de Competencias Laborales.
