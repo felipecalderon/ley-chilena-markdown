@@ -1,0 +1,4 @@
+# Ley 68
+## Artículo 4º
+
+Artículo 4º.- Copia del plano general de obras, de la memoria explicativa y de los restantes antecedentes técnicos que pasan a formar parte del presente decreto, quedarán archivados en la Superintendencia de Electricidad y Combustibles.
