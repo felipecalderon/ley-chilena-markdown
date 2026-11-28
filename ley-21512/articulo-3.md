@@ -1,0 +1,4 @@
+# Ley 21512
+## Artículo 3
+
+Artículo 3.- El conocimiento y sanción de las conductas señaladas en los artículos precedentes no obstará a la responsabilidad penal que le pudiere caber a un individuo de conformidad a lo dispuesto en el artículo 318 del Código Penal.
