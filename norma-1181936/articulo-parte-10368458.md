@@ -1,0 +1,8 @@
+# Ley 1232 EXENTA
+## Artículo parte-10368458
+
+1. Modifícase la resolución exenta N° 1.024 (V. y U.), de fecha 12 de agosto de 2022, en el siguiente sentido: 1.1 Reemplázase la tabla del resuelvo 4., por la siguiente:
+![153912^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795879991/norma-1181936/2c4036e5cc94da831d0ea80705ea48e2819b026aaa6598a52360af6ca462ab36.jpg)
+1.2 Agrégase el siguiente párrafo final al Resuelvo 4.: "Con todo, las postulaciones, tanto en la plataforma como en dependencias de la oficina de partes en la Seremi de Vivienda y Urbanismo respectiva, serán recibidas hasta las 13:00 horas del último día de plazo estipulado para tal efecto.". 1.3 Reemplázase la tabla inserta en el resuelvo 6., por la siguiente:
+![153913^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795879993/norma-1181936/7181a9adc37e7e2563222a1a322dc022e34468a82729e234907a869c930d117c.jpg)
+1.4 Elimínase el siguiente párrafo del Resuelvo 6.: "Dicho listado deberá ser sancionado mediante una resolución, la que contendrá el listado de localidades y/o sistemas de localidades priorizados por puntaje de prelación, considerándose un total de localidades y/o sistemas de localidades no mayor al doble de los cupos concursables en la región". 1.5 Reemplázase el segundo párrafo del Resuelvo 7., por el siguiente: "La Mesa Regional dispondrá de un máximo de 7 días corridos para realizar la sesión de jurado regional, contados a partir de la fecha del acta que declara las propuestas con calificación elegible". 2. Establécese que la resolución exenta N° 1.024 (V. y U.), de fecha 12 de agosto de 2022, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución.
