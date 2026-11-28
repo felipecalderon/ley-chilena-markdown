@@ -1,0 +1,7 @@
+# Ley 1274
+## Artículo parte-10386855
+
+1. Publíquese por tres veces en el Diario Oficial el siguiente listado de vehículos que se encuentran ingresados en el aparcadero municipal, los días 1° o 15°, o al día siguiente si fuese inhábil, del mes de diciembre del año 2022, del mes de enero del año 2023 y el mes de febrero del año 2023, mediando 30 días entre un aviso a otro:
+![157595^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795828344/ley-1274/5717e762bb33a68c9ee2605737202b772771134119c72dfd888bd4c192f9cb24.jpg)
+![157596^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795828345/ley-1274/440cba2317dc32d5bc032db5e8d4bf255e3cacda34b21f3653b0442296bcf62b.jpg)
+2. Declárense como especies encontradas y en abandono los vehículos individualizados en el numeral que precede, que se encuentren en los corrales municipales, ubicados en la comuna de Peumo, si no fueren reclamados y retirados previo pago de los derechos municipales por sus respectivos dueños, hasta las 13:00 horas del día jueves 16 de febrero del año 2023, los que serán rematados en pública subasta. 3. Fíjese fecha para el remate de los vehículos ingresados en los corrales municipales y que no fueren reclamados y retirados previo pago de los derechos municipales por sus respectivos dueños en el mes de abril del año 2023.
