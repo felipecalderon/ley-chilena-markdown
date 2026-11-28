@@ -1,0 +1,4 @@
+# Ley 76 EXENTO
+## Artículo 2°
+
+Artículo 2°.- Que por razones impostergables de buen servicio, el presente decreto producirá sus efectos a contar de su dictación, sin esperar su total tramitación.
