@@ -1,0 +1,8 @@
+# Ley 277 EXENTO
+## Artículo parte-10372174
+
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, otorgadas a la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en calle General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar una (1) Estación Base, cuyas características técnicas se indican a continuación:
+![154779^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795869090/norma-1182831/02f8806435d03e72249bf7bbb8a8f6e09b5b887364c2378e28a727a99e11facf.jpg)
+La estación base se conectará a la red existente, a través de medios propios o de terceros debidamente autorizados. 2. Los plazos máximos se indican a continuación.
+![154780^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795869090/norma-1182831/5e6d00128e4ddfd07fed432a7220771361aeb68cd07d8cc2c8a435ed9861187d.jpg)
+3. Apruébase el proyecto técnico presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. La presente modificación debe entenderse sin perjuicio de la aplicación al caso de la normativa de Vivienda y Urbanismo correspondiente y vigente al momento del presente acto administrativo. 5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
