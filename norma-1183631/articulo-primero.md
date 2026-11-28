@@ -1,0 +1,26 @@
+# Ley 1229 EXENTA
+## Artículo primero
+
+Primero: Concédase el bono de incentivo al retiro y el bono de complemento, contenidos en los artículos 47 y 51 de la ley N° 21.196 a las siguientes personas:
+![155764^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858257/norma-1183631/d43d8f1d3a0c0534f1ab31377ee2452d6311ad2a770744b239f40a67d9d37bb9.jpg)
+![155765^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858257/norma-1183631/039c937dc0e705dfd281563fa23aaa57af9514cbf0d713866432f9783d2b83ff.jpg)
+![155766^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858258/norma-1183631/1e88346ed4f97305c62804e11130f24e25024c693c8a4831d2f9dd83a808331b.jpg)
+![155767^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858259/norma-1183631/dda70283d2d3e816fb338161bdaff8a20a979bba79c80de1c1b3d29a961ca276.jpg)
+![155768^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858260/norma-1183631/110fe86b46246bdac50d4b61c269a236535c6505e6ce8495d514d57c7e3aff16.jpg)
+![155769^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858260/norma-1183631/8ba8d5242a70d01cbf806263c30fc843fdfc1025c79b0b0cb500d081d5abb6c2.jpg)
+![155770^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858261/norma-1183631/84f2cec42050b45096af6485bbcad1007eee7b4de5e4fc99dafbfbd5a11e6f13.jpg)
+![155771^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858262/norma-1183631/527db3de5ba85e699911efe1f4ad90a4d3d8d7c96145d81c433ceb986a78f853.jpg)
+![155772^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858262/norma-1183631/b9ba469b041854b9801767942451c9a8d1a7c8225dad4487dbb31b145ed10b75.jpg)
+![155773^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858263/norma-1183631/d75eba0072633aee5925f3ce0742ee45cc93dcb1d2c6f88b927d16dc47b79fca.jpg)
+![155774^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858264/norma-1183631/f1437f24fc0a612afa47d71fd89453b89db7743b9e79611e401ce8bb2e84d9e2.jpg)
+![155775^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858264/norma-1183631/3e99603595c18a64764bb474bd144b306464f5d0c4c12719fa17fc96e1a95c5d.jpg)
+![155776^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858265/norma-1183631/8d8a7e2f970bebcd368f973bb55ceced9eecd34c95d47437af5aaed6269b7bbe.jpg)
+![155777^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858266/norma-1183631/b51b7c7e3d59f08ab7b1e096c4addd24d15acc9da8de24bfee4974a4e369b72b.jpg)
+![155778^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858266/norma-1183631/57af497db29246798bbee04534ccd16ad8b3c5b8de7637b572cc6c04de155ade.jpg)
+![155779^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858267/norma-1183631/c7ade17c10562eef9ff6afe4e3a3c701417814a63b220be42efda331a8667bba.jpg)
+![155780^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858268/norma-1183631/7736f456a8941197589396526cb0d6b16864ae1b0899388c0e10dad6323d90b9.jpg)
+![155781^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858268/norma-1183631/69a8201f6e0cdb0f77066e85991d697616de6d334cb3b64d4f58a2fa14b331d9.jpg)
+![155782^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858269/norma-1183631/bb62b7b4a6af868259a09df9dc430467fdb664208d436420f848a801f344384d.jpg)
+![155783^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858270/norma-1183631/4f6e9ba49e17b19460cc7ee74292c77ffa1856bb2a6bbcf7b72f50986395f43c.jpg)
+![155784^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858270/norma-1183631/82afc51120f8a0a3299616765626cd2a615e627479719aa396126da8e649c9ab.jpg)
+![155785^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795858271/norma-1183631/93beffbc3159398a25eb7a00df0e803ea322cdcfb581d887eca47ce4a0a640c0.jpg)
