@@ -1,0 +1,4 @@
+# Ley 1782
+## Artículo 4°
+
+Artículo 4° Cuando por cualquier causa corresponda devolver todo o parte de algún derecho municipal, ello deberá hacerse por decreto alcaldicio, previo informe del departamento respectivo, girador del derecho, para su anotación a los libros de registro correspondiente.
