@@ -1,0 +1,4 @@
+# Ley 75 EXENTO
+## Artículo 13°
+
+Artículo 13°: Las cuotas que el/la afiliado(a) adeude al Servicio, por préstamos o por concepto de crédito de casas comerciales, no podrán en ningún caso exceder lo que la ley autoriza como descuento de la remuneración imponible para pensiones del/la afiliado/a o de su pensión, de conformidad al artículo 96 de la ley N° 18.834.
