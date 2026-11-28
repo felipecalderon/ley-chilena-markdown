@@ -1,0 +1,19 @@
+# Ley 737 EXENTO
+## Artículo parte-10384284
+
+Modifícase la concesión de Servicio Público de Transmisión de Datos, señalada en la letra n) de los Vistos, otorgada a la empresa VTR Comunicaciones SpA, RUT Nº 76.114.143-0, con domicilio en Av. Apoquindo N° 4800, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Eliminar cuatro (4) Establecimientos Educacionales Subvencionados (EES), adjudicados en el marco del Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, autorizados por decreto supremo del literal n) de los Vistos, según se indica a continuación:
+![156963^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834395/norma-1185610/c09168f1d96bea6e68c038535a8ce3eecd80b98ed903f729edecc327049adca4.jpg)
+2. Modificar la tecnología de acceso de dos (2) EES (RBD) autorizados mediante decreto supremo N° 134, de 2021, según se indica a continuación:
+![156964^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834395/norma-1185610/7d7ef545958a535b6f79e2059ab9e6cc38313067840f6dd716fd141161c23d43.jpg)
+3. Eliminar los siguientes tramos de fibra óptica, autorizados mediante decreto supremo N° 134, de 2021, del Ministerio de Transportes y Telecomunicaciones:
+![156965^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834396/norma-1185610/6935e3f4321a51be9b2f4908ec96c8a5c63a97eca740819609be345438c9e201.jpg)
+![156966^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834397/norma-1185610/096bcb89b0a4d384a1236cca7df753018fc891cb4628b21853bc812011827ee6.jpg)
+4. Instalar, operar y explotar los siguientes tramos de fibra óptica, correspondientes a la red de transporte, según se indica a continuación:
+![156967^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834397/norma-1185610/8cb9e6da9d15aaeb6c8fe9cf2c1d4bf2dc3b9b2329bb458c73fb052dc4aa0218.jpg)
+5. Eliminar los siguientes Nodos de fibra óptica, autorizados mediante decreto supremo N° 134, de 2021, del Ministerio de Transportes y Telecomunicaciones:
+![156968^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834398/norma-1185610/bbb412e319e5b797d31b48452b142fa9e668338cfe47adbe17d2c1106737eb84.jpg)
+6. Instalar, operar y explotar los siguientes Nodos de fibra óptica, correspondientes a la red de acceso, según se indica a continuación:
+![156969^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834398/norma-1185610/52172822a41ab0f69a531a0d669accade61ef86f1e6e4e645dd40f00c6ad113d.jpg)
+Las demás características no contempladas en la presente modificación se mantendrán inalterables, de acuerdo al decreto supremo N° 134, de 2021, de Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión. 7. Modificar la ubicación del NOC según se indica a continuación:
+![156970^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834399/norma-1185610/23d28816f9f29d4be4e393b89c5a07dc4b50c3f84dde23054fe2eaa0900bc181.jpg)
+8. Las interconexiones a las redes públicas existentes serán a través de medios propios o de terceros debidamente autorizados. 9. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnicas y legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 10. La resolución exenta N° 1.068, de 2022, que autoriza provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones en virtud de lo expuesto por la interesada en su solicitud indicada en la letra b) de los considerandos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial. 11. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
