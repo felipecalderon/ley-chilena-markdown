@@ -1,0 +1,10 @@
+# Ley 685 EXENTO
+## Artículo parte-10374132
+
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, cuyo titular es la empresa SBA Torres Chile SpA, RUT Nº 76.497.518-9, con domicilio en Málaga Nº 50, oficina 52, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar la dirección, estructura y capacidad de una (1) torre de telecomunicaciones, denominada Niebla, autorizada por decreto exento Nº 139, de 2018, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![155313^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795863832/norma-1183250/2776b00e57b054609ec936d0945d3a88231fa11e7dc3d3ada088bada04285fd9.jpg)
+Para la Región de Los Lagos.
+![155314^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795863832/norma-1183250/a466fcfcc3338a63d3a9729341af2f8300d8546615141ae0630ef75026ac2efb.jpg)
+2. Los plazos máximos se indican a continuación:
+![155315^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795863833/norma-1183250/fb9fd9a726306953fa4205e78574ab0406247b3dc5d5d0794279d0e966d771fc.jpg)
+Las coordenadas geográficas (variación < ± 2 segundos) y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento Nº 139, de 2018, que modificó la concesión, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
