@@ -1,0 +1,4 @@
+# Ley 2640 EXENTO
+## Artículo 1°
+
+Artículo 1°. Apruébase como oficial el texto de la trigésima sexta edición del Código Tributario, actualizado a esta fecha por la Editorial Jurídica de Chile.
