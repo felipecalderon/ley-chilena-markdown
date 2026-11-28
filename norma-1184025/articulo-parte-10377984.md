@@ -1,0 +1,8 @@
+# Ley 342 EXENTO
+## Artículo parte-10377984
+
+1.- Determínanse los siguientes componentes variables de los impuestos específicos establecidos en la ley N° 18.502, que establece impuestos a los combustibles que señala, en virtud de lo señalado en el artículo 3 de la ley N° 20.765:
+![156003^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795852974/norma-1184025/0c2a2fdf546be946477c6a26b5462c2de2338e15168815a78d7603244348117e.jpg)
+2.- Aplícanse a contar del día 10 de noviembre de 2022, los componentes variables expuestos en la tabla precedente, del numeral anterior. 3.- Determínanse, como consecuencia de lo anterior, las tasas de los Impuestos Específicos de los Combustibles establecidos en la ley N° 18.502, los cuales serán iguales a su componente base, considerando además el componente variable, que puede ser sumado o restado según lo previsto en el artículo 3 de la ley N° 20.765 y lo dispuesto en el artículo 8 de su Reglamento. Que, para la semana que comienza el día jueves 10 de noviembre de 2022, determínanse las referidas tasas de conformidad a los siguientes valores:
+![156004^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795852975/norma-1184025/79ecf54059e374892403ec0a327f6b1da4387fd8ef8bdc191525e821bf03bff8.jpg)
+4.- Publíquese en la web institucional del Ministerio de Hacienda, a través de un informe técnico, lo decretado a través de este acto administrativo, de conformidad a lo dispuesto en el artículo 5 de la ley N° 20.765.
