@@ -1,0 +1,7 @@
+# Ley 141
+## Artículo parte-10385969
+
+1. Comisiónase al Sr. José Miguel Ahumada Franco, RUT N° 15.959.927-2, Subsecretario de Relaciones Económicas Internacionales, grado C, domiciliado en la ciudad de Santiago, Chile, para que se dirija a la dudad de Bangkok, Tailandia, con el objeto de participar en "Workshop on APEC Best Practices for Green and Innovate MSMEs by using BCG Model" y en "Reunión de Ministros Responsables de Comercio de APEC" (MRT), entre los días 17 y 24 de mayo de 2022, cuyo gasto en pasajes aéreos y viático ascenderá a la suma total de US$12.180,60.-, el que se aplicará de acuerdo con el siguiente detalle:
+![157463^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795830850/ley-141/b23a0375ee1138654f3ff4eb911fd5868101219afd3d8ab9297ebe4bc5ea6a5b.jpg)
+![157464^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795830851/ley-141/e1bea09fb5b7f2507118537e6446cc75aaadc380d08bc7f2880052ca9c9f7e51.jpg)
+2. La persona individualizada en el numeral 1, tiene derecho a reembolso de gastos de traslado, transporte y/u otros análogos si correspondieren, con cargo al subtítulo indicado en el ítem "Reembolso" de dicho numeral. 3. Durante esta comisión de servicio, la persona indicada en el numeral 1 continuará percibiendo el total de sus remuneraciones en moneda nacional. 4. Por razones impostergables de buen servicio, la persona antes individualizada dará cumplimiento a su comisión sin esperar la total tramitación del presente decreto.
