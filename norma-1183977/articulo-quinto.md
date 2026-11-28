@@ -1,0 +1,4 @@
+# Ley 2322 EXENTA
+## Artículo quinto
+
+Artículo quinto: Cúmplase por la persona individualizada en el artículo primero, con la obligación legal de realizar la respectiva declaración de intereses y de patrimonio conforme la normativa vigente. Asimismo, verifíquese por el Departamento de Gestión y Desarrollo de las Personas que las mismas hayan cumplido con la obligación legal de realizar la respectiva declaración de intereses y de patrimonio de conformidad a la normativa vigente.

@@ -1,0 +1,4 @@
+# Ley 2322 EXENTA
+## Artículo segundo
+
+Artículo segundo: Téngase presente que por razones impostergables de buen servicio, la persona individualizada en el artículo precedente deberá asumir sus funciones a partir de la fecha de dictación del presente acto administrativo, sin esperar su total tramitación.
