@@ -1,0 +1,11 @@
+# Ley 1003 EXENTA
+## Artículo parte-10384751
+
+1. Nómbrese al señor Mauricio Ismael Santana Contreras, al señor Jaime Ignacio Morales Canales, al señor Ítalo Francisco Javier Guerinoni Costa y al señor Pablo Ignacio Nilo Díaz, como Mediadores Financieros, de conformidad a las normas contenidas en la ley Nº 19.496, decreto supremo Nº 41/2012 del Ministerio de Economía Fomento y Turismo y la resolución exenta Nº 1.173/2012 de este Servicio. 2. Inscríbase su registro en la Nómina Regional que corresponda, con el siguiente rol:
+![157163^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833410/norma-1185708/3f0aa413fee0788e81cda685b6564f06ecebad8dd184a063917d72ae3a31ee0e.jpg)
+3. Actualícese el Registro de Mediadores Financieros, según la nómina que a continuación se señala, en atención a lo resuelto en los numerales precedentes:
+![157164^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833411/norma-1185708/9c230cb2e1268632128b5748b2068e0694d8e5e25f12900b054f35289d0b0c6f.jpg)
+![157165^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833412/norma-1185708/59bd0bf26ebde8b71f1524dec8561c64d5c6d25f1ee96b7979f2ab44ba3799a2.jpg)
+![157166^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833412/norma-1185708/6013f7ea1f04bec94af4e7750bbbaa979e2aa92acc4ddbad78335d036959e9dc.jpg)
+![157167^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833413/norma-1185708/5811ff666debe02e3337821a5427313a7d927fd31920584cdd56f29fe6077336.jpg)
+4. Publíquese el presente acto en el Diario Oficial de la República, en conformidad al artículo 48, letra b), de la ley Nº 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; y publíquese en el sitio electrónico de este Servicio, conforme a lo dispuesto en el inciso segundo del artículo 56A del decreto con fuerza de ley Nº 3, del año 2021, que fija texto refundido, coordinado y sistematizado de la ley Nº 19.496, que establece normas sobre protección de los derechos de los consumidores y el inciso segundo del artículo 49 del decreto supremo Nº 41 del Ministerio de Economía Fomento y Turismo, que aprueba Reglamento sobre "Sello Sernac".
