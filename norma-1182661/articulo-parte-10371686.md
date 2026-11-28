@@ -1,0 +1,7 @@
+# Ley 636 EXENTO
+## Artículo parte-10371686
+
+Modifícase la concesión de Servicio Público de Telecomunicaciones, a la empresa Entel Telefonía Local S.A., RUT Nº 96.697.410-9, con domicilio en Avda. Costanera Sur Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria a rectificar la dirección de las siguientes estaciones base, autorizadas mediante decreto supremo N° 76, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![154634^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870876/norma-1182661/4c0718c1f40f397b33530752eed04f7b12de4657e81fda592ce3c3fa6b17ee1f.jpg)
+![154635^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870876/norma-1182661/62230035efab3b0064c62e67f4e9d0d38c49a60ca47ff634faa0e55943bb0eb3.jpg)
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo N° 76, de 2021, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
