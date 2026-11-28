@@ -1,0 +1,6 @@
+# Ley 545 EXENTO
+## Artículo parte-10372421
+
+Modifícase las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, cuyo actual titular es la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna N° 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de inicio de servicio y término de obras de una (1) Estación Base, según se indica a continuación:
+![154812^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868724/norma-1182860/b1d4cc6570285453a3bf271be358b7c675ee2a62eb4f1a43bd107c162cc54770.jpg)
+Las ubicaciones y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento señalado precedente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
