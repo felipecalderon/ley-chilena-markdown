@@ -1,0 +1,9 @@
+# Ley 793 EXENTO
+## Artículo parte-10381942
+
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, cuyo titular es la empresa Inmobiliaria Antyl S.A., RUT Nº 76.079.998-K, con domicilio en Serrano Nº 14, oficina Nº 304, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar una (1) torre de telecomunicaciones, destinada a soportar sistemas radiantes, según se indica a continuación:
+![156641^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795843884/norma-1184821/659a78f532782b90ec5b73c62e435485a8bd013ac1b2e7309ec1390d26449e8d.jpg)
+![156642^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795843885/norma-1184821/4692ad50fe6629e1cc064bcfcb7e5d73fad9f2d2e03bfc2c5ef90393e8610461.jpg)
+2. Los plazos máximos se indican a continuación:
+![156643^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795843886/norma-1184821/df156d318db1f3aefbc4111955f55918e10bb44f1740e815e523bbd1f2453b72.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
