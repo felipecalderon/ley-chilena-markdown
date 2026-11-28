@@ -1,0 +1,4 @@
+# Ley 123
+## Artículo 1º
+
+Artículo 1º. Déjase sin efecto el alza de tarifas dispuesta para el Sistema de Transporte Público de la Provincia de Santiago y las comunas de San Bernardo y Puente Alto por la resolución Nº 4, de 2022, del Panel de Expertos de la ley Nº 20.378.
