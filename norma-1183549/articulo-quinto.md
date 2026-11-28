@@ -1,0 +1,4 @@
+# Ley 324 EXENTA
+## Artículo quinto
+
+Artículo quinto: Certifíquese, por parte de esta Secretaría Regional Ministerial, el domicilio de la persona individualizada en el artículo primero, para efectos de practicar la notificación ordenada en el artículo sexto de esta resolución.
