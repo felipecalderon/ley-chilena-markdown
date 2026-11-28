@@ -1,0 +1,4 @@
+# Ley 1
+## Artículo 10
+
+Artículo 10. Cambio de Director Técnico. Los establecimientos que otorgan prestaciones de hospitalización domiciliaria deben comunicar en forma inmediata a la Secretaría Regional Ministerial de Salud respectiva, los cambios de Director Técnico que realicen.

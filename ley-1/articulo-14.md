@@ -1,0 +1,4 @@
+# Ley 1
+## Artículo 14
+
+Artículo 14. Listado del personal. Los establecimientos que otorgan prestaciones de hospitalización domiciliaria deberán mantener actualizado, y a disposición de la Secretaría Regional Ministerial de Salud respectiva, un listado de todo el personal que preste funciones en el establecimiento y los antecedentes que acrediten su habilitación profesional o técnica.

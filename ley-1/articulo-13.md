@@ -1,0 +1,4 @@
+# Ley 1
+## Artículo 13
+
+Artículo 13. El personal administrativo y auxiliar. El personal administrativo y auxiliar deberá cumplir las actividades que establezca el Director Técnico. El establecimiento podrá contar con otros profesionales y técnicos de acuerdo a las prestaciones que brinde al paciente y a su familia.
