@@ -1,0 +1,8 @@
+# Ley 602 EXENTO
+## Artículo parte-10371645
+
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Digital 1900, cuya titular es la empresa Entel PCS Telecomunicaciones S.A., RUT Nº 96.806.980-2, con domicilio en Costanera Sur Nº 2760, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar una (1) estación base:
+![154622^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870961/norma-1182655/c2716cea35b8d1e1753a51ebbf1e087b1052a8c9a65bb34d543e694e4cd193eb.jpg)
+Las estaciones base se conectarán a la red, a través de medios propios o de terceros debidamente autorizados. 2. Los plazos máximos se indican a continuación:
+![154623^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870962/norma-1182655/4276f429023f22972520e50a39669348b6d36459ddd66d3e8f01402eda10537c.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
