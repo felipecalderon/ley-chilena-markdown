@@ -1,0 +1,4 @@
+# Ley 2355 EXENTO
+## Artículo 1°
+
+Artículo 1°. Apruébase como oficial el texto de la trigésima primera edición del Código del Trabajo, actualizado a esta fecha por la Editorial Jurídica de Chile.
