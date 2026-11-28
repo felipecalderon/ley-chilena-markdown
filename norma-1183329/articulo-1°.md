@@ -1,0 +1,4 @@
+# Ley 2356 EXENTO
+## Artículo 1°
+
+Artículo 1°. Apruébase como oficial el texto de la vigésima sexta edición de la Constitución Política de la República, actualizado a esta fecha por la Editorial Jurídica de Chile.
