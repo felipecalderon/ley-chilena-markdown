@@ -1,0 +1,18 @@
+# Ley 745 EXENTO
+## Artículo parte-10384417
+
+Modifícase la concesión de Servicio Público de Trasmisión de Datos, señalada en la letra n) de los vistos otorgada a la empresa VTR Comunicaciones SpA, RUT Nº 76.114.143-0, con domicilio en Av. Apoquindo N° 4800, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Modificar la Tecnología de acceso de cuatro (4) EES (RBD) autorizada mediante decreto supremo N° 149, según se indica a continuación:
+![157008^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834268/norma-1185618/38f1241acc885b44f0c817a38f4492bfedc05512738047a6fca4135b34938fa2.jpg)
+2. Eliminar diez (10) Establecimientos Educacionales Subvencionados (EES), adjudicados en el marco del Concurso Público "Conectividad para la Educación 2030", Código: FDT-2019-04, autorizados por decreto supremo del literal n) de los Vistos, según se indica a continuación:
+![157009^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834269/norma-1185618/1da425b7add76d16435d0f621bb34cb31b6c90edf0dd4020c68b32eac63068b0.jpg)
+3. Eliminar los siguientes tramos de fibra óptica, correspondiente a la red de transporte, autorizados mediante el decreto supremo N° 149, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![157010^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834270/norma-1185618/f1fa8bf3698a59a2fb4c3d307c2500acd76a2814ec26fe0db4df8c08a4c8aa16.jpg)
+4. Instalar, operar y explotar el siguiente tramo de fibra óptica, correspondientes a la red de transporte, según se indica a continuación:
+![157011^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834270/norma-1185618/6c2e9262197cce852403f372bcc91318261e25b9be5696494fa40220782440ac.jpg)
+5. Eliminar los siguientes Nodos de fibra óptica, correspondientes a las redes de acceso, autorizados mediante decreto supremo N° 149, de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![157012^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834271/norma-1185618/19fea13f687be52194f57ba1aca1e91387811363d835c3c12f8128317e758370.jpg)
+6. Instalar, operar y explotar el siguiente Nodo de fibra óptica, correspondiente a la red de acceso, según se indica a continuación:
+![157013^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834271/norma-1185618/33e5bbbe4cb8e78bfd0a2448436ccb1c9814cf5bff352677f4b7edf012c0fafa.jpg)
+7. Modificar la ubicación del NOC según se indica a continuación:
+![157014^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834272/norma-1185618/9019ed396ae78b43694814a37ee0ce254752f373945ba299360bb7352034672a.jpg)
+8. Las interconexiones a las redes públicas existentes serán a través de medios propios o de terceros debidamente autorizados. 9. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnicas y legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 10. Las resoluciones exentas N° 1.166 y N° 1.444 de 2022 que autorizaron provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones en virtud de lo expuesto por la interesada en su solicitud indicada en la letra b) de los considerandos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial. 11. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
