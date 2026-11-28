@@ -1,0 +1,4 @@
+# Ley 5278 EXENTA
+## Artículo tercero
+
+Artículo tercero: Resguárdese la información del archivo de formato portátil con firma electrónica avanzada, almacenada en el disco compacto, denominado "Nómina actualizada Rex 2880 Reconoc.2021 Carrera Docente", custodiado por el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas y con el objeto de dar cumplimiento a las obligaciones establecidas en la ley N° 19.628, sobre protección de la vida privada.
