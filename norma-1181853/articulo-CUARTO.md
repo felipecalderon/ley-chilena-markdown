@@ -1,0 +1,4 @@
+# Ley 358 EXENTA
+## Artículo CUARTO
+
+ARTÍCULO CUARTO: Notifíquese electrónicamente la presente resolución, mediante copia digital, a todos los delegados presidenciales provinciales del país y a los directores del Consejo para la Transparencia.".
