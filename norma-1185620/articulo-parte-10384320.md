@@ -1,0 +1,10 @@
+# Ley 800 EXENTO
+## Artículo parte-10384320
+
+Modifícase la concesión de Servicio Público Telefónico, señalada en la letra e) de los vistos, otorgada a la empresa VTR Comunicaciones SpA, RUT N° 76.114.143-0, con domicilio en Av. Apoquindo N° 4800, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria a modificar su concesión en el sentido de ampliar su zona de servicio a la comuna de Pitrufquén, con el objeto de incorporar los siguientes puntos geográficos, (Datum WGS84), conformado por la unión circundada de ellos, incluyendo las edificaciones de sus respectivos costados exteriores: Comuna de Pitrufquén
+![157019^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834239/norma-1185620/b26e533d19f7f3afd83f6ab4ae02454bd0832a4d106e52376b3b46fadf490027.jpg)
+![157020^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834240/norma-1185620/0378a976527040cc95f0daed752a9224aff2c5009a740e6bf57ad2a2e4bd7bee.jpg)
+![157021^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834241/norma-1185620/60f742f13360d6db3032d64bc74b72f8a141e6947ffe398fb621a646a3564f71.jpg)
+La conmutación de los abonados asociados a la zona de servicio antes señalada, dependerá del Centro de Conmutación Santiago 1, autorizado por decreto supremo N° 775 de 2005.
+![157022^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795834241/norma-1185620/4db56bfd2c885bef3daf7581250289bb1b12e64c28602e98ccf3e55f8d94c136.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables
