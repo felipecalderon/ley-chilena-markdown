@@ -1,0 +1,6 @@
+# Ley 673 EXENTO
+## Artículo parte-10381561
+
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, otorgadas a la empresa Wom S.A., RUT N° 78.921.690-8, con domicilio en General Mackenna N° 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicio de una (1) Estación Base, según se indica a continuación:
+![156563^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795844957/norma-1184759/62dcf2fcf467c62a4834f4c07ecebb6a054d0ab466652655deec4a7bac76375a.jpg)
+2. La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo N° 110 de 2020, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión. 3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones
