@@ -1,0 +1,4 @@
+# Ley 84
+## Artículo 9
+
+Artículo 9.- Resolución de conflictos. Los acuerdos a que arriben las partes o la decisión adoptada por el árbitro deberán estar razonablemente fundadas, en especial respecto de los alcances de la solución sobre la relación de consumo que dio origen a la queja, reclamo o controversia.
