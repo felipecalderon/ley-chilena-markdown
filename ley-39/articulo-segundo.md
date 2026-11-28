@@ -1,4 +1,4 @@
 # Ley 39
 ## Artículo segundo
 
-Artículo segundo: El texto de la Ordenanza del "Plan Seccional Zona de Remodelación Sector Maestranza San Eugenio 2, comuna Estación Central" es el siguiente:
+Artículo segundo: Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01, Asignación 001 (Personal de Planta), del Presupuesto para el año 2022, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
