@@ -1,0 +1,4 @@
+# Ley 21499
+## Artículo 19
+
+Artículo 19.- Respecto de la producción de leña a cargo de personas pertenecientes a pueblos originarios reconocidos por el Estado de Chile, se fomentarán sus técnicas y prácticas tradicionales y culturales en el uso de ella y se prestará apoyo técnico institucional con respeto a sus prácticas culturales.

@@ -1,0 +1,4 @@
+# Ley 21499
+## Artículo primero
+
+Artículo primero.- Dentro del plazo de diez meses, contado desde la publicación de la presente ley en el Diario Oficial, se deberá dictar el reglamento que establezca las disposiciones necesarias para su ejecución.

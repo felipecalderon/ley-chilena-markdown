@@ -1,0 +1,4 @@
+# Ley 21499
+## Artículo 13
+
+Artículo 13.- La Superintendencia coordinará las acciones de fiscalización que desarrolle en materia de biocombustibles sólidos, y dentro del ámbito de sus competencias, con las municipalidades y la Corporación Nacional Forestal, entre otros organismos.
