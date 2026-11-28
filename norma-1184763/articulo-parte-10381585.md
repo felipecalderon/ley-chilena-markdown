@@ -1,0 +1,6 @@
+# Ley 677 EXENTO
+## Artículo parte-10381585
+
+Modifícase las concesiones de Servicio Público de Telefonía Móvil Avanzado, otorgadas a la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicios de una (1) estación base, autorizado por decreto exento Nº 455, de 2019, cuyas características técnicas se indican a continuación:
+![156567^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795844915/norma-1184763/17680da556a8ff6e69153a11ace1427a2dd6295ce8f3cd2df274241d33746a32.jpg)
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables respecto al documento autorizatorio. 2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
