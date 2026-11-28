@@ -1,0 +1,4 @@
+# Ley 71
+## Artículo 3º
+
+Artículo 3º.- El presupuesto del costo de las obras asciende a la suma de $9.196.935.021.- (nueve mil ciento noventa y seis millones novecientos treinta y cinco mil veintiún pesos).

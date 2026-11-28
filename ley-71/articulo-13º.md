@@ -1,0 +1,4 @@
+# Ley 71
+## Artículo 13º
+
+Artículo 13º.- El concesionario estará obligado a prestar el servicio de transporte de energía eléctrica, en las condiciones de calidad y continuidad que establezca la ley y los reglamentos.

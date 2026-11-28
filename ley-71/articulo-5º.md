@@ -1,0 +1,4 @@
+# Ley 71
+## Artículo 5º
+
+Artículo 5º.- Las instalaciones eléctricas del proyecto "Sistema de Transmisión Proyecto Parque Solar Fotovoltaico Tamarico" ocuparán bienes nacionales de uso público y afectará a predios particulares, respecto de estos últimos será necesario constituir servidumbre eléctrica en los términos que señala el artículo 7º de este decreto, además de lo dispuesto en la Ley General de Servicios Eléctricos.
