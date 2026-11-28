@@ -1,0 +1,4 @@
+# Ley 1690 EXENTA
+## Artículo primero
+
+Primero: Declarar que las estaciones indicadas en la Tabla 1 del Anexo de la presente resolución, cuentan con la respectiva representatividad poblacional y/o representatividad de recursos naturales, según corresponda, para fines de política pública.
