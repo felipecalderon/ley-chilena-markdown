@@ -1,0 +1,4 @@
+# Ley 21490
+## Artículo transitorio
+
+Artículo transitorio.- El Ministerio de Educación, a través de la Subsecretaría de Educación Superior, de acuerdo con la disponibilidad presupuestaria existente, implementará programas que propendan a mejorar las condiciones de atracción y retención de las y los estudiantes de pedagogía.".
