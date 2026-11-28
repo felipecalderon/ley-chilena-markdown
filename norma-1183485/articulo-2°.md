@@ -1,0 +1,5 @@
+# Ley 9902 EXENTA
+## Artículo 2°
+
+Artículo 2°.- De acuerdo a lo dispuesto en los artículos 5°, inciso cuarto, de la ley N°21.135, y 22, inciso final, del decreto N°193, de 2019, el presente acto da cuenta del extracto de la resolución exenta N°9.140 de 2022, de esta Subsecretaría, que determinó la nómina de los nuevos 3 beneficiarios de los cupos previstos para el año 2019, derivados del desistimiento presentado por el mismo número de beneficiarios que se individualizan en las resoluciones exentas N°6.611, de 2020 y N°2.444, de 2022, señalando al efecto, el número de cupos que corresponden a cada municipalidad en la forma que se indica:
+![155615^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795859646/norma-1183485/6ffe43ad96817c92dbd7e803afae2f398069dd426c31c6a8d2ea4a536147612c.jpg)
