@@ -1,0 +1,8 @@
+# Ley 1766 EXENTA
+## Artículo parte-10382889
+
+De acuerdo con el formato y lo instruido por el Ministerio de Transportes y Telecomunicaciones, el Gobierno Regional de Los Ríos publica las resoluciones exentas mes de octubre N°s. 4987, 4993, 4999, 5005, 5006, 5018, 5020, 5021, 5028, 5032, 5033, 5038, 5050, 5051, 5056, 5062, 5065, 5066, 5067, 5075, 5093, 5094, 5095, 5096, 5098, 5104, 5112, 5115, 5116, 5117, 5118, 5119, 5122, 5127, 5128, 5129, 5130, 5131, 5134, 5137, 5138, 5143, 5144, 5145, 5147, 5158, 5164, 5165, 5171, 5173, 5178, 5179, 5180, 5181, 5182, 5184, 5198, 5201, 5210, 5212, 5218, 5219, 5240, 5261, 5280, 5283, 5288, 5289, 5290, 5291, 5292, 5293, 5307, 5312, 5315, 5319, 5322, 5324, 5336, 5339, 5354, 5364, 5374, 5375, 5377, 5378, 5380, 5391, 5393, 5396, 5403, 5404, 5405, 5410, 5417, 5439, 5440, 5441, 5450, 5459, 5465, 5471, 5478, 5480, 5486, 5489, 5512, 5515, 5516, 5517, 5526, 5553 y 5554; en las fechas descritas, prohibió la circulación de vehículos por las vías que se indican y por los motivos que se señalan en el siguiente cuadro:
+![156778^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795839444/norma-1185186/8bb31fd64d3888b986806a73e30feb4993cf473ccdfb37a82bb256b7ca4687a0.jpg)
+![156779^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795839445/norma-1185186/a381c5760bbc8b634bcfca410352dd3900d5766928ea13874017cdd6de937f58.jpg)
+![156780^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795839446/norma-1185186/a6455a9de40314b27d3fdb42ed789b00a35ef52cc430df7da2d9ff6e48c62e7e.jpg)
+![156781^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795839446/norma-1185186/37780cd2de048049527c8e501eeead8958d327da4c876dd3d50de85e307f1ed5.jpg)
