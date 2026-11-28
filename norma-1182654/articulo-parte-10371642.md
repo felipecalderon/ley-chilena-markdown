@@ -1,0 +1,8 @@
+# Ley 601 EXENTO
+## Artículo parte-10371642
+
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, a la Empresa Nacional de Telecomunicaciones S.A., RUT Nº 92.580.000-7, con domicilio en Avda. Costanera Sur Río Mapocho Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar un (1) radioenlace punto a punto, para la Región Metropolitana de Santiago, según se indica a continuación:
+![154620^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870969/norma-1182654/86915ee426b777a5993920ecb569c555251d17b3a5667cf38362c60845810218.jpg)
+Las frecuencias 73.500 y 83.500 MHz, corresponden a las frecuencias centrales de la banda 71-76 y 81-86 GHz, respectivamente. Resolución exenta Nº 3 de 2010, que fija norma técnica para el uso de dichas bandas. 2. Los plazos son los que se indican a continuación:
+![154621^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870969/norma-1182654/7908cae55564aa1241febfd63bef7332facfeacf6b4b6e1de40139d6effb9daa.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
