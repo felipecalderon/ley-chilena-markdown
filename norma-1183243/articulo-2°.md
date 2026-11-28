@@ -1,0 +1,4 @@
+# Ley 4943 EXENTA
+## Artículo 2°
+
+Artículo 2°: Ejecútese el Plan de Cierre aprobado mediante el presente acto administrativo, de la carrera de Pedagogía en Inglés, de la Universidad de las Américas.

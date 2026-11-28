@@ -1,0 +1,4 @@
+# Ley 4943 EXENTA
+## Artículo 4°
+
+Artículo 4°: Notifíquese por carta certificada el presente acto administrativo a la Universidad de las Américas.
