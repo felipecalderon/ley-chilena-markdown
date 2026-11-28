@@ -1,0 +1,4 @@
+# Ley 70
+## Artículo 3º
+
+Artículo 3º.- El presupuesto del costo de las obras asciende a la suma de $497.597.739.- (cuatrocientos noventa y siete millones quinientos noventa y siete mil setecientos treinta y nueve pesos).

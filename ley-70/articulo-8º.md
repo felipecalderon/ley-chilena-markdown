@@ -1,0 +1,4 @@
+# Ley 70
+## Artículo 8º
+
+Artículo 8º.- Las instalaciones podrán atravesar los ríos, canales, las líneas férreas, puentes, acueductos, cruzar calles, caminos y otras líneas eléctricas. Estos cruzamientos se ejecutarán en conformidad con las prescripciones que establecen los reglamentos, de manera que garanticen la seguridad de las personas y propiedades.
