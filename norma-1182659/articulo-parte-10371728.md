@@ -1,0 +1,8 @@
+# Ley 621 EXENTO
+## Artículo parte-10371728
+
+Modifícase la concesión de Servicio Público de Transmisión de Datos, cuyo titular es la empresa Will S.A., RUT Nº 96.833.480-8, con domicilio en Av. Costanera Sur Río Mapocho Nº 2760, Torre C, Parque Titanium, piso 2, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar tres (3) estaciones base:
+![154629^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870910/norma-1182659/5770431299ac63a3893780bddc9c6bf07b4495d6a8741052a45289e52f4ab387.jpg)
+Las estaciones base se conectarán a la red existente, a través de medios propios o de terceros debidamente autorizados. 2. Los plazos máximos se indican a continuación:
+![154630^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870911/norma-1182659/02ceddc5f45fd3109ab78c53cda052ef42b096d04b76d1bb047aacd55113a808.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
