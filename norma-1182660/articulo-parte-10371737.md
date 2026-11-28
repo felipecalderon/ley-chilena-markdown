@@ -1,0 +1,9 @@
+# Ley 622 EXENTO
+## Artículo parte-10371737
+
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones a la Empresa Nacional de Telecomunicaciones S.A., RUT Nº 92.580.000-7, con domicilio en Avda. Costanera Sur Río Mapocho Nº 2760, piso 23, comuna de Las Condes, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar diez (10) radioenlaces punto a punto, a lo largo del territorio nacional, según se indica a continuación:
+![154631^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870889/norma-1182660/90a5ccf9f5583e8a73ec4121135a98148786cd07c3533ec2a006c8e08bc98d8d.jpg)
+![154632^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870890/norma-1182660/37c421df7c17795aee434ed98f472c2aa9bcacf74781e35770d8f2c864f4f26a.jpg)
+2. Los plazos son los que se indican a continuación:
+![154633^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870891/norma-1182660/83bb5f4cf1350c4c92d3562a237a85c686a1dbc7e9aa86549b7be9b4ace8222c.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. La resolución exenta Nº 1.585, de 20.05.2022, que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones en virtud de lo expuesto por la interesada en su solicitud indicada en la letra b) de los Considerandos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial. 5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
