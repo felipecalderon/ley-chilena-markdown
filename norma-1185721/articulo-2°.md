@@ -1,0 +1,4 @@
+# Ley 40 EXENTO
+## Artículo 2°
+
+Artículo 2°: Por razones de buen servicio, el consejero cuyo nombramiento se formaliza, asumirá sus funciones en la fecha indicada en el presente decreto, sin esperar su total tramitación.
