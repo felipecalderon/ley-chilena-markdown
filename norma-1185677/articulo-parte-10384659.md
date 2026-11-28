@@ -1,0 +1,7 @@
+# Ley 567 EXENTA
+## Artículo parte-10384659
+
+1. Apruébase la nómina de personas postulantes individuales seleccionadas para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda en la alternativa postulación Individual para operaciones de Adquisición de Vivienda Construida o Adscripción a Nómina de Oferta, y los recursos respectivos, para la Región de Atacama, correspondiente al concurso cuyo proceso de postulación se llevó a cabo entre los días 4 y 11 de agosto, en el llamado a Postulación efectuado por resolución exenta N° 862 (V. y U.), de 2022:
+![157125^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833676/norma-1185677/4af688b92af50e8146ad1fed4d2a552f45536e505562302486bc5f2adfc7cacc.jpg)
+![157126^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795833676/norma-1185677/d69b1d4bc82c4512911efef03b9f700196f07bdffa4391c7ae9e4b37435d3d33.jpg)
+2. Impútese un total de 26.680 UF, del Programa Habitacional Fondo Solidario de Elección de Vivienda, regulado por el DS N° 49 (V. y U.), de 2011, para la atención de 29 beneficiarios, al Programa Habitacional del año 2022, para la Región de Atacama. 3. Publíquese un extracto de la presente resolución en el Diario Oficial, en cumplimiento de lo establecido en el resuelvo N° 9.1 de la resolución exenta N° 862 (V. y U.), de 13 de julio de 2022.
