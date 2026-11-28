@@ -1,0 +1,6 @@
+# Ley 589 EXENTO
+## Artículo parte-10375528
+
+Modifícase las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, cuyo actual titular es la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicio de una (1) Estación Base, según se indica a continuación:
+![155691^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795859170/norma-1183564/d96e7a926282340b5f06fea71d8dbfd81184eb6c773074615933e8700991a6e3.jpg)
+La ubicación y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto exento señalado precedente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
