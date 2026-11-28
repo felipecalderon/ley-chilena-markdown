@@ -1,0 +1,4 @@
+# Ley 4529 EXENTA
+## Artículo primero
+
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de la total tramitación de la presente resolución, la consejera doña Valentina Paz Henríquez Ortiz, en representación del Ministerio de las Culturas, las Artes y el Patrimonio, por un período de cuatro años.
