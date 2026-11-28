@@ -1,0 +1,4 @@
+# Ley 145
+## Artículo segundo
+
+Artículo segundo: Modifícase el decreto Nº 827, de 1996, del Ministerio de Educación, incorporando un artículo 3º transitorio nuevo: "Artículo 3º Para la selección de establecimientos correspondientes al año 2024, no se considerará el resultado Simce del año 2022.".
