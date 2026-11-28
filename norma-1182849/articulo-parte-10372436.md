@@ -1,0 +1,8 @@
+# Ley 518 EXENTO
+## Artículo parte-10372436
+
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, cuya actual titular es Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar una (1) estación bas e.
+![154800^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868853/norma-1182849/5f102045e63f4e08c60c115cfd2188ee78ca1567f7b7e68487b456557cd48532.jpg)
+La estación base se conectará a la red existente a través de medios propios o de terceros debidamente autorizados. 2. Los plazos máximos se indican a continuación:
+![154801^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795868854/norma-1182849/aa076112df1bd1123b8b10ebbfb045f6d054e027e2dd67d8a7c5dfae83d23483.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
