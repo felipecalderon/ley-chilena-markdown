@@ -1,0 +1,4 @@
+# Ley 23832
+## Artículo segundo
+
+Segundo: Déjese establecido que la Municipalidad de Toltén deberá implementar todas las medidas sanitarias de mitigación conducentes a asegurar que la salud de las personas del referido sector no se vea afectada producto de lo descrito en el resuelvo precedente.
