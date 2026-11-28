@@ -1,0 +1,8 @@
+# Ley 436 EXENTO
+## Artículo parte-10368027
+
+Modifícanse las concesiones de Servicio Público de Telecomunicaciones, cuya actual titular es Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna N° 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes. 1. Autorízase a la concesionaria a rectificar la dirección de las siguientes estaciones base, autorizadas mediante decreto supremo N° 78 de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![153803^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795880389/norma-1181898/e197b36395fcf52eb8c95077668afd05a489438a836034bd9f0d6a506f13dc94.jpg)
+![153804^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795880390/norma-1181898/1b1b38166b6bb9b1720e377cf93207b06aa376ba342a87a63b4616a5442631f4.jpg)
+![153805^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795880391/norma-1181898/a5712c11e047a5e0d2ce932728fdc496684e97e4897188d62ecc889d31426788.jpg)
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo N° 78 de 2021, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
