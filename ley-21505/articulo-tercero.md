@@ -1,0 +1,4 @@
+# Ley 21505
+## Artículo tercero
+
+Artículo tercero transitorio.- El mayor gasto fiscal que represente la aplicación de esta ley se financiará con los recursos que se establezcan en las respectivas leyes de presupuestos del sector público.".
