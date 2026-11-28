@@ -1,0 +1,8 @@
+# Ley 599 EXENTO
+## Artículo parte-10371624
+
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Digital 1900, cuya titular es la empresa Entel PCS Telecomunicaciones S.A., RUT Nº 96.806.980-2, con domicilio en Costanera Sur Nº 2760, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para instalar, operar y explotar dos (2) estaciones base:
+![154615^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870997/norma-1182652/87ef4994d9efb46bfe282acc55622cf856c569ba218e438987dc07dc11a76bda.jpg)
+Las estaciones base se conectarán a la red, a través de medios propios o de terceros debidamente autorizados. 2. Los plazos máximos se indican a continuación:
+![154616^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795870997/norma-1182652/b25be5070d63204555e09f59606d545a5f01bc5abd9b54289b205781ddbf85b6.jpg)
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
