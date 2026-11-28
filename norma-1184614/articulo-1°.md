@@ -1,0 +1,4 @@
+# Ley 2604 EXENTO
+## Artículo 1°
+
+Artículo 1°. Apruébase como oficial el texto de la vigésima séptima edición del Código de Procedimiento Civil, actualizado a esta fecha por la Editorial Jurídica de Chile.
