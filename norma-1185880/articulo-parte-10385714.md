@@ -1,0 +1,10 @@
+# Ley 5203 EXENTA
+## Artículo parte-10385714
+
+1º Determínase que el período de postulación para el otorgamiento del subsidio a que se refiere el artículo primero transitorio de la ley Nº 20.696 para el proceso 2022-2023, será entre el 12 de diciembre del año 2022 y el 28 de febrero del año 2023. 2º Determínase que las postulaciones serán de manera digital en el sitio web de la Tesorería General de la República, mediante el uso de la Ventanilla Virtual de Trámites desplegada en www.tgr.cl. 3º Determínase, para los efectos previstos en el Nº 1, del artículo 3º del decreto supremo Nº 1 de 2010, del Ministerio de Transportes y Telecomunicaciones, suscrito en conjunto con el Ministerio de Hacienda, que el conjunto de zonas o ciudades que cuentan con información disponible sobre tarifas y viajes, son los que constan en el cuadro siguiente:
+![157424^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795830997/norma-1185880/9959979ac27ef48b0c7edce4a05ac80728b00885b80ad970e820e86ba1d2c6c4.jpg)
+![157425^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795830998/norma-1185880/09abf0ce02ff9a1cfab3d8e23327f5cea62b4b9b85aaf2f33b7fd2594ce631b5.jpg)
+4º Determínase, para los efectos previstos en el artículo primero transitorio de la ley Nº 20.696, que los montos diferenciados de subsidio a entregar por vehículo para el proceso de entrega 2022-2023, según zona de prestación de servicios e información disponible sobre tarifas y viajes, son los que constan en el cuadro siguiente:
+![157426^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795830998/norma-1185880/5cf8ea2a136404faadd0968bd85a02c0de8943ea7611d39a6a2b78385183857f.jpg)
+![157427^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795830999/norma-1185880/2ec7fa70609e602013883f654e1084a31afc15f30874dea1afb33d066580560b.jpg)
+5º Publíquese la presente resolución en el Diario Oficial. 6º Infórmese la presente resolución, mediante publicación en el sitio electrónico del Ministerio de Transportes y Telecomunicaciones www.mtt.gob.cl y sitios electrónicos relacionados.
