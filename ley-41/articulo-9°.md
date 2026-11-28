@@ -1,0 +1,4 @@
+# Ley 41
+## Artículo 9°
+
+Artículo 9°.- La presente concesión se otorga en conformidad a lo dispuesto en la Ley General de Servicios Eléctricos y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
