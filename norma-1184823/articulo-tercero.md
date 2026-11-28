@@ -1,0 +1,4 @@
+# Ley 83 EXENTO
+## Artículo tercero
+
+Artículo tercero: La autoridad señalada en el artículo 1º del presente decreto, deberá rendir caución, en la forma señalada en la ley, en el caso que conduzca habitualmente el vehículo que le ha sido asignado.
