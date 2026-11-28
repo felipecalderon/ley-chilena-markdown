@@ -1,0 +1,4 @@
+# Ley 995 EXENTA
+## Artículo parte-10372517
+
+Apruébese la incorporación al Registro de Árbitros Laborales del Sr. Luis Miguel Ojeda Agüero, cédula de identidad N° 16.066.261-1, a contar de la fecha de emisión de la presente resolución, por cuanto cumple con los requisitos exigidos por la normativa vigente, conforme se indica en el cuerpo del presente documento.
