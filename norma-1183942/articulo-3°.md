@@ -1,0 +1,4 @@
+# Ley 3488 EXENTA
+## Artículo 3°
+
+Artículo 3°: La concesionaria deberá cumplir los plazos máximos estipulados en su correspondiente decreto de concesión. Además, no podrá operar la concesión mientras no se realice la respectiva recepción de obras.
