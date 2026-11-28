@@ -1,0 +1,8 @@
+# Ley 286 EXENTO
+## Artículo parte-10368967
+
+1.- Determínanse los siguientes componentes variables de los impuestos específicos establecidos en la ley N° 18.502, que establece impuestos a los combustibles que señala, en virtud de lo señalado en el artículo 3 de la ley N° 20.765:
+![153983^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795879450/norma-1181990/833325dd065eb62803c4ba2f8cb943e621adc33234903fe3c3ed79ec66b3ee3c.jpg)
+2.- Aplícanse a contar del día 29 de septiembre de 2022, los componentes variables expuestos en la tabla precedente, del numeral anterior. 3.- Determínanse, como consecuencia de lo anterior, las tasas de los Impuestos Específicos de los Combustibles establecidos en la ley N° 18.502, los cuales serán iguales a su componente base, considerando además el componente variable, que puede ser sumado o restado según lo previsto en el artículo 3 de la ley N° 20.765 y lo dispuesto en el artículo 8 de su Reglamento. Que, para la semana que comienza el día jueves 29 de septiembre de 2022, determínanse las referidas tasas de conformidad a los siguientes valores:
+![153984^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795879451/norma-1181990/6bb3bc456a4a3605a822403133a92bc7f8a83d4258e9dffcbf6bf36541a397f2.jpg)
+4.- Publíquese en la web institucional del Ministerio de Hacienda, a través de un informe técnico, lo decretado a través de este acto administrativo, de conformidad a lo dispuesto en el artículo 5 de la ley N° 20.765.
