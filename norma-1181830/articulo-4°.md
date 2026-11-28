@@ -1,0 +1,4 @@
+# Ley 4656 EXENTA
+## Artículo 4°
+
+Artículo 4°: Contra la presente resolución exenta procede la interposición de un recurso de reposición ante la Subsecretaria de Educación Superior, dentro del plazo de cinco días contados desde la notificación de este acto, en los términos dispuestos en la ley N° 19.880, sin perjuicio de cualquier otro recurso que estime pertinente.
