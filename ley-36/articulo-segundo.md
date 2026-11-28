@@ -1,4 +1,4 @@
 # Ley 36
 ## Artículo segundo
 
-Artículo segundo: Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01, Asignación 001 (Personal de Planta), del Presupuesto para el año 2022, de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Artículo segundo: En todo lo no modificado, continúa vigente el decreto exento N° 27, de 2022, del Ministerio de las Culturas, las Artes y el Patrimonio.
