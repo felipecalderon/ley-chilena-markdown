@@ -1,0 +1,4 @@
+# Ley 219
+## Artículo 5°
+
+Artículo 5°.- Fíjase en 67 cupos la dotación máxima del Estado Mayar Conjunto, para el año 2022.
