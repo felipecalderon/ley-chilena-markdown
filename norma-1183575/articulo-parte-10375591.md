@@ -1,0 +1,6 @@
+# Ley 607 EXENTO
+## Artículo parte-10375591
+
+Modifícase la concesión de Servicio Público de Telecomunicaciones, cuya actual titular es Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria a rectificar la dirección de las siguientes estaciones base, autorizadas mediante decreto supremo Nº 32 de 2021, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+![155704^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795859012/norma-1183575/40881688816e7d50015d67135d10bc33fb9e0eb78435ce6b428e5f990f7bb048.jpg)
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto supremo Nº 32, de 2021, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
