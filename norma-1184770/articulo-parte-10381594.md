@@ -1,0 +1,6 @@
+# Ley 693 EXENTO
+## Artículo parte-10381594
+
+Modifíquese las concesiones de Servicio Público de Telefonía Móvil Avanzado, otorgadas a la empresa Wom S.A., RUT N°78.921.690-8, con domicilio en General Mackenna N°1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para rectificar la dirección de una (1) estación base, autorizada por decreto exento N°568 de 2019, según se indica a continuación:
+![156576^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795844819/norma-1184770/bb7cf4fe2e2b93194948fe8bfb642cbb63f2507cad105c48f3924b0d4ab96d1f.jpg)
+Las demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables conforme al decreto exento N°568 de 2019, del Ministerio de Transportes y Telecomunicaciones, que autorizó la modificación de la concesión. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
