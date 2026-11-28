@@ -1,0 +1,4 @@
+# Ley 24
+## Artículo cuarto
+
+Artículo cuarto: Impútese el gasto que demande el presente decreto al Subtítulo 21, Asignación 001 (Personal de Planta), del Presupuesto para el año 2022 de la Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación.
