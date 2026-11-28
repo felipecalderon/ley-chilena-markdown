@@ -1,0 +1,6 @@
+# Ley 289 EXENTO
+## Artículo parte-10372181
+
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, cuyo titular es la empresa Conect S.A., RUT Nº96.965.220-K, con domicilio en General Mackenna Nº1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar plazos de término de obras e inicio de servicios de cuatro (4) radioenlaces, autorizados por decreto exento Nº762, de 2019, cuyas características técnicas se indican a continuación:
+![154781^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795869078/norma-1182832/82d6ae54509986806f074de312d64f6e6b4d8bc8608e70d31f3517fd7b9f7eda.jpg)
+La ubicación y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables respecto al decreto exento Nº762, de 2019, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
