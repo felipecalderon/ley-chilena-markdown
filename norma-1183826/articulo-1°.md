@@ -1,0 +1,4 @@
+# Ley 37 EXENTO
+## Artículo 1°
+
+Artículo 1°.- Créanse dieciséis Mesas Regionales Interministeriales, una por cada región, para la Coordinación de la Conmemoración de los Cincuenta Años del Golpe de Estado en Chile a nivel regional.
