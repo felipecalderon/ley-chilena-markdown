@@ -1,0 +1,4 @@
+# Ley 72
+## Artículo 3º
+
+Artículo 3º.- El presupuesto del costo de las obras asciende a $6.174.000.000 (seis mil ciento setenta y cuatro millones de pesos).
