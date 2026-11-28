@@ -1,0 +1,38 @@
+# Ley 725 EXENTO
+## Artículo parte-10374296
+
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones que únicamente provea infraestructura física para telecomunicaciones, otorgada a la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en Avenida General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para modificar la ubicación de los PIX de la Macrozona Centro Sur, según se indica a continuación: 1.1 Ubicación del PIX Biobío:
+![155414^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861941/norma-1183289/721b1834e78c0d7b6475535f90898ad4380dd82b84a210051a5f790288aaee73.jpg)
+1.2 Ubicación del PIX Ñuble:
+![155415^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861942/norma-1183289/59686766902a15b36d0159da401aad5f772de1b15336f73977436f83f7b53e01.jpg)
+2. Autorízase a la concesionaria para modificar la ubicación de los POIIT Terrestres de la Macrozona Centro Sur, según se indica a continuación: 2.1 Ubicación de los POIIT Terrestres del Trazado Regional de Infraestructura Óptica Biobío.
+![155416^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861942/norma-1183289/c8afe85b718c9c81115c0b0e51159a52425e3a416bf5f7a81ac273f82727ffd2.jpg)
+![155417^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861943/norma-1183289/df3bf0ac665e3fd634eb2fa8e5c384d383404a95fd6769fc430821c77895d276.jpg)
+2.2 Ubicación de los POIIT Terrestres del Trazado Regional de Infraestructura Óptica Ñuble.
+![155418^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861943/norma-1183289/96990410deb8b96e71f4314c6122bc79e6ce3c8e55141e5f6ed645635acf623d.jpg)
+![155419^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861944/norma-1183289/546a2c6ff3ac0567eb502eb53fee0f0e0012045f99d5345c5c4343883d9837a1.jpg)
+3. Autorízase a la concesionaria para modificar la ubicación de los TRIOT Terrestres, según origen-destino de los respectivos Trazados Regionales de Infraestructura Óptica de la Macrozona Centro Sur: 3.1 Ubicación de los TRIOT Terrestres, según origen y destino del Trazado Regional de Infraestructura Óptica Biobío:
+![155420^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861945/norma-1183289/0b5361ce0bb3c329d53cb54acdc8213e64f7c3ba2c1760392db7dc4447b7f7ff.jpg)
+3.2 Ubicación de los TRIOT Terrestres, según origen y destino del Trazado Regional de Infraestructura Óptica Ñuble:
+![155421^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861945/norma-1183289/606cf372e3ec91085adc6f10e67a4cc9ff9c5bc782b65efe18de409899e6115b.jpg)
+4. Autorízase a la concesionaria para modificar las características de los TRIOT Terrestres, de los respectivos Trazados Regionales de Infraestructura Óptica de la Macrozona Centro Sur, según se indica a continuación: 4.1 Características de los TRIOT Terrestres del Trazado Regional de Infraestructura Óptica Biobío.
+![155422^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861946/norma-1183289/ea0a7129108f53c104a37d4bb7524c12cfb122fd3b040f5833d365caf60d1e67.jpg)
+![155441^falta.jpg](https://res.cloudinary.com/dlxlac365/image/upload/v1795861946/norma-1183289/3a7e046033f4ae727740136dbd5558658245b77b80b53fb18dbd184ada0d3104.jpg)
+![155424^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861947/norma-1183289/4bd976cc342b0810a381352a474447a1f01e5dbff64525dd3ffc717203093dbc.jpg)
+![155425^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861948/norma-1183289/360d3285385bdcbcc008b2e51945367bc4dc903927e93bb563871d9489527105.jpg)
+![155426^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861948/norma-1183289/cee6f3652a43022db4f05c30fc4adaf70124e8e3aa519a6be2a168ac8a409c5e.jpg)
+4.2 Características de los TRIOT Terrestres del Trazado Regional de Infraestructura Óptica Ñuble.
+![155427^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861949/norma-1183289/74b303be98b5b4ef0086eab5d97a056c651b23bca1912e9aaaf5ba33a1c2c738.jpg)
+![155428^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861950/norma-1183289/3790f77f83056d90d67bbb9dd62f59936842599022ce4a52a27fb11e67d7fba7.jpg)
+![155429^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861951/norma-1183289/9a0fcdc4a7f4759e11a6fe525c396ff7776e72409352efa1191c36b920c58913.jpg)
+5. Autorízase a la concesionaria para modificar la ubicación de los Puntos de Derivación de los respectivos Trazados Regionales de Infraestructura Óptica de la Macrozona Centro Sur, según se indica a continuación: 5.1 Ubicación de los Puntos de Derivación del Trazado Regional de Infraestructura Óptica Biobío.
+![155430^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861952/norma-1183289/f2051ad06bf879049e1f6eb3d8c5a3a0d5de22672a9c12f6bb3ac32636d0328c.jpg)
+5.2 Ubicación de los Puntos de Derivación del Trazado Regional de Infraestructura Óptica Ñuble.
+![155431^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861952/norma-1183289/0931af60aa0ef26ad3c860fee747a7c361915eb4352e3aa3ceb9d7f6ce724dd0.jpg)
+6. La superficie de los PIX y los POIIT Terrestres de cada Trazado Regional de Infraestructura Óptica de la Macrozona Centro Sur corresponde a la siguiente: 6.1 Zona de Servicio Mínima del PIX y POIIT Terrestres del Trazado Regional de Infraestructura Óptica Biobío:
+![155432^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861953/norma-1183289/cd05112550fd1b0a5bf534346d9b22bc548bf58649372d5d21d996f006ce80ca.jpg)
+6.2 Zona de Servicio Mínima del PIX y POIIT Terrestres del Trazado Regional de Infraestructura Óptica Ñuble:
+![155433^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861954/norma-1183289/9592a624421cc6ae6f140cc56bd9de45a5bad5b13004d91eb5a9948f33361a3b.jpg)
+7. De conformidad al pronunciamiento emitido por la Subsecretaría de Telecomunicaciones y que consta en el oficio Ord. del literal l) de los vistos, los plazos máximos de término de obras y de inicio de servicio establecidos en la concesión otorgada por decreto supremo Nº 63, de 2020, del Ministerio de Transportes y Telecomunicaciones, serán los que se indica se indican a continuación:
+![155434^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795861954/norma-1183289/390f7e47bd213b833cf4c5370052c2acae06d57cdbefa37038d1d87cc3ebea5e.jpg)
+8. Las demás características técnicas, plazos, ubicaciones y otras obligaciones, se mantendrán inalterables de acuerdo con el decreto supremo Nº 63, de 2020, del Ministerio de Transportes y Telecomunicaciones. 9. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico-legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 10. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables. Asimismo, lo establecido en las Bases de Concurso, lo comprometido por la concesionaria y lo autorizado por este organismo de Estado, según se indica en los literales h), i), j) y l) de los vistos y la solicitud de modificación de concesión referenciadas en el literal a) de los considerandos cuyo análisis favorable de la misma consta en los oficios Ord. de los literales l) y m) de los vistos.
