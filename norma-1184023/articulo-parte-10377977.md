@@ -1,0 +1,4 @@
+# Ley 1000 EXENTA
+## Artículo parte-10377977
+
+Apruébese, a partir de la fecha de publicación, la enmienda 1 a la primera edición de la DAN 129 "Operaciones internacionales de empresas aéreas extranjeras hacia y desde territorio chileno (Requisitos Técnico Operativos)".
