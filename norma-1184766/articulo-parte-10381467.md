@@ -1,0 +1,7 @@
+# Ley 688 EXENTO
+## Artículo parte-10381467
+
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital Avanzado, de la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en General Mackenna Nº 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria para rectificar la dirección de cincuenta (55) estaciones base, autorizadas por el decreto supremo Nº 64, de 2010, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación: A lo largo del Territorio Nacional:
+![156570^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795844870/norma-1184766/c8bf6e3f2dba1889cabb466b52e6d3e167eab3decadb75288401ef47edfcdbb3.jpg)
+![156571^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795844871/norma-1184766/e21f765ca9037871ee74a93ce1e4c713fd18a69fd15e1e018e0283525dca2a47.jpg)
+Las coordenadas y demás características técnicas no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo señalado precedentemente, del Ministerio de Transportes y Telecomunicaciones. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
