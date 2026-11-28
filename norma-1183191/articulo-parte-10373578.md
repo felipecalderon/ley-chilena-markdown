@@ -1,0 +1,9 @@
+# Ley 63 EXENTO
+## Artículo parte-10373578
+
+1° Modifíquese el decreto exento N° 93 de 31 de diciembre de 2021, del Ministerio de Salud, en lo siguiente:
+![155245^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795864512/norma-1183191/1833fea528d77acc27483e64e353ff66771fabac1e24b540e714e2e561af9334.jpg)
+2° Apruébase a los siguientes establecimientos para formar parte de la red de prestadores que otorgarán las prestaciones cubiertas por el sistema de protección financiera de la ley N° 20.850, por dar cumplimiento a los estándares exigidos para estos efectos en la Norma Técnica N° 207, del Ministerio de Salud:
+![155246^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795864513/norma-1183191/3d002531f98284f6f550dae1362ae2bdb2addb36ba08dd68b0279460d04bcf3c.jpg)
+![155247^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795864513/norma-1183191/e712af82ae6d3755fa21d922d2a7a9ed8af55daf8c9f1ac167a03583fedb2bf3.jpg)
+3° Déjase establecido que la dictación del presente decreto no desestima la aprobación de aquellos prestadores cuya aprobación fue obtenida en decretos anteriores. 4° Publíquese en cumplimiento de lo dispuesto en el inciso sexto del artículo 13°, del decreto supremo N° 54, de 2015, del Ministerio de Salud, que aprueba el "Reglamento que establece normas para el otorgamiento y cobertura financiera de los diagnósticos y tratamientos incorporados al sistema establecido en la ley N° 20.850", el Acta de Evaluación confeccionada por la Comisión Asesora para la Evaluación de Prestadores, en el sitio electrónico del Ministerio de Salud, dentro del plazo de 15 días, contados desde la fecha del acta. 5° Instrúyese al Fondo Nacional de Salud publicar en su sitio electrónico el listado de los prestadores aprobados y con convenio suscrito para cada una de las prestaciones garantizadas por la ley.
