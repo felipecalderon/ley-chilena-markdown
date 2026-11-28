@@ -1,0 +1,6 @@
+# Ley 668 EXENTO
+## Artículo parte-10381374
+
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Digital Avanzado, otorgadas a la empresa Wom S.A., RUT Nº 78.921.690-8, con domicilio en calle General Mackenna N° 1369, comuna de Santiago, Región Metropolitana de Santiago, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes: 1. Autorízase a la concesionaria a rectificar la dirección de una (1) estación base autorizada mediante decreto exento N° 775 de 2017, que a continuación se indica:
+![156558^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795845018/norma-1184754/6333b03a0e1b89b3d4f8b056f0735a1091094b7969be4ca59c744328d895a1d5.jpg)
+Las demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables respecto al documento autorizatorio. 2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones. 3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
