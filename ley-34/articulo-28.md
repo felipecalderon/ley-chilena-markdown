@@ -1,0 +1,4 @@
+# Ley 34
+## Artículo 28
+
+Artículo 28. Determinación de parámetros y criterios clínicos. El Ministerio de Salud determinará por resolución, los parámetros y criterios clínicos asociados a cada una de las condiciones clínicas para paciente recién nacido y pediátrico, que se establecen en el presente título.

@@ -1,0 +1,4 @@
+# Ley 34
+## Artículo 29
+
+Artículo 29. Vigencia. El presente decreto entrará en vigencia al día siguiente de su publicación en el Diario Oficial.

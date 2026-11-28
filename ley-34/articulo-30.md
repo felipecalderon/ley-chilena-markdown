@@ -1,0 +1,4 @@
+# Ley 34
+## Artículo 30
+
+Artículo 30. Derogación. Deróguese el decreto supremo N° 369, de 1985 del Ministerio de Salud, en lo que resulte incompatible con las disposiciones del presente reglamento.
