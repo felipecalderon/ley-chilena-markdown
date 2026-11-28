@@ -1,0 +1,6 @@
+# Ley 73 EXENTO
+## Artículo parte-10386473
+
+1º.- Compleméntase el programa de expropiación de los inmuebles necesarios para ejecutar el proyecto "Mejoramiento Av. Gabriela Mistral, entre Av. Andes y Pablo Neruda, Temuco", Código BIP Nº 40027574-0 en la comuna de Temuco, Región de la Araucanía, aprobado mediante decreto exento Nº 31 (V. y U.) de 2022, en el sentido de incrementar la superficie afecta a expropiar como se indica en el siguiente cuadro:
+![157485^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1795830500/norma-1185913/337d93d2c460f240d80b9137da42d94f2f04d36266363bb494dbca131f51e88d.jpg)
+2º.- Atendida la incorporación de mayor superficie a expropiar del inmueble singularizado anteriormente, reemplázase la superficie total aproximada a expropiar, señalada en el párrafo final del resuelvo 1º del decreto exento Nº 31 (V. y U.), de 2022, por la siguiente: "8.872,36 m²". 3º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la Provincia de Cautín si lo hubiere.
