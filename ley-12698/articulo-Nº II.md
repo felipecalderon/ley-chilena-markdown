@@ -1,0 +1,4 @@
+# Ley 12698
+## Artículo Nº II
+
+II. Notifíquese por el Secretario Municipal a la Dirección de Seguridad Pública, Dirección de Ingresos, Dirección de Operaciones y Servicios, todas las Unidades Municipales y publíquese en la página web oficial de la Municipalidad, por la Dirección de Comunicaciones, anótese, comuníquese y archívese.
