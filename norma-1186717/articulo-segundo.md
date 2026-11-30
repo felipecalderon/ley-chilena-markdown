@@ -1,0 +1,4 @@
+# Norma 1186717
+## Artículo segundo
+
+Segundo: Mantiénese en todo lo no modificado, el contenido del Reglamento que fija el Procedimiento para el Desarrollo de los Procesos de Acreditación Obligatoria de Carreras y Programas de Pregrado, aprobado mediante la resolución exenta DJ N° 046-4, de 19 de diciembre de 2019.
