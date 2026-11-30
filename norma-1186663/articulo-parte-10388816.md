@@ -1,0 +1,28 @@
+# Ley 2567 EXENTA
+## Artículo parte-10388816
+
+1. Apruébense los siguientes Planes Operacionales de Trabajo (POT) presentados por productores de áreas reglamentadas en la temporada 2022-2023 de acuerdo a las comunas y códigos CSG que se señalan a continuación:
+![157706^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051393/norma-1186663/c6de6fa9e2a1c073e92f007f1fe48f63b5fd4a5034c29eeb8eb41bdf078cd718.jpg)
+![157707^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051395/norma-1186663/122947f2117e94846b6292a0f1c9c6906ce56c25ccea203f0de152e0d921b497.jpg)
+![157708^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051396/norma-1186663/1e85fd57f4017dca302e70a1c05401adbafb56267089e4868c3f76fee9069001.jpg)
+![157709^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051396/norma-1186663/726c3a78b532023fd0fe737890f3c15d38563d69228d41e26739db6c5b36fd61.jpg)
+![157710^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051397/norma-1186663/2c6667a728d1150230f27fcbe9f1c43da25fd62cb1f3fe67e101f3e15c77473c.jpg)
+![157711^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051397/norma-1186663/91645b0b419f041369221c461d851ac36bc528f672074d845b77c062678a6073.jpg)
+![157712^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051398/norma-1186663/f8c6e6e60b744b99e9b43d2e17194fcb0527b0e3e60f7d37eb449b77e86cde79.jpg)
+![157713^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051398/norma-1186663/dd98b386ae61352c0614b930c220527c03c87fe0e31164157d2d1abfded5e3fd.jpg)
+![157714^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051399/norma-1186663/865b62abe0371e43315be3dd9317586a5c7411a7bcef1a8bdeee2965341be7bc.jpg)
+![157715^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051400/norma-1186663/c1464d9bf2238ba12a70e25532ab3ccdb9ef880ee017a5acdcc18406b1d3be16.jpg)
+![157716^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051400/norma-1186663/a2c8ad3706bc97533e143235c73cd6ec567556e8a684239312bbd6b8efa02f8c.jpg)
+![157717^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051401/norma-1186663/cccf2841d27cfe72f99f2c272b325376990e911bf3913a364cc7f295b946c603.jpg)
+![157718^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051401/norma-1186663/245a0e4f630fbab362b6fd6dd03e609c713bde260dfc7d799357afc97f9dea08.jpg)
+![157719^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051402/norma-1186663/7b04b2d5ccdf836671dcd880d12691f72fb84b017f87d9747b3567a1635c203b.jpg)
+![157720^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051403/norma-1186663/756b7919d90be6236defe91fa32bad29d8abc950914af6c2583803c0ac11d9c5.jpg)
+![157721^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051403/norma-1186663/c6e0306bbfe67356d5931c75854bb42f09fd540820b2251c88067f83fd7d2b04.jpg)
+![157722^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051404/norma-1186663/cc7f00e0fb59166daea1eeed3de6f999cc1a06d035404a5e21a1042d3cb9071e.jpg)
+![157723^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051404/norma-1186663/8136e94124e97bedd1159d3d4b2ab8d18f1e512962fa8b8cf7c38e043a950b01.jpg)
+![157724^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051405/norma-1186663/e746bbd82020386ad9f50ad56af1c5e2a9d7598c1898c2dd86b1763071087b25.jpg)
+![157725^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051406/norma-1186663/90132a1acdfcbc6bfd9f2cc832d408f386f4574a4ddf879fa5c40f22ad69b8d2.jpg)
+![157726^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051406/norma-1186663/a594e085888adb71cd3509116890c5f98348b1c7af8ef2fcebdbf6d550d9fc15.jpg)
+![157727^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051407/norma-1186663/50524a2f6b4e6dcf65b2cbc3382a3e58e67a2fcac5b64dd27c75ed94e982c9d2.jpg)
+![157728^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051407/norma-1186663/2c8f6f372d3233758bfd0ae49c51b06eb38cc6f54d82bcaba4c0d3698403a487.jpg)
+![157729^Imagen](https://res.cloudinary.com/dlxlac365/image/upload/v1796051408/norma-1186663/f10a1b31ef05122df883821f347211f609e7394f673bb0f29f75a21c2b08e156.jpg)
